@@ -8,6 +8,7 @@ import {
 } from './services/storageService';
 import { Sidebar, type AppTab } from './components/Sidebar';
 import { SongCard } from './components/SongCard';
+import { KanaDrawer } from './components/KanaDrawer';
 import { HomePage } from './pages/HomePage';
 import { SongPage } from './pages/SongPage';
 import { DictionaryPage } from './pages/DictionaryPage';
@@ -24,6 +25,7 @@ export default function App() {
   const [practicePlaylistId, setPracticePlaylistId] = useState<string | null>(
     null
   );
+  const [isKanaOpen, setIsKanaOpen] = useState(false);
 
   useEffect(() => {
     saveUserState(userState);
@@ -205,6 +207,8 @@ export default function App() {
         favoritosCount={userState.favoritos.length}
         playlistsCount={userState.playlists.length}
         cadernoCount={userState.caderno.length}
+        isKanaOpen={isKanaOpen}
+        onOpenKana={() => setIsKanaOpen((prev) => !prev)}
         onExportBackup={handleExportBackup}
         onImportBackup={handleImportBackup}
       />
@@ -290,6 +294,8 @@ export default function App() {
           />
         )}
       </main>
+
+      <KanaDrawer isOpen={isKanaOpen} onClose={() => setIsKanaOpen(false)} />
     </div>
   );
 }

@@ -6,6 +6,7 @@ import {
   Gamepad2,
   Heart,
   Home,
+  Languages,
   ListMusic,
   Music2,
   Upload,
@@ -28,6 +29,8 @@ interface SidebarProps {
   favoritosCount: number;
   playlistsCount: number;
   cadernoCount: number;
+  isKanaOpen: boolean;
+  onOpenKana: () => void;
   onExportBackup: () => void;
   onImportBackup: (jsonText: string) => void;
 }
@@ -42,6 +45,8 @@ export function Sidebar({
   favoritosCount,
   playlistsCount,
   cadernoCount,
+  isKanaOpen,
+  onOpenKana,
   onExportBackup,
   onImportBackup,
 }: SidebarProps) {
@@ -90,11 +95,11 @@ export function Sidebar({
   }
 
   return (
-    <aside className="flex h-screen w-60 shrink-0 flex-col border-r border-zinc-800 bg-zinc-900 px-4 py-6">
+    <aside className="flex h-screen w-60 shrink-0 flex-col border-r border-zinc-800 bg-zinc-900 px-4 py-5">
       <button
         type="button"
         onClick={() => onSelectTab('home')}
-        className="mb-8 flex items-center gap-2.5 px-2 text-left"
+        className="mb-6 flex items-center gap-2.5 px-2 text-left"
       >
         <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-rose-500 text-white shadow-sm shadow-rose-500/20">
           <Music2 className="h-5 w-5" />
@@ -109,7 +114,7 @@ export function Sidebar({
         </div>
       </button>
 
-      <nav className="flex flex-1 flex-col gap-1">
+      <nav className="flex flex-1 flex-col gap-1 overflow-y-auto">
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeTab === item.id;
@@ -141,7 +146,7 @@ export function Sidebar({
         <button
           type="button"
           onClick={() => onSelectTab('praticar')}
-          className={`mt-4 flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-all ${
+          className={`mt-3 flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all ${
             activeTab === 'praticar'
               ? 'bg-rose-600 text-white shadow-md shadow-rose-950/60'
               : 'bg-rose-500 text-white shadow-sm hover:bg-rose-600'
@@ -150,9 +155,27 @@ export function Sidebar({
           <Gamepad2 className="h-4 w-4" />
           Praticar
         </button>
+
+        <button
+          type="button"
+          onClick={onOpenKana}
+          className={`mt-1.5 flex items-center justify-between rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+            isKanaOpen
+              ? 'border-rose-500/50 bg-rose-500/15 text-rose-300'
+              : 'border-zinc-800 bg-zinc-950/70 text-zinc-300 hover:border-zinc-700 hover:bg-zinc-800 hover:text-zinc-100'
+          }`}
+        >
+          <span className="flex items-center gap-2">
+            <Languages className="h-4 w-4 text-rose-400" />
+            Tabela Kana
+          </span>
+          <span className="rounded-md bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-zinc-300">
+            あ/ア
+          </span>
+        </button>
       </nav>
 
-      <div className="mt-6 space-y-2.5">
+      <div className="mt-4 space-y-2.5">
         <div className="rounded-2xl border border-zinc-800 bg-zinc-950/70 p-3">
           <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
             Meu nível atual

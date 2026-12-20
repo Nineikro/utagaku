@@ -1,0 +1,69 @@
+[
+    {
+        "id": "tetoris",
+        "titulo": "テトリス ° Tetoris",
+        "artista": "Hiiragi Magnetite",
+        "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrhHVWiXx_EXY5IjUJiJoU1v8q1CypaJoM-y2AcYgayBIbtvflgxYLUk&s=10",
+        "youtubeId": "Soy4jGPHr3g",
+        "linhas": [
+        {
+            "id": "tt-1",
+            "traducao": "How do they find out so quickly?",
+            "tokens": [
+            {
+                "superficie": "どうして",
+                "entryId": "v_doushite"
+            },
+            {
+                "superficie": "すぐ",
+                "entryId": "v_sugu"
+            },
+            {
+                "superficie": "知って",
+                "entryId": "v_shiru",
+                "kanaOverride": "しって",
+                "romajiOverride": "shitte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "しまう",
+                "entryId": "v_shimau"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            }
+            ]
+        },
+        {
+            "id": "tt-2",
+            "traducao": "Berated with threats like, \"suffer the resonance!\"",
+            "tokens": [
+            {
+                "superficie": "共振",
+                "entryId": "v_kyoushin"
+            },
+            {
+                "superficie": "で",
+                "entryId": "p_de"
+            },
+            {
+                "superficie": "苦しんで",
+                "entryId": "v_kurushimu",
+                "kanaOverride": "くるしんで",
+                "romajiOverride": "kurushinde",
+                "nota": "Te-form used as a request: suffer."
+            },
+            {
+                "superficie": "し",
+                "entryId": "p_shi"
+            },
+            {
+                "superficie": "罵倒",
+                "entryId": "v_batou"
+            }
+            ]
+        }
+        ]
+    }
+]

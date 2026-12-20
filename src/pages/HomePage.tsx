@@ -58,7 +58,7 @@ export function HomePage({
   const isSearching = searchQuery.trim().length > 0;
 
   return (
-    <div className="mx-auto max-w-6xl space-y-10 px-8 py-7">
+    <div className="mx-auto max-w-6xl space-y-7 px-4 py-5 sm:space-y-10 sm:px-8 sm:py-7">
       <div className="relative max-w-xl">
         <Search className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-zinc-400" />
         <input
@@ -116,7 +116,7 @@ export function HomePage({
                 favoritas e mais escutadas.
               </div>
             ) : (
-              <div className="flex gap-5 overflow-x-auto pb-2">
+              <div className="-mx-4 flex gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-5 sm:px-0">
                 {favoritesAndPlayed.map((song) => {
                   const plays = userState.historicoReproducoes[song.id] ?? 0;
                   return (
@@ -146,7 +146,7 @@ export function HomePage({
                   Para revisar (nota baixa nos simulados)
                 </h2>
               </div>
-              <div className="flex gap-5 overflow-x-auto pb-2">
+              <div className="-mx-4 flex gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-5 sm:px-0">
                 {lowScoreSongs.map(({ song, score }) => (
                   <SongCard
                     key={song.id}
@@ -176,7 +176,7 @@ export function HomePage({
                 faixas.
               </div>
             ) : (
-              <div className="flex gap-5 overflow-x-auto pb-2">
+              <div className="-mx-4 flex gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-5 sm:px-0">
                 {recommendedSongs.map(({ song, reason }) => (
                   <SongCard
                     key={song.id}
@@ -196,7 +196,7 @@ export function HomePage({
               <h2 className="mb-4 text-lg font-bold text-zinc-100">
                 Cantores &amp; Bandas
               </h2>
-              <div className="flex gap-6 overflow-x-auto pb-2">
+              <div className="-mx-4 flex gap-5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-6 sm:px-0">
                 {catalog.artists.map((artist) => (
                   <button
                     key={artist.nome}
@@ -242,7 +242,7 @@ export function HomePage({
                       ({songsInLevel.length})
                     </span>
                   </div>
-                  <div className="flex gap-5 overflow-x-auto pb-2">
+                  <div className="-mx-4 flex gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-5 sm:px-0">
                     {songsInLevel.map((song) => (
                       <SongCard
                         key={song.id}

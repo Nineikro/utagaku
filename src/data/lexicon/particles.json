@@ -168,5 +168,15 @@
     "classe": "partícula",
     "jlpt": "N?",
     "significado": "indica direção ou destino ('para' / 'em direção a'; lê-se 'e')"
+  },
+  "p_shi": {
+    "id": "p_shi",
+    "tipo": "particle",
+    "lema": "し",
+    "kana": "し",
+    "romaji": "shi",
+    "classe": "partícula",
+    "jlpt": "N4",
+    "significado": "lista motivos ou ações ('e também...'; 'além disso...')"
   }
 }

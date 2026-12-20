@@ -1,3 +1,6 @@
+import { Capacitor } from '@capacitor/core';
+import { Directory, Encoding, Filesystem } from '@capacitor/filesystem';
+import { Share } from '@capacitor/share';
 import { useEffect, useMemo, useState } from 'react';
 import { catalog } from './data/catalog';
 import {
@@ -227,13 +230,36 @@ export default function App() {
     }));
   }
 
-  function handleExportBackup() {
+  async function handleExportBackup() {
     const json = exportUserStateJson(userState);
+    const fileName = `utagaku-backup-${new Date().toISOString().slice(0, 10)}.json`;
+
+    if (Capacitor.isNativePlatform()) {
+      try {
+        const result = await Filesystem.writeFile({
+          path: fileName,
+          data: json,
+          directory: Directory.Cache,
+          encoding: Encoding.UTF8,
+        });
+
+        await Share.share({
+          title: 'Backup UtaGaku',
+          text: 'Backup do seu progresso no UtaGaku',
+          url: result.uri,
+          dialogTitle: 'Salvar ou compartilhar backup JSON',
+        });
+      } catch {
+        window.alert('Não foi possível exportar o backup no dispositivo.');
+      }
+      return;
+    }
+
     const blob = new Blob([json], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `utagaku-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = fileName;
     link.click();
     URL.revokeObjectURL(url);
   }
@@ -273,7 +299,7 @@ export default function App() {
   );
 
   return (
-    <div className="flex h-screen w-screen overflow-hidden bg-zinc-950 text-zinc-100">
+    <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-zinc-950 text-zinc-100 md:flex-row">
       <Sidebar
         activeTab={activeTab}
         onSelectTab={handleSelectTab}
@@ -289,7 +315,7 @@ export default function App() {
         onImportBackup={handleImportBackup}
       />
 
-      <main className="flex-1 overflow-y-auto">
+      <main className="flex-1 overflow-y-auto pb-20 md:pb-0">
         {selectedSong ? (
           <SongPage
             song={selectedSong}
@@ -308,7 +334,7 @@ export default function App() {
             onToggleFavorite={handleToggleFavorite}
           />
         ) : activeTab === 'favoritos' ? (
-          <div className="mx-auto max-w-6xl px-8 py-7">
+          <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8 sm:py-7">
             <h1 className="mb-6 text-2xl font-bold text-zinc-100">
               Suas Músicas Favoritas
             </h1>

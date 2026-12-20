@@ -111,6 +111,7 @@ export const SRS_STAGE_META: Record<SrsStage, SrsStageMeta> = {
 };
 
 export function isItemDue(item: SrsItem, now: number = Date.now()): boolean {
+  // Estágio 0 = ainda não iniciado no SRS (ex.: só tem nota/sinônimo pessoal salvo)
   if (item.stage <= 0 || item.stage >= 9) return false;
   if (!item.nextReviewAt) return true;
   return new Date(item.nextReviewAt).getTime() <= now;
@@ -153,8 +154,13 @@ export interface DoubleReviewOutcome {
   readingMistakes: number;
   testedMeaning: boolean;
   testedReading: boolean;
+  usedHint?: boolean;
 }
 
+/**
+ * Atualiza o estágio SRS somente após concluir os lados exigidos do card.
+ * Mantém sinônimos e nota pessoal intactos.
+ */
 export function applyDoubleSrsReviewResult(
   prev: SrsItem | undefined,
   entryId: string,
@@ -165,7 +171,10 @@ export function applyDoubleSrsReviewResult(
   const totalMistakes = outcome.meaningMistakes + outcome.readingMistakes;
   let nextStage: SrsStage;
 
-  if (totalMistakes === 0) {
+  if (totalMistakes === 0 && outcome.usedHint) {
+    // Usou dica de romaji: não conclui nem sobe de estágio (mantém o estágio atual)
+    nextStage = currentStage;
+  } else if (totalMistakes === 0) {
     nextStage = Math.min(9, currentStage + 1) as SrsStage;
   } else if (currentStage === 0) {
     nextStage = 1;
@@ -176,7 +185,7 @@ export function applyDoubleSrsReviewResult(
 
   const meta = SRS_STAGE_META[nextStage];
   const nextReviewAt =
-    meta.intervalMs === null
+    nextStage === 0 || meta.intervalMs === null
       ? null
       : new Date(now + meta.intervalMs).toISOString();
 
@@ -199,6 +208,9 @@ export function applyDoubleSrsReviewResult(
   };
 }
 
+/**
+ * Atualiza sinônimos e/ou nota pessoal sem alterar estágio nem datas do SRS.
+ */
 export function updateSrsItemExtras(
   prev: SrsItem | undefined,
   entryId: string,
@@ -339,6 +351,8 @@ export function getLeechItems(
     .slice(0, limit);
 }
 
+// === CHECAGEM DE RESPOSTAS DIGITADAS (ESTILO WANIKANI) ===
+
 export type AnswerCheckStatus =
   | 'correct'
   | 'fuzzy'
@@ -357,7 +371,7 @@ function normalizeMeaningText(text: string): string {
   return text
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[̀-ͯ]/g, '')
     .replace(/['’]/g, '')
     .replace(/[.,!?"]/g, '')
     .replace(/\s+/g, ' ')
@@ -408,9 +422,11 @@ export function extractAcceptedMeanings(
     const trimmed = part.trim();
     if (!trimmed) continue;
 
+    // Versão sem explicações entre parênteses: ex. "to stop (breath)" -> "to stop"
     const withoutParens = trimmed.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
     pushCandidate(withoutParens);
 
+    // Versão com parênteses curtos desembrulhados: ex. "(romantic) love" -> "romantic love"
     const parens = trimmed.match(/\(([^)]*)\)/g) ?? [];
     const onlyShortEnParens = parens.every(
       (p) => p.length <= 18 && !hasJapaneseChars(p)
@@ -508,6 +524,7 @@ export function checkReadingAnswer(
     if (alt) accepted.add(normalizeReading(alt));
   }
 
+  // Aceita leitura fonética para partículas irregulares (は→わ, へ→え, を→お)
   if (entry.tipo === 'particle') {
     if (entry.kana === 'は' && entry.romaji === 'wa') accepted.add('わ');
     if (entry.kana === 'へ' && entry.romaji === 'e') accepted.add('え');

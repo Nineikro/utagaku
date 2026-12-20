@@ -107,7 +107,7 @@ export function SongPage({
   const levelStyle = JLPT_STYLES[song.stats.nivel];
 
   return (
-    <div className="mx-auto max-w-6xl space-y-5 px-6 py-6 lg:px-8">
+    <div className="mx-auto max-w-6xl space-y-4 px-4 py-4 sm:space-y-5 sm:px-6 sm:py-6 lg:px-8">
       {/* Banner */}
       <header className="relative overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900 shadow-lg">
         <img
@@ -117,7 +117,7 @@ export function SongPage({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/55 to-zinc-950/35" />
 
-        <div className="relative flex min-h-44 flex-col justify-between p-5 text-white sm:p-6">
+        <div className="relative flex min-h-36 flex-col justify-between p-4 text-white sm:min-h-44 sm:p-6">
           <div className="flex items-center justify-between gap-4">
             <button
               type="button"
@@ -161,8 +161,8 @@ export function SongPage({
         </div>
       </header>
 
-      <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
-        <div className="space-y-5 lg:col-span-7">
+      <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-12 lg:gap-6">
+        <div className="order-2 space-y-4 sm:space-y-5 lg:order-1 lg:col-span-7">
           {/* Controles */}
           <div className="space-y-2.5 rounded-2xl border border-zinc-800 bg-zinc-900 px-4 py-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -203,7 +203,7 @@ export function SongPage({
               </div>
 
               <span className="text-xs text-zinc-500">
-                Passe o mouse ou clique nas palavras
+                Toque ou passe o mouse nas palavras
               </span>
             </div>
 
@@ -282,7 +282,7 @@ export function SongPage({
           </div>
 
           {/* Bloco das Letras */}
-          <section className="rounded-2xl border border-zinc-800 bg-zinc-900 px-5 py-3 sm:px-6 sm:py-4">
+          <section className="rounded-2xl border border-zinc-800 bg-zinc-900 px-4 py-3 sm:px-6 sm:py-4">
             <div className="divide-y divide-zinc-800/60">
               {song.linhas.map((line) => {
                 const romajiLine = buildRomajiLine(line);
@@ -348,7 +348,7 @@ export function SongPage({
         </div>
 
         {/* Player fixo à direita */}
-        <aside className="space-y-4 lg:sticky lg:top-6 lg:col-span-5">
+        <aside className="order-1 space-y-4 lg:sticky lg:top-6 lg:order-2 lg:col-span-5">
           <div className="overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900 shadow-md">
             <div className="aspect-video w-full bg-black">
               <iframe

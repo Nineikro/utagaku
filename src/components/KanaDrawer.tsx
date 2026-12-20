@@ -295,7 +295,7 @@ export function KanaDrawer({ isOpen, onClose }: KanaDrawerProps) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex justify-end">
+    <div className="fixed inset-0 z-50 flex items-end md:items-stretch md:justify-end">
       {/* Fundo escuro */}
       <button
         type="button"
@@ -308,10 +308,12 @@ export function KanaDrawer({ isOpen, onClose }: KanaDrawerProps) {
       <aside
         role="dialog"
         aria-label="Dicionário de Kana"
-        className="relative z-10 flex h-full w-full max-w-md flex-col border-l border-zinc-800 bg-zinc-900 shadow-2xl shadow-black/80"
+        className="relative z-10 flex h-[88dvh] w-full flex-col rounded-t-3xl border-t border-zinc-800 bg-zinc-900 shadow-2xl shadow-black/80 md:h-full md:max-w-md md:rounded-none md:border-t-0 md:border-l"
       >
+        {/* Alça mobile */}
+        <div className="mx-auto mt-2.5 h-1 w-10 shrink-0 rounded-full bg-zinc-700 md:hidden" />
         {/* Cabeçalho */}
-        <header className="flex items-center justify-between border-b border-zinc-800 px-5 py-4">
+        <header className="flex items-center justify-between border-b border-zinc-800 px-4 py-3.5 sm:px-5 sm:py-4">
           <div className="flex items-center gap-2.5">
             <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-rose-500/15 text-rose-400">
               <Languages className="h-4 w-4" />

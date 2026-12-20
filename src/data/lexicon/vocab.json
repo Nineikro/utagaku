@@ -1468,5 +1468,55 @@
     "classe": "verbo godan",
     "jlpt": "N3",
     "significado": "to permit; to allow; to forgive; to pardon"
+  },
+  "v_doushite": {
+    "id": "v_doushite",
+    "tipo": "vocab",
+    "lema": "どうして",
+    "kana": "どうして",
+    "romaji": "doushite",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "how; in what way; by what means"
+  },
+  "v_shiru": {
+    "id": "v_shiru",
+    "tipo": "vocab",
+    "lema": "知る",
+    "kana": "しる",
+    "romaji": "shiru",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to know; to be aware (of)"
+  },
+  "v_kyoushin": {
+    "id": "v_kyoushin",
+    "tipo": "vocab",
+    "lema": "共振",
+    "kana": "きょうしん",
+    "romaji": "kyoushin",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "resonance"
+  },
+  "v_kurushimu": {
+    "id": "v_kurushimu",
+    "tipo": "vocab",
+    "lema": "苦しむ",
+    "kana": "くるしむ",
+    "romaji": "kurushimu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to suffer; to groan; to be worried"
+  },
+  "v_batou": {
+    "id": "v_batou",
+    "tipo": "vocab",
+    "lema": "罵倒",
+    "kana": "ばとう",
+    "romaji": "batou",
+    "classe": "substantivo / verbo suru",
+    "jlpt": "N1",
+    "significado": "abuse; denunciation; berating; verbal attack"
   }
 }

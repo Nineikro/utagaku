@@ -1,0 +1,62 @@
+{
+    "g_nagara": {
+    "id": "g_nagara",
+    "tipo": "grammar",
+    "lema": "〜ながら",
+    "kana": "ながら",
+    "romaji": "nagara",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "while (doing something)"
+  },
+  "g_node": {
+    "id": "g_node",
+    "tipo": "grammar",
+    "lema": "〜ので",
+    "kana": "ので",
+    "romaji": "no de",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "because; since (explica uma causa ou motivo)"
+  },
+  "g_desu": {
+    "id": "g_desu",
+    "tipo": "grammar",
+    "lema": "です",
+    "kana": "です",
+    "romaji": "desu",
+    "classe": "cópula polida",
+    "jlpt": "N?",
+    "significado": "ser / estar (forma polida de encerrar a frase)"
+  },
+    "g_teiku": {
+    "id": "g_teiku",
+    "tipo": "grammar",
+    "lema": "〜ていく",
+    "kana": "いく",
+    "romaji": "iku",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N4",
+    "significado": "ir fazendo (ação que continua no futuro ou se afasta de quem fala)"
+  },
+  "g_deiru": {
+    "id": "g_deiru",
+    "tipo": "grammar",
+    "lema": "〜でいる",
+    "kana": "でいる",
+    "romaji": "de iru",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "permanecer / continuar em certo estado (forma -te de だ + いる)"
+  },
+  "g_nara": {
+    "id": "g_nara",
+    "tipo": "grammar",
+    "lema": "〜なら",
+    "kana": "なら",
+    "romaji": "nara",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "se; caso (condicional; como 〜のなら ganha tom mais enfático ou hipotético)"
+  }
+}

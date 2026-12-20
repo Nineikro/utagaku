@@ -1,0 +1,335 @@
+[
+    {
+        "id": "charles",
+        "titulo": "シャルル ° Charles",
+        "artista": "balloon",
+        "bannerUrl": "https://static.wikia.nocookie.net/vocaloid/images/6/6d/Charles.png/revision/latest/scale-to-width-down/1200?cb=20181102183650",
+        "youtubeId": "FFnJOer7F10",
+        "linhas": [
+        {
+            "id": "ch-1",
+            "traducao": "It was you who said goodbye",
+            "tokens": [
+            {
+                "superficie": "さよなら",
+                "entryId": "v_sayonara"
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa"
+            },
+            {
+                "superficie": "あなた",
+                "entryId": "v_anata"
+            },
+            {
+                "superficie": "から",
+                "entryId": "p_kara"
+            },
+            {
+                "superficie": "言った",
+                "entryId": "v_iu",
+                "kanaOverride": "いった",
+                "romajiOverride": "itta",
+                "nota": "Ta-form. It indicates the past tense of the verb."
+            }
+            ]
+        },
+        {
+            "id": "ch-2",
+            "traducao": "Still, tears run down on your cheeks",
+            "tokens": [
+            {
+                "superficie": "それなのに",
+                "entryId": "v_sorenanoni"
+            },
+            {
+                "superficie": "頬",
+                "entryId": "v_hoo"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "濡らして",
+                "entryId": "v_nurasu",
+                "kanaOverride": "ぬらして",
+                "romajiOverride": "nurashite",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "しまう",
+                "entryId": "v_shimau"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            }
+            ]
+        },
+        {
+            "id": "ch-3",
+            "traducao": "If you are going to erase even the memories of yesterday like this,",
+            "tokens": [
+            {
+                "superficie": "そうやって",
+                "entryId": "v_souyatte"
+            },
+            {
+                "superficie": "昨日",
+                "entryId": "v_kinou"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "事",
+                "entryId": "v_koto"
+            },
+            {
+                "superficie": "も",
+                "entryId": "p_mo"
+            },
+            {
+                "superficie": "消して",
+                "entryId": "v_kesu",
+                "kanaOverride": "けして",
+                "romajiOverride": "keshite",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "しまう",
+                "entryId": "v_shimau"
+            },
+            {
+                "superficie": "なら",
+                "entryId": "g_nara"
+            }
+            ]
+        },
+        {
+            "id": "ch-4",
+            "traducao": "that's enough. Just show me your smile",
+            "tokens": [
+            {
+                "superficie": "もう",
+                "entryId": "v_mou"
+            },
+            {
+                "superficie": "いいよ",
+                "entryId": "e_iiyo"
+            },
+            {
+                "superficie": "笑って",
+                "entryId": "v_warau",
+                "kanaOverride": "わらって",
+                "romajiOverride": "waratte",
+                "nota": "Te-form used as a request: smile / please smile."
+            }
+            ]
+        },
+        {
+            "id": "ch-5",
+            "traducao": "I walk about carrying a bouquet",
+            "tokens": [
+            {
+                "superficie": "花束",
+                "entryId": "v_hanataba"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "抱えて",
+                "entryId": "v_kakaeru",
+                "kanaOverride": "かかえて",
+                "romajiOverride": "kakaete",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "歩いた",
+                "entryId": "v_aruku",
+                "kanaOverride": "あるいた",
+                "romajiOverride": "aruita",
+                "nota": "Ta-form. It indicates the past tense of the verb."
+            }
+            ]
+        },
+        {
+            "id": "ch-6",
+            "traducao": "with no meaning",
+            "tokens": [
+            {
+                "superficie": "意味",
+                "entryId": "v_imi"
+            },
+            {
+                "superficie": "も",
+                "entryId": "p_mo"
+            },
+            {
+                "superficie": "なく",
+                "entryId": "v_nai",
+                "romajiOverride": "naku",
+                "nota": "Ku-form of ない. It indicates the adverbial sense of the word."
+            }
+            ]
+        },
+        {
+            "id": "ch-7",
+            "traducao": "I simply looked down at the town.",
+            "tokens": [
+            {
+                "superficie": "ただ",
+                "entryId": "v_tada"
+            },
+            {
+                "superficie": "街",
+                "entryId": "v_machi"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "見下ろした",
+                "entryId": "v_miorosu",
+                "kanaOverride": "みおろした",
+                "romajiOverride": "mioroshita",
+                "nota": "Ta-form. It indicates the past tense of the verb."
+            }
+            ]
+        },
+        {
+            "id": "ch-8",
+            "traducao": "Like this, I leave my lost feelings behind on the edge of ideals and go",
+            "tokens": [
+            {
+                "superficie": "こうやって",
+                "entryId": "v_kouyatte"
+            },
+            {
+                "superficie": "理想",
+                "entryId": "v_risou"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "縁",
+                "entryId": "v_fuchi"
+            },
+            {
+                "superficie": "に",
+                "entryId": "p_ni"
+            },
+            {
+                "superficie": "心",
+                "entryId": "v_kokoro"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "置き去って",
+                "entryId": "v_okisaru",
+                "kanaOverride": "おきさって",
+                "romajiOverride": "okisatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "いく",
+                "entryId": "g_teiku"
+            }
+            ]
+        },
+        {
+            "id": "ch-9",
+            "traducao": "Is this enough?",
+            "tokens": [
+            {
+                "superficie": "もう",
+                "entryId": "v_mou"
+            },
+            {
+                "superficie": "いい",
+                "entryId": "v_yoi",
+                "romajiOverride": "ii"
+            },
+            {
+                "superficie": "か",
+                "entryId": "p_ka"
+            }
+            ]
+        },
+        {
+            "id": "ch-10",
+            "traducao": "I'll allow my heart to be empty",
+            "tokens": [
+            {
+                "superficie": "空っぽ",
+                "entryId": "v_karappo"
+            },
+            {
+                "superficie": "でいよう",
+                "entryId": "g_deiru",
+                "romajiOverride": "de iyou"
+            },
+            {
+                "superficie": "それで",
+                "entryId": "v_sorede"
+            },
+            {
+                "superficie": "いつか",
+                "entryId": "v_itsuka"
+            }
+            ]
+        },
+        {
+            "id": "ch-11",
+            "traducao": "and how it would be if I filled it with deep blue someday?",
+            "tokens": [
+            {
+                "superficie": "深い",
+                "entryId": "v_fukai"
+            },
+            {
+                "superficie": "青",
+                "entryId": "v_ao"
+            },
+            {
+                "superficie": "で",
+                "entryId": "p_de"
+            },
+            {
+                "superficie": "満たした",
+                "entryId": "v_mitasu",
+                "kanaOverride": "みたした",
+                "romajiOverride": "mitashita",
+                "nota": "Ta-form. It indicates the past tense of the verb."
+            },
+            {
+                "superficie": "のなら",
+                "entryId": "g_nara",
+                "romajiOverride": "no nara",
+                "nota": "〜のなら form. Turns verb into noun and ponders it."
+            },
+            {
+                "superficie": "どう",
+                "entryId": "v_dou"
+            },
+            {
+                "superficie": "だろう",
+                "entryId": "e_darou",
+                "nota": "With どう = 'how would it be? / what would happen?'"
+            }
+            ]
+        }
+        ]
+    }
+]

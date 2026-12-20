@@ -1,0 +1,33 @@
+[
+    {
+        "id": "tengaku",
+        "titulo": "天樂 ° Tengaku",
+        "artista": "Yuuyu",
+        "bannerUrl": "https://i.ytimg.com/vi/wRoA3VuDK4c/mqdefault.jpg",
+        "youtubeId": "wRoA3VuDK4c",
+        "linhas": [
+        {
+            "id": "rg-1",
+            "traducao": "The blue hour bids me goodbye",
+            "tokens": [
+            {
+                "superficie": "青い",
+                "entryId": "v_aoi"
+            },
+            {
+                "superficie": "時間",
+                "entryId": "v_jikan"
+            },
+            {
+                "superficie": "さよなら",
+                "entryId": "v_sayonara"
+            },
+            {
+                "superficie": "告げる",
+                "entryId": "v_tsugeru"
+            }
+            ]
+        }
+        ]
+    }
+]

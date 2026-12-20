@@ -1,0 +1,52 @@
+{
+"e_ndattesa": {
+    "id": "e_ndattesa",
+    "tipo": "expression",
+    "lema": "んだってさ",
+    "kana": "んだってさ",
+    "romaji": "ndatte sa",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "junção falada (んだ + って + さ): tom despreocupado de 'dizem que / é assim que é, sabe'"
+  },
+  "e_datte": {
+    "id": "e_datte",
+    "tipo": "expression",
+    "lema": "だって",
+    "kana": "だって",
+    "romaji": "datte",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "após substantivo = 'até mesmo' (でも); no início = 'mas / é que'; no fim = 'dizem que'"
+  },
+  "e_darou": {
+    "id": "e_darou",
+    "tipo": "expression",
+    "lema": "だろう",
+    "kana": "だろう",
+    "romaji": "darou",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "provavelmente; acho que; não é? (suposição informal)"
+  },
+  "e_rou": {
+    "id": "e_rou",
+    "tipo": "expression",
+    "lema": "〜ろう",
+    "kana": "ろう",
+    "romaji": "rou",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "forma poética/contraída de だろう após verbo no passado (〜たろう = 'provavelmente já...')"
+  },
+  "e_iiyo": {
+    "id": "e_iiyo",
+    "tipo": "expression",
+    "lema": "いいよ",
+    "kana": "いいよ",
+    "romaji": "iiyo",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "don't sweat it; it's fine; that's enough"
+  }
+}

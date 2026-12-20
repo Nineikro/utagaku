@@ -1,0 +1,573 @@
+[
+  {
+    "id": "art_ichidan_godan",
+    "categoria": "verbos",
+    "titulo": "Verbos Ichidan e Godan (ou Verbos -ru e -u)",
+    "subtitulo": "Como identificar o grupo de um verbo e por que isso destrava quase todas as conjugações",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "ichidan",
+      "godan",
+      "verbos ru",
+      "verbos u",
+      "conjugação",
+      "ro",
+      "imperativo"
+    ],
+    "resumo": "No japonês, todos os verbos terminam em um som de 'u' na forma de dicionário, mas se dividem em dois grandes grupos (além de 2 irregulares). Saber o grupo diz exatamente como o final muda ao conjugar.",
+    "secoes": [
+      {
+        "subtitulo": "Os 3 grupos de verbos",
+        "conteudo": "Em dicionários como o Jisho, os verbos aparecem como 'ichidan' ou 'godan'. Em muitos guias em inglês, eles são chamados de 'ru-verbs' (ichidan) e 'u-verbs' (godan) — são exatamente a mesma coisa.",
+        "destaques": [
+          "Ichidan (verbos -ru): sempre terminam em -iru ou -eru (ex.: 見る miru, 食べる taberu, 止める tomeru, 見える mieru). Para conjugar, você só arranca o る e encaixa o final novo.",
+          "Godan (verbos -u): podem terminar em qualquer som de 'u' — う, く, ぐ, す, つ, ぬ, ぶ, む e até る (ex.: 言う iu, 届く todoku, 転がる korogaru). O final muda seguindo a coluna de vogais a-i-u-e-o.",
+          "Irregulares: existem basicamente só dois no idioma inteiro — する (fazer) e 来る (kuru, vir)."
+        ]
+      },
+      {
+        "subtitulo": "A pegadinha dos verbos terminados em る",
+        "conteudo": "Todo verbo Ichidan termina em -iru ou -eru, mas nem todo verbo terminado em -iru ou -eru é Ichidan. Alguns verbos muito comuns são Godan disfarçados (como 帰る kaeru 'voltar', 知る shiru 'saber', 走る hashiru 'correr' e 入る hairu 'entrar').",
+        "destaques": [
+          "Se termina em -aru, -uru ou -oru (como 終わる owaru, 転がる korogaru, なる naru): é 100% Godan, sem exceção.",
+          "Se termina em -iru ou -eru: na maioria das vezes é Ichidan, mas vale checar a tag no dicionário quando encontrar um novo."
+        ]
+      },
+      {
+        "subtitulo": "Como isso aparece na prática (incluindo o imperativo -ろ / -e)",
+        "conteudo": "Veja como a mesma conjugação muda conforme o grupo — repare no imperativo informal ('faça!'), que nos Ichidan vira -ろ (ro) e nos Godan troca o som final para a vogal 'e':",
+        "exemplos": [
+          {
+            "jp": "見る (Ichidan) → 見ない / 見て / 見ろ！",
+            "romaji": "miru → minai / mite / miro!",
+            "traducao": "ver → não ver / vendo / olha! (tira o る e cola direto)"
+          },
+          {
+            "jp": "止める (Ichidan) → 止めない / 止めて / 止めろ！",
+            "romaji": "tomeru → tomenai / tomete / tomero!",
+            "traducao": "parar → não parar / parando / pare!"
+          },
+          {
+            "jp": "届く (Godan) → 届かない / 届いて / 届け！",
+            "romaji": "todoku → todokanai / todoite / todoke!",
+            "traducao": "alcançar → não alcançar / alcançando / alcance!"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Você não precisa decorar tabelas gigantes de uma vez. Quando ver uma palavra conjugada na música, repare se ela só perdeu o る (Ichidan) ou se mudou a consoante/vogal antes do final (Godan) — com poucas músicas, o ouvido começa a reconhecer sozinho."
+  },
+  {
+    "id": "art_adjetivos_i_na",
+    "categoria": "gramatica",
+    "titulo": "Adjetivos-i e Adjetivos-na",
+    "subtitulo": "Por que existem dois tipos de adjetivo, como ligar com substantivos e as armadilhas famosas",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "adjetivo-i",
+      "adjetivo-na",
+      "きれい",
+      "きらい",
+      "いい",
+      "よい"
+    ],
+    "resumo": "Em japonês, adjetivos não são apenas 'qualidades' — eles também se conjugam para o passado e o negativo. O jeito de conjugar e de conectar a um substantivo depende se ele é do tipo -i ou do tipo -na.",
+    "secoes": [
+      {
+        "subtitulo": "Adjetivos-i (い形容詞): funcionam quase como verbos",
+        "conteudo": "Sempre terminam em hiragana い (como 高い takai 'alto', 痛い itai 'doloroso', 良い yoi/ii 'bom', ない nai 'inexistente'). Eles grudam direto antes do substantivo sem precisar de nenhuma partícula no meio.",
+        "destaques": [
+          "Antes de substantivo: cola direto → 青い空 (aoi sora, céu azul).",
+          "Negativo: troca o い final por くない → 痛くない (itakunai, não dói).",
+          "Passado: troca o い final por かった → 楽しかった (tanoshikatta, foi divertido).",
+          "Exceção clássica: いい (bom) volta para a forma original よい ao conjugar → よくない (não é bom), よかった (que bom / foi bom)."
+        ]
+      },
+      {
+        "subtitulo": "Adjetivos-na (な形容詞): funcionam quase como substantivos",
+        "conteudo": "Eles ganham esse nome porque precisam da cola な para se ligar a um substantivo logo depois (como 静か shizuka 'silencioso', 大切 taisetsu 'precioso', 無口 mukuchi 'calado'). Sozinhos no fim da frase, o な desaparece.",
+        "destaques": [
+          "Antes de substantivo: usa な → 静かな夜 (shizuka na yoru, noite silenciosa).",
+          "Negativo: usa じゃない (coloquial) ou ではない → 好きじゃない (suki ja nai, não gosto).",
+          "Passado: usa だった → 大切だった (taisetsu datta, era precioso)."
+        ]
+      },
+      {
+        "subtitulo": "As pegadinhas: adjetivos-na que terminam em 'i'",
+        "conteudo": "Algumas palavras terminam com o som de 'i' (até escritas em hiragana com い), mas gramaticalmente são adjetivos-na! Quase sempre é porque esse い faz parte da leitura do próprio kanji.",
+        "exemplos": [
+          {
+            "jp": "綺麗な空 (きれい + な)",
+            "romaji": "kirei na sora",
+            "traducao": "céu bonito (綺麗 é adjetivo-na, mesmo terminando em い)"
+          },
+          {
+            "jp": "嫌いな言葉 (きらい + な)",
+            "romaji": "kirai na kotoba",
+            "traducao": "palavras que eu odeio (嫌い também é adjetivo-na)"
+          },
+          {
+            "jp": "無口に意味を重ねながら",
+            "romaji": "mukuchi ni imi wo kasanenagara",
+            "traducao": "Com に, o adjetivo-na vira advérbio (silenciosamente / em silêncio)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Macete rápido para advérbios em músicas: adjetivo-i troca い por く (早く hayaku = rapidamente); adjetivo-na coloca に no final (静かに shizuka ni = silenciosamente)."
+  },
+  {
+    "id": "art_kunyomi_onyomi",
+    "categoria": "kanji",
+    "titulo": "Leitura Kun'yomi vs. On'yomi nos Kanjis",
+    "subtitulo": "Por que um mesmo kanji tem várias leituras e como chutar certo na hora de ler",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "kanji",
+      "kunyomi",
+      "onyomi",
+      "leitura",
+      "okurigana",
+      "furigana"
+    ],
+    "resumo": "Quase todo kanji tem pelo menos dois jeitos de ser lido porque o Japão importou os ideogramas da China, mas já tinha sua própria língua falada. Entender essa dupla resolve 80% das dúvidas de leitura.",
+    "secoes": [
+      {
+        "subtitulo": "O que é cada leitura?",
+        "conteudo": "Imagine que o símbolo 山 significa 'montanha'. Os japoneses já falavam 'yama', mas trouxeram também o som chinês aproximado 'san'.",
+        "destaques": [
+          "Kun'yomi (訓読み — leitura japonesa): é a palavra nativa japonesa ligada ao sentido do kanji. Ex.: 山 = やま (yama), 水 = みず (mizu), 声 = こえ (koe).",
+          "On'yomi (音読み — leitura sino-japonesa): é a adaptação do som chinês antigo. Geralmente é curta (1 ou 2 sílabas) e aparece em palavras compostas. Ex.: 火山 = かざん (kazan, vulcão), 水曜日 = すいようび (suiyoubi, quarta-feira)."
+        ]
+      },
+      {
+        "subtitulo": "A regra de ouro para reconhecer na letra",
+        "conteudo": "Não é uma lei absoluta, mas acerta a imensa maioria das palavras que você encontra em músicas e mangás:",
+        "destaques": [
+          "Kanji sozinho OU seguido de hiragana grudado (okurigana) → quase sempre Kun'yomi. Ex.: 見る (み-る), 届く (とど-く), 夢 (ゆめ), 色 (いろ).",
+          "Dois ou mais kanjis grudados sem hiragana no meio (jukugo) → quase sempre On'yomi. Ex.: 問題 (もんだい), 失敗 (しっぱい), 少女 (しょうじょ), 意味 (いみ)."
+        ]
+      },
+      {
+        "subtitulo": "Exceções muito comuns em músicas",
+        "conteudo": "Algumas palavras quebram a regra — e em letras de música existe ainda um recurso poético chamado gikun, onde o compositor escreve um kanji, mas canta outra palavra por cima para criar duplo sentido.",
+        "exemplos": [
+          {
+            "jp": "今日 (きょう) / 大人 (おとな)",
+            "romaji": "kyou / otona",
+            "traducao": "Jukujikun: a leitura pertence à palavra inteira, não a cada kanji separado"
+          },
+          {
+            "jp": "言葉 (ことば) / 坂道 (さかみち)",
+            "romaji": "kotoba / sakamichi",
+            "traducao": "Compostos nativos que usam Kun'yomi nos dois kanjis"
+          },
+          {
+            "jp": "運命 com furigana さだめ ou 世界 com furigana せかい/ここ",
+            "romaji": "unmei (cantado sadame)",
+            "traducao": "Gikun poético: bem comum em Vocaloid e aberturas de anime!"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Não tente decorar todas as leituras de um kanji isolado fora de contexto. Aprenda sempre a leitura dentro da palavra real (言葉 = kotoba, 少女 = shoujo) — aos poucos seu cérebro deduz a família de sons automaticamente."
+  },
+  {
+    "id": "art_jlpt_niveis",
+    "categoria": "kanji",
+    "titulo": "Como é determinado o nível JLPT de palavras e kanjis?",
+    "subtitulo": "Por que existem palavras com 'N?', por que 'sayounara' aparece como N2 no Jisho e o que os níveis significam",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "jlpt",
+      "n5",
+      "n4",
+      "n3",
+      "n2",
+      "n1",
+      "jisho",
+      "kanji"
+    ],
+    "resumo": "Se você já estranhou ver uma palavra super básica sem tag JLPT ou marcada como N2 no Jisho, calma: não é bug seu. A história oficial do exame explica tudo.",
+    "secoes": [
+      {
+        "subtitulo": "Não existe mais uma lista oficial do JLPT",
+        "conteudo": "Até 2009, o exame JLPT tinha 4 níveis (4, 3, 2, 1) e publicava listas oficiais de vocabulário e kanjis. Em 2010, o exame foi reformulado para 5 níveis (N5 até N1, criando o N3 no meio) e a Japan Foundation parou de divulgar listas oficiais fechadas.",
+        "destaques": [
+          "Os níveis N5, N4, N3, N2 e N1 que vemos no Jisho e em apps vêm das listas antigas de antes de 2010, complementadas por estimativas da comunidade com base em provas recentes.",
+          "Por isso, palavras novas, gírias, expressões literárias ou variantes coloquiais muitas vezes aparecem sem nível — aqui no UtaGaku elas ficam marcadas como N?."
+        ]
+      },
+      {
+        "subtitulo": "Por que acontecem 'distorções' famosas?",
+        "conteudo": "Como a lista antiga foi montada para provas acadêmicas e de trabalho, ela não reflete a frequência real em músicas, animes e conversas:",
+        "destaques": [
+          "さようなら (adeus) aparece como N2 no Jisho por ter sido listada junto da forma rara em kanji (左様なら), embora todo iniciante conheça.",
+          "Palavras super comuns em músicas como 奏でる (tocar instrumento), 坂道 (ladeira) ou 笑み (sorriso) ficam como N? por serem mais poéticas do que corporativas.",
+          "Um kanji pode ser N5, mas uma palavra composta feita com ele pode ser N2 ou N1 se o sentido for mais abstrato."
+        ]
+      },
+      {
+        "subtitulo": "O que cada nível representa na prática (e no UtaGaku)",
+        "conteudo": "Em vez de encarar o JLPT como regra rígida, use as cores como um termômetro de familiaridade:",
+        "destaques": [
+          "N5 (Azul): base absoluta — pronomes, tempo, ações cotidianas (~800 palavras, ~100 kanjis).",
+          "N4 (Verde): cotidiano completo e conectores básicos (~1.500 palavras, ~300 kanjis).",
+          "N3 (Amarelo): a ponte para consumir animes, mangás e letras sem traduzir tudo (~3.700 palavras, ~650 kanjis).",
+          "N2 (Laranja): leitura fluente de notícias, romances e letras mais elaboradas (~6.000 palavras, ~1.000 kanjis).",
+          "N1 (Vermelho): vocabulário avançado, literário ou expressivo (ex.: 呟く 'murmurar', 掻き回す 'revirar')."
+        ]
+      }
+    ],
+    "dicaFinal": "No UtaGaku, o nível da música usa a média ponderada dos termos classificados (e sobe 1 nível se mais de 20% forem N2+N1). Já partículas e expressões sem nível (N?) ficam de fora da conta para não distorcer a nota."
+  },
+  {
+    "id": "art_transitivo_intransitivo",
+    "categoria": "verbos",
+    "titulo": "Pares Transitivos e Intransitivos (ex.: 転がる vs 転がす)",
+    "subtitulo": "Por que existem dois verbos quase iguais em japonês e qual partícula acompanha cada um",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "transitivo",
+      "intransitivo",
+      "転がる",
+      "転がす",
+      "重なる",
+      "重ねる",
+      "を",
+      "が"
+    ],
+    "resumo": "Se você reparou que Rolling Girl usa 転がる e 転がす — e também 重なる e 重ねる — você acabou de esbarrar num dos conceitos mais importantes do japonês: os pares verbais.",
+    "secoes": [
+      {
+        "subtitulo": "Qual é a diferença?",
+        "conteudo": "Em português, muitas vezes usamos o mesmo verbo para duas situações ('a porta abriu' e 'eu abri a porta'). Em japonês, quase sempre existem dois verbos gêmeos com o mesmo kanji e finais diferentes:",
+        "destaques": [
+          "Intransitivo (自動詞): a ação acontece sozinha, sem foco em quem causou. Costuma vir com a partícula が (ou は).",
+          "Transitivo (他動詞): alguém faz a ação em cima de algo. Costuma vir com a partícula を (objeto direto)."
+        ]
+      },
+      {
+        "subtitulo": "Padrões visuais que ajudam a reconhecer de cara",
+        "conteudo": "Mesmo sem decorar tudo, existem 'pistas' nos finais dos verbos que se repetem em dezenas de pares:",
+        "destaques": [
+          "Final -aru (intransitivo) ↔ -eru ou -asu (transitivo): 止まる (parar sozinho) ↔ 止める (fazer parar); 重なる (sobrepor-se) ↔ 重ねる (empilhar algo); 転がる (rolar) ↔ 転がす (fazer rolar).",
+          "Final -su quase sempre é transitivo: se um par tem um verbo terminado em す (como 起こす okosu, 転がす korogasu, 消す kesu), ele quase certamente é o que faz a ação em algo."
+        ]
+      },
+      {
+        "subtitulo": "Exemplos reais lado a lado",
+        "conteudo": "Repare como a partícula を entrega imediatamente quando o verbo é transitivo:",
+        "exemplos": [
+          {
+            "jp": "私は今日も転がります / 私をどうか転がして",
+            "romaji": "watashi wa kyou mo korogarimasu / watashi wo douka korogashite",
+            "traducao": "Eu vou rolar hoje também (intransitivo) / Por favor, faça-me rolar (transitivo com を)"
+          },
+          {
+            "jp": "重なる声と声 / 意味を重ねながら",
+            "romaji": "kasanaru koe to koe / imi wo kasanenagara",
+            "traducao": "Vozes que se sobrepõem (intransitivo) / Enquanto sobrepõe significado (transitivo com を)"
+          },
+          {
+            "jp": "先は見えない / 夢見て",
+            "romaji": "saki wa mienai / yume mite",
+            "traducao": "O que vem à frente não é visível (見える) / Vendo/sonhando um sonho (見る)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Quando encontrar dois verbos com o mesmo kanji e final parecido, olhe se tem を antes dele: se tiver, é o transitivo (fazer algo). Em músicas, essa troca entre intransitivo e transitivo costuma mudar completamente quem tem o controle da cena."
+  },
+  {
+    "id": "art_conjugacoes_essenciais",
+    "categoria": "verbos",
+    "titulo": "As 6 Conjugações que Mais Aparecem em Músicas",
+    "subtitulo": "Um mapa direto para reconhecer negativos, passados, pedidos, forma volitiva e condicionais sem travar",
+    "tempoLeitura": "6 min",
+    "tags": [
+      "conjugação",
+      "forma-te",
+      "forma-ta",
+      "forma-nai",
+      "volitivo",
+      "volitiva",
+      "いよう",
+      "ましょう",
+      "condicional"
+    ],
+    "resumo": "Em letras de música, verbos raramente ficam na forma de dicionário. Reconhecer esses 6 finais já resolve a grande maioria dos versos que você vai ler.",
+    "secoes": [
+      {
+        "subtitulo": "1. Negativo (〜ない) e Passado (〜た / 〜だ)",
+        "conteudo": "São as duas mudanças mais frequentes em qualquer verso. O negativo informal termina em ない (e pode modificar substantivos, como 'sonhos que não alcançam'). O passado informal termina em た ou だ.",
+        "exemplos": [
+          {
+            "jp": "届かない夢 (届く → 届かない)",
+            "romaji": "todokanai yume",
+            "traducao": "Sonhos que não alcançam / inalcançáveis"
+          },
+          {
+            "jp": "呟いた (呟く → 呟いた)",
+            "romaji": "tsubuyaita",
+            "traducao": "Murmurou (passado de 呟く)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. Forma -te (〜て / 〜で): o canivete suíço",
+        "conteudo": "A forma -te não tem tempo próprio — ela conecta ações ('fazendo X e depois Y'), cria pedidos suaves ('faça X!') ou se junta a auxiliares como いる, いく e しまう.",
+        "exemplos": [
+          {
+            "jp": "掻き回して、掻き回して。",
+            "romaji": "kakimawashite, kakimawashite.",
+            "traducao": "Revirando, revirando... (ação contínua / em aberto)"
+          },
+          {
+            "jp": "私をどうか転がして",
+            "romaji": "watashi wo douka korogashite",
+            "traducao": "Por favor, faça-me rolar (pedido com -te, subentendendo ください)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "3. Forma Volitiva (〜おう / 〜よう): decisão e convite",
+        "conteudo": "Expressa vontade, decisão própria ('vou fazer...') ou convite ('vamos fazer!'). É a versão casual do 〜ましょう (mashou) dos livros didáticos e aparece o tempo todo em refrões — dá para reconhecer de cara pelo som alongado de -ou / -you no final:",
+        "destaques": [
+          "Verbos Ichidan (-ru): tira o る e encaixa よう → いる → いよう (vou ficar), 見る → 見よう (vamos ver).",
+          "Verbos Godan (-u): troca o som final de 'u' para 'o' + う → 行く → 行こう (vamos ir!), 言う → 言おう (vou dizer).",
+          "Irregulares: する → しよう (vamos fazer), 来る (kuru) → 来よう (koyou).",
+          "Bônus (〜ようとする): volitiva + とする significa 'tentar fazer / estar prestes a fazer' (ex.: 言おうとした = tentei dizer / ia dizer)."
+        ],
+        "exemplos": [
+          {
+            "jp": "空っぽでいよう (いる → いよう)",
+            "romaji": "karappo de iyou",
+            "traducao": "Vou permanecer vazio / vou deixar meu coração vazio (decisão própria)"
+          },
+          {
+            "jp": "間違いだって起こしちゃおう (〜ちゃう → 〜ちゃおう)",
+            "romaji": "machigai datte okoshichaou",
+            "traducao": "Vamos acabar causando até erros de uma vez! (impulso / convite)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "4. Desejo (〜たい) e Condicional (〜ば / 〜なら)",
+        "conteudo": "Estruturas curtinhas que dão carga emocional ou criam hipóteses na letra:",
+        "destaques": [
+          "〜たい (quero fazer): cola na raiz do verbo → 会いたい (aitai, quero te ver), 逃げたい (nigetai, quero fugir).",
+          "〜ば (se / quando): condicional direto no verbo → 終われば (owareba, se/quando acabar).",
+          "〜なら / 〜のなら (se for o caso de...): condicional hipotético muito usado após verbos e substantivos → 満たしたのなら (se eu preencher...)."
+        ]
+      },
+      {
+        "subtitulo": "5. Voz Passiva (〜られる / 〜われる)",
+        "conteudo": "Indica que algo sofreu a ação em vez de praticá-la. Muito usada em japonês para expressar perda, tristeza ou algo fora do nosso controle.",
+        "exemplos": [
+          {
+            "jp": "言葉は失われた",
+            "romaji": "kotoba wa ushinawareta",
+            "traducao": "As palavras foram perdidas (失う → 失われる → 失われた)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Repare que quase toda conjugação preserva o kanji inicial intacto — o que muda é só o 'rabinho' em hiragana no final. Treine o olho para isolar o kanji primeiro e depois ler o final para descobrir o tempo e a intenção."
+  },
+  {
+    "id": "art_raiz_verbo_lego",
+    "categoria": "verbos",
+    "titulo": "A Raiz do Verbo (Forma -masu): o 'Lego' do Japonês",
+    "subtitulo": "Como uma única forma cria verbos compostos, substantivos e estruturas como 〜ながら",
+    "tempoLeitura": "3 min",
+    "tags": [
+      "raiz",
+      "masu",
+      "ながら",
+      "verbos compostos",
+      "nominalização"
+    ],
+    "resumo": "Se você já se perguntou por que 奏でる virou 奏で em 奏でながら, ou por que 探す virou 探し em 間違い探し, a resposta é a mesma: a raiz do verbo (também chamada de masu-stem).",
+    "secoes": [
+      {
+        "subtitulo": "Como achar a raiz de qualquer verbo",
+        "conteudo": "É só imaginar o verbo na forma polida -masu e cortar o ます fora:",
+        "destaques": [
+          "Ichidan: só tira o る → 奏でる (kanaderu) → 奏で (kanade); 重ねる → 重ね; 見る → 見.",
+          "Godan: troca o som final de 'u' para 'i' → 探す (sagasu) → 探し (sagashi); 掻く (kaku) → 掻き (kaki); 転がる → 転がり."
+        ]
+      },
+      {
+        "subtitulo": "Os 4 superpoderes da raiz nas músicas",
+        "conteudo": "Depois que você conhece a raiz, consegue desmontar palavras gigantes na hora:",
+        "destaques": [
+          "1. Conectar gramáticas: raiz + ながら ('enquanto faz') → 奏でながら, 重ねながら; raiz + たい ('querer') → 会いたい.",
+          "2. Criar verbos compostos (verbo + verbo): 掻き + 回す = 掻き回す (revirar); 混ぜ + 合わせる = 混ぜあわせる (misturar tudo junto).",
+          "3. Transformar verbo em substantivo: 探す (procurar) → 探し (busca), como em 間違い探し (caça aos erros); 笑む (sorrir) → 笑み (sorriso).",
+          "4. Conectar frases de jeito poético: em músicas e literatura, a raiz sozinha no meio do verso funciona igual à forma -te."
+        ]
+      }
+    ],
+    "dicaFinal": "Sempre que você encontrar dois verbos grudados num bloquinho só (como 混ぜあわせる ou 飛び出す), quase sempre o primeiro está na raiz (-i / sem る) e o segundo é quem recebe a conjugação da frase."
+  },
+  {
+    "id": "art_japones_musica_vs_livro",
+    "categoria": "musica",
+    "titulo": "Por que o Japonês das Músicas Parece Diferente do de Livro?",
+    "subtitulo": "Omissão de partículas, ordem invertida, contrações e licenças poéticas",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "música",
+      "coloquial",
+      "omissão",
+      "contrações",
+      "poético",
+      "vocaloid"
+    ],
+    "resumo": "Quem tenta ler letra de música esperando frases certinhas estilo livro didático trava rápido — não porque o japonês é impossível, mas porque letras seguem o ritmo da fala e da poesia.",
+    "secoes": [
+      {
+        "subtitulo": "1. Partículas somem para caber na melodia",
+        "conteudo": "Na fala casual e em músicas, partículas óbvias como を, が e は são frequentemente cortadas para manter o ritmo das sílabas.",
+        "exemplos": [
+          {
+            "jp": "届かない夢見て (= 届かない夢を見て)",
+            "romaji": "todokanai yume mite",
+            "traducao": "Sonhando sonhos inalcançáveis (o を foi omitido entre 夢 e 見て)"
+          },
+          {
+            "jp": "何か見えるだろう (= 何かが見えるだろう)",
+            "romaji": "nanika mieru darou",
+            "traducao": "Algo deve aparecer (o が antes de 見える foi omitido)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. Ordem das palavras invertida por impacto emocional",
+        "conteudo": "O japonês padrão coloca o verbo sempre no final da frase. Mas em letras de música, o compositor joga uma palavra importante para o finalzinho do verso de propósito, para criar suspense ou ênfase.",
+        "exemplos": [
+          {
+            "jp": "息を止めるの、今。 (= 今、息を止めるの。)",
+            "romaji": "iki wo tomeru no, ima.",
+            "traducao": "Prendo a respiração... agora. (o 'agora' fica por último para dar peso)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "3. Contrações faladas dominam a letra",
+        "conteudo": "Quase ninguém canta 〜ている ou 〜てしまう inteiros — a música usa o japonês vivo do dia a dia:",
+        "destaques": [
+          "〜ている → 〜てる (esperando: 待ってる)",
+          "〜てしまう → 〜ちゃう (causar de uma vez: 起こしちゃおう)",
+          "〜ても → 〜たって (aconteça o que acontecer: どうなったって)",
+          "〜ただろう → 〜たろう (deve estar cansado: 疲れたろう)"
+        ]
+      },
+      {
+        "subtitulo": "4. Sujeito subentendido ('eu' e 'você' quase nunca aparecem)",
+        "conteudo": "Se o verso não diz 私 (eu) nem 君 (você), quem está fazendo a ação depende do contexto emocional da música. É totalmente normal um verso ter só o verbo e o objeto."
+      }
+    ],
+    "dicaFinal": "Se uma frase na letra parecer 'faltando um pedaço', tente imaginar onde entraria um は, が ou を invisível e cheque se o final não é uma contração (dá para consultar todas na aba Guia Rápido!)."
+  },
+  {
+    "id": "art_formal_informal",
+    "categoria": "gramatica",
+    "titulo": "Forma Polida (です/ます) vs. Forma Simples",
+    "subtitulo": "O que muda no tom da frase e por que músicas misturam as duas",
+    "tempoLeitura": "3 min",
+    "tags": [
+      "formal",
+      "informal",
+      "desu",
+      "masu",
+      "polido",
+      "tom"
+    ],
+    "resumo": "Muitos cursos começam ensinando só a forma polida (〜ます / です), mas letras de música, mangás e pensamentos internos usam majoritariamente a forma simples (dicionário).",
+    "secoes": [
+      {
+        "subtitulo": "A mesma ideia, duas distâncias sociais",
+        "conteudo": "A diferença entre forma polida e simples não muda o significado literal — muda a proximidade entre quem fala e quem ouve.",
+        "exemplos": [
+          {
+            "jp": "転がります (polida) ↔ 転がる (simples)",
+            "romaji": "korogarimasu ↔ korogaru",
+            "traducao": "Eu rolo / vou rolar"
+          },
+          {
+            "jp": "まだですよ (polida) ↔ まだだよ (simples)",
+            "romaji": "mada desu yo ↔ mada da yo",
+            "traducao": "Ainda não!"
+          },
+          {
+            "jp": "見えないです / 見えません ↔ 見えない",
+            "romaji": "mienai desu / miemasen ↔ mienai",
+            "traducao": "Não dá para ver"
+          }
+        ]
+      },
+      {
+        "subtitulo": "Por que uma música mistura as duas?",
+        "conteudo": "Em músicas, o contraste entre formal e informal é usado como recurso de narrativa:",
+        "destaques": [
+          "Forma simples: usada na narração, nos pensamentos íntimos e nos desabafos (ex.: 少女は言う, 息を止めるの).",
+          "Forma polida: aparece dentro de falas específicas para criar distância, ironia, educação infantil ou um tom mais solene (ex.: 「私は今日も転がります。」 e 「まだですよ」 em Rolling Girl)."
+        ]
+      }
+    ],
+    "dicaFinal": "Também existe uma regra estrutural útil: antes de conectores como ので, だろう, んだ ou antes de um substantivo (届かない夢), o japonês quase sempre pede a forma simples — mesmo quando o fim da frase é polido."
+  },
+  {
+    "id": "art_katakana_onomatopeias",
+    "categoria": "musica",
+    "titulo": "Katakana além do Inglês e o Poder das Onomatopeias",
+    "subtitulo": "Por que palavras japonesas aparecem em katakana e o que são palavras como そろそろ",
+    "tempoLeitura": "3 min",
+    "tags": [
+      "katakana",
+      "onomatopeias",
+      "gairaigo",
+      "estilo",
+      "そろそろ"
+    ],
+    "resumo": "Todo mundo aprende que katakana serve para palavras estrangeiras — e serve mesmo (ロンリーガール, ローリンガール). Mas em músicas e mangás ele tem mais dois papéis super importantes.",
+    "secoes": [
+      {
+        "subtitulo": "1. Katakana como 'itálico' ou estilo visual",
+        "conteudo": "Compositores frequentemente escrevem palavras 100% japonesas em katakana (como サヨナラ, ココロ, キミ, ダメ) para dar destaque visual, criar um ar mais pop, robótico, melancólico ou dramático — quase como usar itálico ou caixa alta em português."
+      },
+      {
+        "subtitulo": "2. Palavras estrangeiras adaptadas (Gairaigo)",
+        "conteudo": "O japonês adapta sons estrangeiros às suas sílabas. Dois detalhes que ajudam muito a decifrar katakana rápido:",
+        "destaques": [
+          "O traço longo (ー) alonga a vogal anterior: ローリンガール = roorin gaaru (Rolling Girl).",
+          "O ッ pequeno dobra a consoante seguinte e o L/R viram a família ラリルレロ (ex.: ロンリー = ronrii = lonely)."
+        ]
+      },
+      {
+        "subtitulo": "3. Onomatopeias de estado e sensação (Gitaigo)",
+        "conteudo": "Em português, onomatopeias imitam sons ('tic-tac', 'bum'). Em japonês, elas também descrevem silêncio, brilho, tempo passando e sentimentos — muitas vezes escritas em hiragana ou katakana repetindo duas sílabas:",
+        "exemplos": [
+          {
+            "jp": "そろそろ (sorosoro)",
+            "romaji": "sorosoro",
+            "traducao": "Aos poucos / logo / já está na hora (ex.: そろそろ君も疲れたろう)"
+          },
+          {
+            "jp": "ドキドキ / キラキラ",
+            "romaji": "dokidoki / kirakira",
+            "traducao": "Coração batendo forte / brilhando intensamente"
+          },
+          {
+            "jp": "ぐるぐる / ぼろぼろ",
+            "romaji": "guruguru / boroboro",
+            "traducao": "Girando em círculos / em frangalhos, exausto"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Quando bater o olho numa palavra em katakana que não parece inglês nenhum, leia em voz alta devagar: pode ser uma palavra japonesa comum estilizada (tipo ココロ = 心) ou uma onomatopeia de sensação!"
+  }
+]

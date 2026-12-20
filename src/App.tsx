@@ -1,0 +1,295 @@
+import { useEffect, useState } from 'react';
+import { catalog } from './data/catalog';
+import {
+  exportUserStateJson,
+  importUserStateJson,
+  loadUserState,
+  saveUserState,
+} from './services/storageService';
+import { Sidebar, type AppTab } from './components/Sidebar';
+import { SongCard } from './components/SongCard';
+import { HomePage } from './pages/HomePage';
+import { SongPage } from './pages/SongPage';
+import { DictionaryPage } from './pages/DictionaryPage';
+import { CadernoPage } from './pages/CadernoPage';
+import { PlaylistsPage } from './pages/PlaylistsPage';
+import { PracticePage, type QuizSource } from './pages/PracticePage';
+import type { ClassifiedJlptLevel, UserState } from './types';
+
+export default function App() {
+  const [userState, setUserState] = useState<UserState>(() => loadUserState());
+  const [activeTab, setActiveTab] = useState<AppTab>('home');
+  const [selectedSongId, setSelectedSongId] = useState<string | null>(null);
+  const [practiceSource, setPracticeSource] = useState<QuizSource>('catalogo');
+  const [practicePlaylistId, setPracticePlaylistId] = useState<string | null>(
+    null
+  );
+
+  useEffect(() => {
+    saveUserState(userState);
+  }, [userState]);
+
+  function handleSelectTab(tab: AppTab) {
+    setSelectedSongId(null);
+    if (tab === 'praticar') {
+      setPracticeSource('catalogo');
+      setPracticePlaylistId(null);
+    }
+    setActiveTab(tab);
+  }
+
+  function handleSelectSong(songId: string) {
+    setUserState((prev) => ({
+      ...prev,
+      historicoReproducoes: {
+        ...prev.historicoReproducoes,
+        [songId]: (prev.historicoReproducoes[songId] ?? 0) + 1,
+      },
+    }));
+    setSelectedSongId(songId);
+  }
+
+  function handleToggleFavorite(songId: string) {
+    setUserState((prev) => {
+      const exists = prev.favoritos.includes(songId);
+      return {
+        ...prev,
+        favoritos: exists
+          ? prev.favoritos.filter((id) => id !== songId)
+          : [...prev.favoritos, songId],
+      };
+    });
+  }
+
+  function handleToggleCaderno(entryId: string) {
+    setUserState((prev) => {
+      const exists = prev.caderno.includes(entryId);
+      return {
+        ...prev,
+        caderno: exists
+          ? prev.caderno.filter((id) => id !== entryId)
+          : [...prev.caderno, entryId],
+      };
+    });
+  }
+
+  function handleToggleKnown(entryId: string) {
+    setUserState((prev) => {
+      const exists = prev.conhecidas.includes(entryId);
+      return {
+        ...prev,
+        conhecidas: exists
+          ? prev.conhecidas.filter((id) => id !== entryId)
+          : [...prev.conhecidas, entryId],
+      };
+    });
+  }
+
+  function handleChangeLevel(level: ClassifiedJlptLevel) {
+    setUserState((prev) => ({ ...prev, nivelAtual: level }));
+  }
+
+  function handleCreatePlaylist(nome: string): string {
+    const id = `pl_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+    setUserState((prev) => ({
+      ...prev,
+      playlists: [...prev.playlists, { id, nome, songIds: [] }],
+    }));
+    return id;
+  }
+
+  function handleRenamePlaylist(playlistId: string, novoNome: string) {
+    setUserState((prev) => ({
+      ...prev,
+      playlists: prev.playlists.map((pl) =>
+        pl.id === playlistId ? { ...pl, nome: novoNome } : pl
+      ),
+    }));
+  }
+
+  function handleDeletePlaylist(playlistId: string) {
+    setUserState((prev) => ({
+      ...prev,
+      playlists: prev.playlists.filter((pl) => pl.id !== playlistId),
+    }));
+  }
+
+  function handleToggleSongInPlaylist(playlistId: string, songId: string) {
+    setUserState((prev) => ({
+      ...prev,
+      playlists: prev.playlists.map((pl) => {
+        if (pl.id !== playlistId) return pl;
+        const exists = pl.songIds.includes(songId);
+        return {
+          ...pl,
+          songIds: exists
+            ? pl.songIds.filter((id) => id !== songId)
+            : [...pl.songIds, songId],
+        };
+      }),
+    }));
+  }
+
+  function handleSaveQuizScore(quizKey: string, scorePercent: number) {
+    setUserState((prev) => {
+      const existing = prev.notasSimulados[quizKey];
+      return {
+        ...prev,
+        notasSimulados: {
+          ...prev.notasSimulados,
+          [quizKey]: {
+            melhorNota: existing
+              ? Math.max(existing.melhorNota, scorePercent)
+              : scorePercent,
+            ultimaNota: scorePercent,
+            tentativas: (existing?.tentativas ?? 0) + 1,
+            atualizadoEm: new Date().toISOString(),
+          },
+        },
+      };
+    });
+  }
+
+  function handleExportBackup() {
+    const json = exportUserStateJson(userState);
+    const blob = new Blob([json], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `utagaku-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function handleImportBackup(jsonText: string) {
+    try {
+      const restored = importUserStateJson(jsonText);
+      setUserState(restored);
+      window.alert('Backup importado com sucesso!');
+    } catch {
+      window.alert(
+        'Não foi possível importar o arquivo. Verifique se é um JSON válido do UtaGaku.'
+      );
+    }
+  }
+
+  function handleStartPracticeFromCaderno() {
+    setSelectedSongId(null);
+    setPracticeSource('caderno');
+    setPracticePlaylistId(null);
+    setActiveTab('praticar');
+  }
+
+  function handleStartPracticeFromPlaylist(playlistId: string) {
+    setSelectedSongId(null);
+    setPracticeSource('playlist');
+    setPracticePlaylistId(playlistId);
+    setActiveTab('praticar');
+  }
+
+  const selectedSong = selectedSongId
+    ? catalog.songsById[selectedSongId]
+    : null;
+
+  const favoriteSongs = catalog.songs.filter((song) =>
+    userState.favoritos.includes(song.id)
+  );
+
+  return (
+    <div className="flex h-screen w-screen overflow-hidden bg-zinc-950 text-zinc-100">
+      <Sidebar
+        activeTab={activeTab}
+        onSelectTab={handleSelectTab}
+        userLevel={userState.nivelAtual}
+        onChangeLevel={handleChangeLevel}
+        favoritosCount={userState.favoritos.length}
+        playlistsCount={userState.playlists.length}
+        cadernoCount={userState.caderno.length}
+        onExportBackup={handleExportBackup}
+        onImportBackup={handleImportBackup}
+      />
+
+      <main className="flex-1 overflow-y-auto">
+        {selectedSong ? (
+          <SongPage
+            song={selectedSong}
+            isFavorite={userState.favoritos.includes(selectedSong.id)}
+            cadernoIds={userState.caderno}
+            knownIds={userState.conhecidas}
+            onBack={() => setSelectedSongId(null)}
+            onToggleFavorite={handleToggleFavorite}
+            onToggleCaderno={handleToggleCaderno}
+            onToggleKnown={handleToggleKnown}
+          />
+        ) : activeTab === 'home' ? (
+          <HomePage
+            userState={userState}
+            onSelectSong={handleSelectSong}
+            onToggleFavorite={handleToggleFavorite}
+          />
+        ) : activeTab === 'favoritos' ? (
+          <div className="mx-auto max-w-6xl px-8 py-7">
+            <h1 className="mb-6 text-2xl font-bold text-zinc-100">
+              Suas Músicas Favoritas
+            </h1>
+            {favoriteSongs.length === 0 ? (
+              <div className="rounded-2xl border border-dashed border-zinc-800 bg-zinc-900/50 p-10 text-center text-sm text-zinc-400">
+                Você ainda não favoritou nenhuma música.
+              </div>
+            ) : (
+              <div className="flex flex-wrap gap-5">
+                {favoriteSongs.map((song) => (
+                  <SongCard
+                    key={song.id}
+                    song={song}
+                    isFavorite
+                    onSelect={handleSelectSong}
+                    onToggleFavorite={handleToggleFavorite}
+                  />
+                ))}
+              </div>
+            )}
+          </div>
+        ) : activeTab === 'playlists' ? (
+          <PlaylistsPage
+            playlists={userState.playlists}
+            favoritos={userState.favoritos}
+            onCreatePlaylist={handleCreatePlaylist}
+            onRenamePlaylist={handleRenamePlaylist}
+            onDeletePlaylist={handleDeletePlaylist}
+            onToggleSongInPlaylist={handleToggleSongInPlaylist}
+            onSelectSong={handleSelectSong}
+            onToggleFavorite={handleToggleFavorite}
+            onPracticePlaylist={handleStartPracticeFromPlaylist}
+          />
+        ) : activeTab === 'caderno' ? (
+          <CadernoPage
+            cadernoIds={userState.caderno}
+            onToggleCaderno={handleToggleCaderno}
+            onSelectSong={handleSelectSong}
+            onOpenDictionary={() => handleSelectTab('dicionario')}
+            onStartPractice={handleStartPracticeFromCaderno}
+          />
+        ) : activeTab === 'dicionario' ? (
+          <DictionaryPage
+            cadernoIds={userState.caderno}
+            knownIds={userState.conhecidas}
+            onToggleCaderno={handleToggleCaderno}
+            onToggleKnown={handleToggleKnown}
+            onSelectSong={handleSelectSong}
+          />
+        ) : (
+          <PracticePage
+            cadernoIds={userState.caderno}
+            playlists={userState.playlists}
+            notasSimulados={userState.notasSimulados}
+            initialSource={practiceSource}
+            initialPlaylistId={practicePlaylistId}
+            onToggleCaderno={handleToggleCaderno}
+            onSaveQuizScore={handleSaveQuizScore}
+          />
+        )}
+      </main>
+    </div>
+  );
+}

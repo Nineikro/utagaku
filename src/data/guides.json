@@ -1,0 +1,375 @@
+[
+    {
+    "id": "guide_p_wa",
+    "categoria": "particula",
+    "titulo": "は",
+    "leitura": "wa (escrito com o kana 'ha')",
+    "resumo": "Marca o tópico da frase — apresenta sobre quem ou o que se está falando.",
+    "comoIdentificar": "Vem logo depois do tema principal (substantivo ou pronome). Como partícula, sempre se lê 'wa', nunca 'ha'.",
+    "dica": "Pense em 'quanto a X...'. Diferente de が (que aponta o sujeito com foco novo), は apenas abre o assunto da frase.",
+    "exemplos": [
+      {
+        "jp": "言葉は失われた？",
+        "romaji": "kotoba wa ushinawareta?",
+        "traducao": "Quanto às palavras, elas foram perdidas?"
+      },
+      {
+        "jp": "私は今日も転がります。",
+        "romaji": "watashi wa kyou mo korogarimasu.",
+        "traducao": "Eu vou rolar hoje também."
+      }
+    ]
+  },
+  {
+    "id": "guide_p_ga",
+    "categoria": "particula",
+    "titulo": "が",
+    "leitura": "ga",
+    "resumo": "Marca o sujeito gramatical da ação ou destaca uma informação nova/específica.",
+    "comoIdentificar": "Aparece muito antes de verbos de percepção e existência (見える, 聞こえる, ある, いる) e adjetivos como 好き (gostar).",
+    "dica": "No meio de duas frases, が também pode funcionar como 'mas / porém' (ex.: 難しいけど / 難しいが).",
+    "exemplos": [
+      {
+        "jp": "何かが見える。",
+        "romaji": "nanika ga mieru.",
+        "traducao": "Algo está visível / consigo ver algo."
+      },
+      {
+        "jp": "声が聞こえる。",
+        "romaji": "koe ga kikoeru.",
+        "traducao": "Uma voz pode ser ouvida."
+      }
+    ]
+  },
+  {
+    "id": "guide_p_wo",
+    "categoria": "particula",
+    "titulo": "を",
+    "leitura": "wo / o",
+    "resumo": "Marca o objeto direto — aquilo que sofre diretamente a ação do verbo.",
+    "comoIdentificar": "Fica entre o substantivo e um verbo transitivo (fazer algo com X). Em músicas e na fala, costuma soar simplesmente como 'o'.",
+    "dica": "Se o verbo seguinte responde 'o quê?' (parar o quê? a respiração), quem liga os dois é quase sempre を.",
+    "exemplos": [
+      {
+        "jp": "息を止める。",
+        "romaji": "iki wo tomeru.",
+        "traducao": "Prender a respiração."
+      },
+      {
+        "jp": "声と声を混ぜあわせて。",
+        "romaji": "koe to koe wo mazeawasete.",
+        "traducao": "Misturando voz com voz."
+      }
+    ]
+  },
+  {
+    "id": "guide_p_ni",
+    "categoria": "particula",
+    "titulo": "に",
+    "leitura": "ni",
+    "resumo": "Indica alvo, destino, ponto no tempo, lugar de existência ou resultado.",
+    "comoIdentificar": "Vem após um lugar, horário ou alvo onde a ação chega ou se fixa ('em', 'para', 'a').",
+    "dica": "Use に para destino/alvo fixo ('colocar significado NAS palavras') e で para o cenário onde uma ação acontece.",
+    "exemplos": [
+      {
+        "jp": "言葉に意味を奏でながら",
+        "romaji": "kotoba ni imi wo kanadenagara",
+        "traducao": "Enquanto toca significado nas palavras"
+      },
+      {
+        "jp": "間違い探しに終われば",
+        "romaji": "machigai sagashi ni owareba",
+        "traducao": "Se acabar na busca por erros"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_de",
+    "categoria": "particula",
+    "titulo": "で",
+    "leitura": "de",
+    "resumo": "Marca o lugar onde uma ação ocorre ou o meio/ferramenta usado para fazê-la.",
+    "comoIdentificar": "Aparece depois de um ambiente ('na escola', 'na chuva') ou instrumento/motivo ('com a mão', 'sozinho').",
+    "dica": "Confundiu に com で? Pergunte: 'é um ponto de chegada/existência?' -> に. 'É o palco da ação ou o jeito como foi feito?' -> で.",
+    "exemplos": [
+      {
+        "jp": "一人で歩く。",
+        "romaji": "hitori de aruku.",
+        "traducao": "Caminhar sozinho."
+      },
+      {
+        "jp": "ここで待っている。",
+        "romaji": "koko de matte iru.",
+        "traducao": "Estou esperando aqui."
+      }
+    ]
+  },
+  {
+    "id": "guide_p_no",
+    "categoria": "particula",
+    "titulo": "の",
+    "leitura": "no",
+    "resumo": "Conecta dois substantivos ('de') ou, no fim da frase, cria tom explicativo/emotivo.",
+    "comoIdentificar": "Entre dois substantivos, funciona como um 'de' invertido (A の B = B de A). No final do verso, suaviza ou dá carga emocional.",
+    "dica": "Em letras de música, terminações como 回るの！ ou 止めるの trazem um tom íntimo, quase um desabafo.",
+    "exemplos": [
+      {
+        "jp": "向こうの色",
+        "romaji": "mukou no iro",
+        "traducao": "As cores do outro lado"
+      },
+      {
+        "jp": "また、回るの！",
+        "romaji": "mata, mawaru no!",
+        "traducao": "E gira tudo de novo!"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_to",
+    "categoria": "particula",
+    "titulo": "と",
+    "leitura": "to",
+    "resumo": "Liga substantivos ('e' / 'com') ou marca uma fala, som ou pensamento citado.",
+    "comoIdentificar": "Entre dois substantivos significa 'e'. Depois de aspas 「...」 ou antes de 言う (dizer), 呟く (murmurar) e 思う (pensar), indica citação.",
+    "dica": "Em músicas, às vezes o verbo 'dizer' fica subentendido e o verso termina direto em と。",
+    "exemplos": [
+      {
+        "jp": "声と声を",
+        "romaji": "koe to koe wo",
+        "traducao": "Voz e voz"
+      },
+      {
+        "jp": "「問題ない。」と呟いて",
+        "romaji": "'mondai nai.' to tsubuyaite",
+        "traducao": "Murmurando 'não há problema.'"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_mo",
+    "categoria": "particula",
+    "titulo": "も",
+    "leitura": "mo",
+    "resumo": "Significa 'também' ou 'até mesmo', substituindo は, が ou を.",
+    "comoIdentificar": "Fica colada no substantivo ou pronome que está sendo incluído junto com o resto.",
+    "dica": "Quando aparece depois de palavras interrogativas (何も, 誰も, いつまでも), dá sentido de 'tudo/sempre' ou 'nada/ninguém' em frases negativas.",
+    "exemplos": [
+      {
+        "jp": "君も疲れたろう",
+        "romaji": "kimi mo tsukaretarou",
+        "traducao": "Você também deve ter se cansado"
+      },
+      {
+        "jp": "私は今日も転がります",
+        "romaji": "watashi wa kyou mo korogarimasu",
+        "traducao": "Eu vou rolar hoje também"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_finais",
+    "categoria": "particula",
+    "titulo": "よ · ね · さ · かい",
+    "leitura": "yo · ne · sa · kai",
+    "resumo": "Partículas de fim de frase que não mudam o sentido literal, mas revelam a emoção e a intenção de quem fala.",
+    "comoIdentificar": "Vêm sempre na pontinha final da frase, depois do verbo, adjetivo ou です.",
+    "dica": "よ = ênfase/aviso ('viu!'); ね = busca concordância ('né?'); さ = tom casual/despreocupado ('sabe'); かい = pergunta informal/suave.",
+    "exemplos": [
+      {
+        "jp": "もう良いかい？ もう良いよ。",
+        "romaji": "mou ii kai? mou ii yo.",
+        "traducao": "Já está pronto? Já está pronto sim!"
+      },
+      {
+        "jp": "疲れたろう、ね。",
+        "romaji": "tsukaretarou, ne.",
+        "traducao": "Você deve estar cansado, né?"
+      }
+    ]
+  },
+  {
+    "id": "guide_c_chau",
+    "categoria": "contracao",
+    "titulo": "〜ちゃう / 〜じゃう",
+    "leitura": "chau / jau",
+    "resumo": "Contração falada de 〜てしまう / 〜でしまう: fazer algo por completo, sem volta ou sem querer.",
+    "comoIdentificar": "Aparece grudada na raiz do verbo no lugar de 〜てしまう. Conjuga igual verbo godan: ちゃう, ちゃった (passado), ちゃおう (vamos fazer de uma vez).",
+    "dica": "Em músicas, quase sempre traz tom de impulso ('vamos logo causar isso!') ou arrependimento ('acabei esquecendo').",
+    "exemplos": [
+      {
+        "jp": "間違いだって起こしちゃおう",
+        "romaji": "machigai datte okoshichaou",
+        "traducao": "Vamos acabar causando até erros de uma vez"
+      },
+      {
+        "jp": "忘れちゃった",
+        "romaji": "wasurechatta",
+        "traducao": "Acabei esquecendo"
+      }
+    ]
+  },
+  {
+    "id": "guide_c_teru",
+    "categoria": "contracao",
+    "titulo": "〜てる / 〜でる",
+    "leitura": "teru / deru",
+    "resumo": "Contração super comum de 〜ている / 〜でいる (ação acontecendo agora ou estado contínuo).",
+    "comoIdentificar": "Quando um verbo na forma -te termina direto em る, た ou ない (ex.: 知ってる, 待ってた, 見てない) — o い foi engolido na fala.",
+    "dica": "É o padrão em letras de música, animes e conversas. Basta imaginar um い invisível entre o て e o る.",
+    "exemplos": [
+      {
+        "jp": "待ってるよ",
+        "romaji": "matteru yo",
+        "traducao": "Estou esperando (por você)"
+      },
+      {
+        "jp": "知ってる？",
+        "romaji": "shitteru?",
+        "traducao": "Você sabe?"
+      }
+    ]
+  },
+  {
+    "id": "guide_c_tatte",
+    "categoria": "contracao",
+    "titulo": "〜たって / 〜だって",
+    "leitura": "tatte / datte",
+    "resumo": "Forma coloquial de 〜ても / 〜でも ('mesmo que... / não importa o que...').",
+    "comoIdentificar": "Aparece logo depois de um verbo conjugado (como なったって = なっても) ou de um substantivo.",
+    "dica": "Combinada com 良い (ii), forma 〜たって良い ('mesmo que aconteça, tudo bem / tanto faz').",
+    "exemplos": [
+      {
+        "jp": "どうなったって良い",
+        "romaji": "dou nattatte ii",
+        "traducao": "Não importa o que aconteça, tanto faz"
+      },
+      {
+        "jp": "何度転んだって",
+        "romaji": "nando korondatte",
+        "traducao": "Mesmo que eu caia várias vezes"
+      }
+    ]
+  },
+  {
+    "id": "guide_c_nda",
+    "categoria": "contracao",
+    "titulo": "〜んだ / 〜んです",
+    "leitura": "nda / ndesu",
+    "resumo": "Versão falada de 〜のだ / 〜のです: indica explicação, desabafo ou ênfase emocional.",
+    "comoIdentificar": "Vem depois da forma simples do verbo ou adjetivo-i. Em músicas, costuma juntar com outras partículas (んだって, んだよね, んださ).",
+    "dica": "Não tem tradução literal exata — funciona como 'é que...' ou 'a verdade é que...'.",
+    "exemplos": [
+      {
+        "jp": "どうなったって良いんだってさ",
+        "romaji": "dou nattatte ii ndatte sa",
+        "traducao": "Dizem que tanto faz o que acontecer, sabe"
+      },
+      {
+        "jp": "君に会いたいんだ",
+        "romaji": "kimi ni aitai nda",
+        "traducao": "É que eu quero te encontrar"
+      }
+    ]
+  },
+  {
+    "id": "guide_c_nakya",
+    "categoria": "contracao",
+    "titulo": "〜なきゃ / 〜なくちゃ",
+    "leitura": "nakya / nakucha",
+    "resumo": "Contração falada de 〜なければならない ('preciso / tenho que fazer...').",
+    "comoIdentificar": "Pega a forma negativa do verbo, corta o ない e encaixa なきゃ ou なくちゃ (ex.: 行く -> 行かなきゃ).",
+    "dica": "Na música e na fala, a segunda metade ('senão não dá') quase sempre é cortada e fica subentendida.",
+    "exemplos": [
+      {
+        "jp": "もう行かなきゃ",
+        "romaji": "mou ikanakya",
+        "traducao": "Já tenho que ir"
+      },
+      {
+        "jp": "頑張らなくちゃ",
+        "romaji": "ganbaranakucha",
+        "traducao": "Preciso me esforçar"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_datte",
+    "categoria": "expressao",
+    "titulo": "だって",
+    "leitura": "datte",
+    "resumo": "Cola coloquial camaleão com 3 sentidos bem diferentes dependendo de onde aparece na frase.",
+    "comoIdentificar": "Olhe a posição: 1) No começo da frase = 'Mas... / É que...'; 2) Depois de substantivo = 'até mesmo' (でも); 3) No fim = 'dizem que...'.",
+    "dica": "Quando aparecer logo após um substantivo (私だって, 間違いだって), troque mentalmente por でも que o sentido fica claro na hora.",
+    "exemplos": [
+      {
+        "jp": "間違いだって起こしちゃおう",
+        "romaji": "machigai datte okoshichaou",
+        "traducao": "Vamos causar até mesmo erros"
+      },
+      {
+        "jp": "だって、まだ見えないから",
+        "romaji": "datte, mada mienai kara",
+        "traducao": "É que ainda não dá para ver"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_darou",
+    "categoria": "expressao",
+    "titulo": "だろう / 〜ろう",
+    "leitura": "darou / rou",
+    "resumo": "Expressa suposição, probabilidade ou busca de confirmação ('provavelmente', 'deve ser', 'não é?').",
+    "comoIdentificar": "Vem depois da forma simples do verbo/substantivo (見えるだろう). Após o passado -ta, músicas frequentemente contraem ただろう para たろう.",
+    "dica": "A versão polida dele é でしょう (deshou). Com tom de pergunta, equivale a um 'né?' mais poético ou reflexivo.",
+    "exemplos": [
+      {
+        "jp": "もうすぐ何か見えるだろう",
+        "romaji": "mou sugu nanika mieru darou",
+        "traducao": "Logo deve dar para ver alguma coisa"
+      },
+      {
+        "jp": "君も疲れたろう",
+        "romaji": "kimi mo tsukaretarou",
+        "traducao": "Você também deve ter ficado cansado"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_mouii",
+    "categoria": "expressao",
+    "titulo": "もう良いかい？ / まだですよ",
+    "leitura": "mou ii kai? / mada desu yo",
+    "resumo": "Fala clássica da brincadeira de esconde-esconde no Japão ('Já posso ir?' / 'Ainda não!').",
+    "comoIdentificar": "Escrita com 良い lido como 'ii' (ou em hiragana もういいかい). Quando pronto, a resposta muda para もう良いよ ('já pode!').",
+    "dica": "Muito usada como metáfora em músicas Vocaloid e animes para falar de espera, ansiedade ou do momento de 'parar de se esconder'.",
+    "exemplos": [
+      {
+        "jp": "「もう良いかい？」「まだですよ」",
+        "romaji": "'mou ii kai?' 'mada desu yo'",
+        "traducao": "'Já está pronto?' 'Ainda não'"
+      },
+      {
+        "jp": "「もう良いかい？もう良いよ。」",
+        "romaji": "'mou ii kai? mou ii yo.'",
+        "traducao": "'Já está pronto? Já pode sim.'"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_shouganai",
+    "categoria": "expressao",
+    "titulo": "しょうがない / 仕方ない",
+    "leitura": "shou ga nai / shikata nai",
+    "resumo": "Expressão muito popular para 'não tem jeito / fazer o quê / é inevitável'.",
+    "comoIdentificar": "Aparece tanto inteira quanto contraída para しょうがない na fala informal e em letras.",
+    "dica": "Também surge depois de um verbo na forma -te (〜てしょうがない) com sentido de 'demais / não aguento de tanto...' (ex.: 会いたくてしょうがない).",
+    "exemplos": [
+      {
+        "jp": "今さら言ってもしょうがない。",
+        "romaji": "imasara ittemo shou ga nai.",
+        "traducao": "Não adianta mais falar sobre isso agora."
+      }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+{
+    "p_wa": {
+    "id": "p_wa",
+    "tipo": "particle",
+    "lema": "は",
+    "kana": "は",
+    "romaji": "wa",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "marca o tópico da frase ('quanto a...'; lê-se 'wa')"
+  },
+  "p_no": {
+    "id": "p_no",
+    "tipo": "particle",
+    "lema": "の",
+    "kana": "の",
+    "romaji": "no",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "posse ou conexão ('de'); no fim da frase dá tom explicativo ou emotivo"
+  },
+  "p_wo": {
+    "id": "p_wo",
+    "tipo": "particle",
+    "lema": "を",
+    "kana": "を",
+    "romaji": "wo",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "marca o objeto direto que recebe a ação do verbo"
+  },
+  "p_to": {
+    "id": "p_to",
+    "tipo": "particle",
+    "lema": "と",
+    "kana": "と",
+    "romaji": "to",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "liga substantivos ('e' / 'com') ou marca fala e pensamento (citação)"
+  },
+  "p_ni": {
+    "id": "p_ni",
+    "tipo": "particle",
+    "lema": "に",
+    "kana": "に",
+    "romaji": "ni",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "indica alvo, destino, lugar ou resultado ('em' / 'para')"
+  },
+  "p_mo": {
+    "id": "p_mo",
+    "tipo": "particle",
+    "lema": "も",
+    "kana": "も",
+    "romaji": "mo",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "também; até mesmo"
+  },
+  "p_kai": {
+    "id": "p_kai",
+    "tipo": "particle",
+    "lema": "かい",
+    "kana": "かい",
+    "romaji": "kai",
+    "classe": "partícula final",
+    "jlpt": "N?",
+    "significado": "marca pergunta informal ou carinhosa no fim da frase"
+  },
+  "p_yo": {
+    "id": "p_yo",
+    "tipo": "particle",
+    "lema": "よ",
+    "kana": "よ",
+    "romaji": "yo",
+    "classe": "partícula final",
+    "jlpt": "N?",
+    "significado": "dá ênfase ou informa algo novo ao ouvinte"
+  },
+  "p_ne": {
+    "id": "p_ne",
+    "tipo": "particle",
+    "lema": "ね",
+    "kana": "ね",
+    "romaji": "ne",
+    "classe": "partícula final",
+    "jlpt": "N?",
+    "significado": "busca concordância ou carinho no fim da frase ('né?' / 'não é?')"
+  },
+  "p_kara": {
+    "id": "p_kara",
+    "tipo": "particle",
+    "lema": "から",
+    "kana": "から",
+    "romaji": "kara",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "from; since; at"
+  },
+  "p_ka": {
+    "id": "p_ka",
+    "tipo": "particle",
+    "lema": "か",
+    "kana": "か",
+    "romaji": "ka",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "indicates a question; or"
+  },
+  "p_de": {
+    "id": "p_de",
+    "tipo": "particle",
+    "lema": "で",
+    "kana": "で",
+    "romaji": "de",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "indica o lugar onde uma ação acontece ou o meio/material usado ('em' / 'com')"
+  }
+}

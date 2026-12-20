@@ -1,0 +1,1291 @@
+
+
+[
+  {
+    "id": "rolling-girl",
+    "titulo": "ローリンガール ° Rolling Girl",
+    "artista": "wowaka",
+    "bannerUrl": "https://i.ytimg.com/vi/vPlFkyXY6L0/maxresdefault.jpg",
+    "youtubeId": "vnw8zURAxkU",
+    "linhas": [
+      {
+        "id": "rg-1",
+        "traducao": "For lonely girls, it's always the same,",
+        "tokens": [
+          {
+            "superficie": "ロンリーガール",
+            "entryId": null,
+            "romajiOverride": "ronrii gaaru"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "いつまでも",
+            "entryId": "v_itsumademo"
+          }
+        ]
+      },
+      {
+        "id": "rg-2",
+        "traducao": "Dreaming dreams that don't come true",
+        "tokens": [
+          {
+            "superficie": "届かない",
+            "entryId": "v_todoku",
+            "kanaOverride": "とどかない",
+            "romajiOverride": "todokanai",
+            "nota": "forma negativa (não alcançar / inalcançável)"
+          },
+          {
+            "superficie": "夢",
+            "entryId": "v_yume"
+          },
+          {
+            "superficie": "見て",
+            "entryId": "v_miru",
+            "kanaOverride": "みて",
+            "romajiOverride": "mite",
+            "nota": "forma -te (sonhando / vendo)"
+          }
+        ]
+      },
+      {
+        "id": "rg-3",
+        "traducao": "And churning, churning",
+        "tokens": [
+          {
+            "superficie": "騒ぐ",
+            "entryId": "v_sawagu"
+          },
+          {
+            "superficie": "頭",
+            "entryId": "v_atama"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "中",
+            "entryId": "v_naka"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          }
+        ]
+      },
+      {
+        "id": "rg-4",
+        "traducao": "Through the clamor in their heads",
+        "tokens": [
+          {
+            "superficie": "掻き回して",
+            "entryId": "v_kakimawasu",
+            "kanaOverride": "かきまわして",
+            "romajiOverride": "kakimawashite",
+            "nota": "forma -te (revirando / agitando)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "掻き回して",
+            "entryId": "v_kakimawasu",
+            "kanaOverride": "かきまわして",
+            "romajiOverride": "kakimawashite",
+            "nota": "forma -te (revirando / agitando)"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-5",
+        "traducao": "A lonely girl mutters \"I'm fine\",",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "問題",
+            "entryId": "v_mondai"
+          },
+          {
+            "superficie": "ない",
+            "entryId": "v_nai"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (liga a fala ao verbo 呟いて)"
+          },
+          {
+            "superficie": "呟いて",
+            "entryId": "v_tsubuyaku",
+            "kanaOverride": "つぶやいて",
+            "romajiOverride": "tsubuyaite",
+            "nota": "forma -te (murmurando)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-6",
+        "traducao": "Have words failed her?",
+        "tokens": [
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "失われた",
+            "entryId": "v_ushinau",
+            "kanaOverride": "うしなわれた",
+            "romajiOverride": "ushinawareta",
+            "nota": "voz passiva no passado (foram perdidas)"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-7",
+        "traducao": "A failure, a failure.",
+        "tokens": [
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "失敗",
+            "entryId": "v_shippai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "失敗",
+            "entryId": "v_shippai"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-8",
+        "traducao": "Obsessing over her mistakes",
+        "tokens": [
+          {
+            "superficie": "間違い",
+            "entryId": "v_machigai"
+          },
+          {
+            "superficie": "探し",
+            "entryId": "v_sagasu",
+            "kanaOverride": "さがし",
+            "romajiOverride": "sagashi",
+            "nota": "raiz nominalizada (busca / procura)"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "終われば",
+            "entryId": "v_owaru",
+            "kanaOverride": "おわれば",
+            "romajiOverride": "owareba",
+            "nota": "forma condicional -ba (se / quando acabar)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-9",
+        "traducao": "Makes everything spin again!",
+        "tokens": [
+          {
+            "superficie": "また",
+            "entryId": "v_mata"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "回る",
+            "entryId": "v_mawaru"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no",
+            "nota": "partícula final (tom explicativo / emotivo)"
+          },
+          {
+            "superficie": "！",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-10",
+        "traducao": "One more time, one more time",
+        "tokens": [
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-11",
+        "traducao": "“I'll roll along today”",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "私",
+            "entryId": "v_watashi"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "今日",
+            "entryId": "v_kyou"
+          },
+          {
+            "superficie": "も",
+            "entryId": "p_mo"
+          },
+          {
+            "superficie": "転がります",
+            "entryId": "v_korogaru",
+            "kanaOverride": "ころがります",
+            "romajiOverride": "korogarimasu",
+            "nota": "forma polida -masu"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (fala dita pela garota)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-12",
+        "traducao": "The girl said, the girl said",
+        "tokens": [
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          },
+          {
+            "superficie": "　",
+            "entryId": null
+          },
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          }
+        ]
+      },
+      {
+        "id": "rg-13",
+        "traducao": "Breathing life into the words!",
+        "tokens": [
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "意味",
+            "entryId": "v_imi"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "奏で",
+            "entryId": "v_kanaderu",
+            "kanaOverride": "かなで",
+            "romajiOverride": "kanade",
+            "nota": "raiz do verbo (ligada a 〜ながら)"
+          },
+          {
+            "superficie": "ながら",
+            "entryId": "g_nagara"
+          },
+          {
+            "superficie": "！",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-14",
+        "traducao": "“How about now?”",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "良い",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+          },
+          {
+            "superficie": "かい",
+            "entryId": "p_kai"
+          },
+          {
+            "superficie": "？」",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-15",
+        "traducao": "“Not yet,",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "まだ",
+            "entryId": "v_mada"
+          },
+          {
+            "superficie": "です",
+            "entryId": "g_desu"
+          },
+          {
+            "superficie": "よ",
+            "entryId": "p_yo"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-16",
+        "traducao": "We still can't see what's ahead.",
+        "tokens": [
+          {
+            "superficie": "まだ",
+            "entryId": "v_mada"
+          },
+          {
+            "superficie": "まだ",
+            "entryId": "v_mada"
+          },
+          {
+            "superficie": "先",
+            "entryId": "v_saki"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "見えない",
+            "entryId": "v_mieru",
+            "kanaOverride": "みえない",
+            "romajiOverride": "mienai",
+            "nota": "forma negativa (não ser visível / não conseguir ver)"
+          },
+          {
+            "superficie": "ので",
+            "entryId": "g_node"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-17",
+        "traducao": "Hold your breath, for now.”",
+        "tokens": [
+          {
+            "superficie": "息",
+            "entryId": "v_iki"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "止める",
+            "entryId": "v_tomeru"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no",
+            "nota": "partícula final (tom suave / enfático)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "今",
+            "entryId": "v_ima"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-18",
+        "traducao": "This is how it ends for a Rolling Girl,",
+        "tokens": [
+          {
+            "superficie": "ローリンガール",
+            "entryId": null,
+            "romajiOverride": "roorin gaaru"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "成れの果て",
+            "entryId": "v_narenohate"
+          }
+        ]
+      },
+      {
+        "id": "rg-19",
+        "traducao": "Unable to reach the colors on the other side",
+        "tokens": [
+          {
+            "superficie": "届かない",
+            "entryId": "v_todoku",
+            "kanaOverride": "とどかない",
+            "romajiOverride": "todokanai",
+            "nota": "forma negativa (não alcançar / inalcançável)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "向こう",
+            "entryId": "v_mukou"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "色",
+            "entryId": "v_iro"
+          }
+        ]
+      },
+      {
+        "id": "rg-20",
+        "traducao": "The overlapping voices,",
+        "tokens": [
+          {
+            "superficie": "重なる",
+            "entryId": "v_kasanaru"
+          },
+          {
+            "superficie": "声",
+            "entryId": "v_koe"
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "conector 'e' (voz e voz)"
+          },
+          {
+            "superficie": "声",
+            "entryId": "v_koe"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          }
+        ]
+      },
+      {
+        "id": "rg-21",
+        "traducao": "They blend together, blend together",
+        "tokens": [
+          {
+            "superficie": "混ぜあわせて",
+            "entryId": "v_mazeru",
+            "kanaOverride": "まぜあわせて",
+            "romajiOverride": "mazeawasete",
+            "nota": "verbo composto 混ぜ合わせる na forma -te (misturando junto / combinando)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "混ぜあわせて",
+            "entryId": "v_mazeru",
+            "kanaOverride": "まぜあわせて",
+            "romajiOverride": "mazeawasete",
+            "nota": "verbo composto 混ぜ合わせる na forma -te (misturando junto / combinando)"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-22",
+        "traducao": "She mutters, ”I'm fine.”,",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "問題",
+            "entryId": "v_mondai"
+          },
+          {
+            "superficie": "ない",
+            "entryId": "v_nai"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (liga a fala ao verbo 呟いた)"
+          },
+          {
+            "superficie": "呟いた",
+            "entryId": "v_tsubuyaku",
+            "kanaOverride": "つぶやいた",
+            "romajiOverride": "tsubuyaita",
+            "nota": "forma -ta (murmurou)"
+          }
+        ]
+      },
+      {
+        "id": "rg-23",
+        "traducao": "but the words fail her",
+        "tokens": [
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "失われた",
+            "entryId": "v_ushinau",
+            "kanaOverride": "うしなわれた",
+            "romajiOverride": "ushinawareta",
+            "nota": "voz passiva no passado (foram perdidas)"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-24",
+        "traducao": "Not caring how it ends",
+        "tokens": [
+          {
+            "superficie": "どう",
+            "entryId": "v_dou"
+          },
+          {
+            "superficie": "なったって",
+            "entryId": "v_naru",
+            "romajiOverride": "nattatte",
+            "nota": "forma coloquial de なっても (aconteça o que acontecer)"
+          },
+          {
+            "superficie": "良い",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "leitura coloquial ii (com 〜たって良い = tanto faz / tudo bem)"
+          },
+          {
+            "superficie": "んだってさ",
+            "entryId": "e_ndattesa"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-25",
+        "traducao": "An upward climb that invites mistakes",
+        "tokens": [
+          {
+            "superficie": "間違い",
+            "entryId": "v_machigai"
+          },
+          {
+            "superficie": "だって",
+            "entryId": "e_datte",
+            "nota": "aqui equivale a でも (até mesmo erros)"
+          },
+          {
+            "superficie": "起こしちゃおう",
+            "entryId": "v_okosu",
+            "kanaOverride": "おこしちゃおう",
+            "romajiOverride": "okoshichaou",
+            "nota": "〜ちゃおう (contração de 〜てしまう + volitivo: vamos fazer / causar de uma vez)"
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (liga a ideia ao verbo 誘う)"
+          },
+          {
+            "superficie": "誘う",
+            "entryId": "v_sasou"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "坂道",
+            "entryId": "v_sakamichi"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-26",
+        "traducao": "One more time, one more time",
+        "tokens": [
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-27",
+        "traducao": "Please, get me rolling",
+        "tokens": [
+          {
+            "superficie": "私",
+            "entryId": "v_watashi"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "どうか",
+            "entryId": "v_douka"
+          },
+          {
+            "superficie": "転がして",
+            "entryId": "v_korogasu",
+            "kanaOverride": "ころがして",
+            "romajiOverride": "korogashite",
+            "nota": "forma -te de pedido (faça rolar / role-me)"
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (fala dita pela garota)"
+          }
+        ]
+      },
+      {
+        "id": "rg-28",
+        "traducao": "The girl said, the girl said",
+        "tokens": [
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          },
+          {
+            "superficie": "　",
+            "entryId": null
+          },
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          }
+        ]
+      },
+      {
+        "id": "rg-29",
+        "traducao": "With her intense silence!",
+        "tokens": [
+          {
+            "superficie": "無口",
+            "entryId": "v_mukuchi"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "意味",
+            "entryId": "v_imi"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "重ね",
+            "entryId": "v_kasaneru",
+            "kanaOverride": "かさね",
+            "romajiOverride": "kasane",
+            "nota": "raiz do verbo (ligada a 〜ながら)"
+          },
+          {
+            "superficie": "ながら",
+            "entryId": "g_nagara"
+          },
+          {
+            "superficie": "！",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-30",
+        "traducao": "“How about now?”",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "良い",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+          },
+          {
+            "superficie": "かい",
+            "entryId": "p_kai"
+          },
+          {
+            "superficie": "？」",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-31",
+        "traducao": "“Just a little more,",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "少し",
+            "entryId": "v_sukoshi"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-32",
+        "traducao": "We should see something soon.",
+        "tokens": [
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "すぐ",
+            "entryId": "v_sugu"
+          },
+          {
+            "superficie": "何か",
+            "entryId": "v_nanika"
+          },
+          {
+            "superficie": "見える",
+            "entryId": "v_mieru"
+          },
+          {
+            "superficie": "だろう",
+            "entryId": "e_darou"
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (pensamento / fala)"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-33",
+        "traducao": "Hold your breath, for now.”",
+        "tokens": [
+          {
+            "superficie": "息",
+            "entryId": "v_iki"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "止める",
+            "entryId": "v_tomeru"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no",
+            "nota": "partícula final (tom suave / enfático)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "今",
+            "entryId": "v_ima"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-34",
+        "traducao": "One more time, one more time",
+        "tokens": [
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "一回",
+            "entryId": "v_ikkai"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-35",
+        "traducao": "“I'll roll along again today”",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "私",
+            "entryId": "v_watashi"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "今日",
+            "entryId": "v_kyou"
+          },
+          {
+            "superficie": "も",
+            "entryId": "p_mo"
+          },
+          {
+            "superficie": "転がります",
+            "entryId": "v_korogaru",
+            "kanaOverride": "ころがります",
+            "romajiOverride": "korogarimasu",
+            "nota": "forma polida -masu"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to",
+            "nota": "partícula de citação (fala dita pela garota)"
+          }
+        ]
+      },
+      {
+        "id": "rg-36",
+        "traducao": "The girl said, the girl said",
+        "tokens": [
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          },
+          {
+            "superficie": "　",
+            "entryId": null
+          },
+          {
+            "superficie": "少女",
+            "entryId": "v_shoujo"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "言う",
+            "entryId": "v_iu"
+          }
+        ]
+      },
+      {
+        "id": "rg-37",
+        "traducao": "Breathing laughter into the words!",
+        "tokens": [
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "笑み",
+            "entryId": "v_emi"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "奏で",
+            "entryId": "v_kanaderu",
+            "kanaOverride": "かなで",
+            "romajiOverride": "kanade",
+            "nota": "raiz do verbo (ligada a 〜ながら)"
+          },
+          {
+            "superficie": "ながら",
+            "entryId": "g_nagara"
+          },
+          {
+            "superficie": "！",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-38",
+        "traducao": "“How about now? OK, you can look.",
+        "tokens": [
+          {
+            "superficie": "「",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "良い",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+          },
+          {
+            "superficie": "かい",
+            "entryId": "p_kai"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          },
+          {
+            "superficie": "もう",
+            "entryId": "v_mou"
+          },
+          {
+            "superficie": "良い",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "leitura coloquial ii (resposta do esconde-esconde: já pode! / tudo bem)"
+          },
+          {
+            "superficie": "よ",
+            "entryId": "p_yo"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-39",
+        "traducao": "You must be exhausted too, right?”",
+        "tokens": [
+          {
+            "superficie": "そろそろ",
+            "entryId": "v_sorosoro"
+          },
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "も",
+            "entryId": "p_mo"
+          },
+          {
+            "superficie": "疲れた",
+            "entryId": "v_tsukareru",
+            "kanaOverride": "つかれた",
+            "romajiOverride": "tsukareta",
+            "nota": "forma -ta (ficou cansado; com ろう = ただろう, deve estar cansado)"
+          },
+          {
+            "superficie": "ろう",
+            "entryId": "e_rou"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "ね",
+            "entryId": "p_ne"
+          },
+          {
+            "superficie": "。」",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "rg-40",
+        "traducao": "We’ll stop breathing, now.",
+        "tokens": [
+          {
+            "superficie": "息",
+            "entryId": "v_iki"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "止める",
+            "entryId": "v_tomeru"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no",
+            "nota": "partícula final (tom suave / enfático)"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "今",
+            "entryId": "v_ima"
+          },
+          {
+            "superficie": "。",
+            "entryId": null
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -611,22 +611,34 @@
         "traducao": "They blend together, blend together",
         "tokens": [
           {
-            "superficie": "混ぜあわせて",
+            "superficie": "混ぜ",
             "entryId": "v_mazeru",
-            "kanaOverride": "まぜあわせて",
-            "romajiOverride": "mazeawasete",
-            "nota": "verbo composto 混ぜ合わせる na forma -te (misturando junto / combinando)"
+            "kanaOverride": "まぜ",
+            "romajiOverride": "maze",
+            "nota": "raiz do verbo 混ぜる (combinada com 〜合わせる)"
+          },
+          {
+            "superficie": "あわせて",
+            "entryId": "g_awaseru",
+            "romajiOverride": "awasete",
+            "nota": "forma -te de 〜合わせる (misturando junto / combinando)"
           },
           {
             "superficie": "、",
             "entryId": null
           },
           {
-            "superficie": "混ぜあわせて",
+            "superficie": "混ぜ",
             "entryId": "v_mazeru",
-            "kanaOverride": "まぜあわせて",
-            "romajiOverride": "mazeawasete",
-            "nota": "verbo composto 混ぜ合わせる na forma -te (misturando junto / combinando)"
+            "kanaOverride": "まぜ",
+            "romajiOverride": "maze",
+            "nota": "raiz do verbo 混ぜる (combinada com 〜合わせる)"
+          },
+          {
+            "superficie": "あわせて",
+            "entryId": "g_awaseru",
+            "romajiOverride": "awasete",
+            "nota": "forma -te de 〜合わせる (misturando junto / combinando)"
           },
           {
             "superficie": "。",

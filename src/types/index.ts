@@ -4,6 +4,47 @@ export type ClassifiedJlptLevel = Exclude<JlptLevel, 'N?'>;
 
 export type LexiconType = 'vocab' | 'grammar' | 'particle' | 'expression';
 
+export type SrsStage = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
+
+export interface SrsItem {
+  entryId: string;
+  stage: SrsStage;
+  nextReviewAt: string | null; // null quando stage === 9 (Dominado / Burned)
+  correct: number;
+  wrong: number;
+  streak: number;
+  lastReviewedAt: string | null;
+  meaningCorrect?: number;
+  meaningWrong?: number;
+  readingCorrect?: number;
+  readingWrong?: number;
+  synonyms?: string[];
+  note?: string;
+}
+
+export type PlacementSkill = 'vocab' | 'leitura' | 'gramatica';
+
+export interface PlacementSkillStats {
+  correct: number;
+  total: number;
+}
+
+export interface PlacementAttempt {
+  level: ClassifiedJlptLevel;
+  score: number; // 0 a 100
+  correctCount: number;
+  totalQuestions: number;
+  takenAt: string;
+  bySkill: Record<PlacementSkill, PlacementSkillStats>;
+}
+
+export interface PlacementState {
+  currentLevel: ClassifiedJlptLevel;
+  currentScore: number;
+  lastTakenAt: string;
+  history: PlacementAttempt[];
+}
+
 export interface LexiconEntry {
   id: string;
   tipo: LexiconType;
@@ -70,6 +111,8 @@ export interface UserState {
   caderno: string[];
   conhecidas: string[];
   notasSimulados: Record<string, QuizScore>;
+  srs: Record<string, SrsItem>;
+  placement?: PlacementState;
 }
 
 export interface EnrichedSong extends Song {

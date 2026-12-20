@@ -1,0 +1,1639 @@
+[
+  {
+    "id": "pl_n5_01",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "みず",
+    "promptSub": "mizu",
+    "options": [
+      "Água",
+      "Fogo",
+      "Vento",
+      "Chuva"
+    ],
+    "correctIndex": 0,
+    "explanation": "みず (水 / mizu) significa 'água'."
+  },
+  {
+    "id": "pl_n5_02",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "ねこ",
+    "promptSub": "neko",
+    "options": [
+      "Cachorro",
+      "Gato",
+      "Pássaro",
+      "Peixe"
+    ],
+    "correctIndex": 1,
+    "explanation": "ねこ (猫 / neko) significa 'gato'."
+  },
+  {
+    "id": "pl_n5_03",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "ありがとう",
+    "promptSub": "arigatou",
+    "options": [
+      "Desculpe",
+      "Bom dia",
+      "Obrigado(a)",
+      "Até logo"
+    ],
+    "correctIndex": 2,
+    "explanation": "ありがとう (arigatou) é o agradecimento 'obrigado(a)'."
+  },
+  {
+    "id": "pl_n5_04",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "たべる",
+    "promptSub": "taberu",
+    "options": [
+      "Dormir",
+      "Beber",
+      "Correr",
+      "Comer"
+    ],
+    "correctIndex": 3,
+    "explanation": "たべる (食べる / taberu) é o verbo 'comer'."
+  },
+  {
+    "id": "pl_n5_05",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "あした",
+    "promptSub": "ashita",
+    "options": [
+      "Amanhã",
+      "Ontem",
+      "Hoje",
+      "Agora"
+    ],
+    "correctIndex": 0,
+    "explanation": "あした (明日 / ashita) significa 'amanhã'."
+  },
+  {
+    "id": "pl_n5_06",
+    "level": "N5",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "ともだち",
+    "promptSub": "tomodachi",
+    "options": [
+      "Professor",
+      "Amigo(a)",
+      "Família",
+      "Vizinho"
+    ],
+    "correctIndex": 1,
+    "explanation": "ともだち (友達 / tomodachi) significa 'amigo(a)'."
+  },
+  {
+    "id": "pl_n5_07",
+    "level": "N5",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Qual é a leitura deste hiragana?",
+    "prompt": "そら",
+    "promptSub": "céu",
+    "options": [
+      "sara",
+      "sora",
+      "kora",
+      "tora"
+    ],
+    "correctIndex": 1,
+    "explanation": "そ (so) + ら (ra) = sora (空, 'céu')."
+  },
+  {
+    "id": "pl_n5_08",
+    "level": "N5",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "山",
+    "promptSub": "montanha",
+    "options": [
+      "kawa",
+      "umi",
+      "yama",
+      "mori"
+    ],
+    "correctIndex": 2,
+    "explanation": "山 lê-se やま (yama) e significa 'montanha'."
+  },
+  {
+    "id": "pl_n5_09",
+    "level": "N5",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "わたし ＿＿＿ がくせい です。",
+    "promptSub": "watashi ___ gakusei desu. (Eu sou estudante.)",
+    "options": [
+      "は (wa)",
+      "を (wo)",
+      "に (ni)",
+      "で (de)"
+    ],
+    "correctIndex": 0,
+    "explanation": "は (lido 'wa') marca o tópico da frase ('quanto a mim...')."
+  },
+  {
+    "id": "pl_n5_10",
+    "level": "N5",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "みず ＿＿＿ のみます。",
+    "promptSub": "mizu ___ nomimasu. (Eu bebo água.)",
+    "options": [
+      "が (ga)",
+      "の (no)",
+      "を (wo)",
+      "へ (e)"
+    ],
+    "correctIndex": 2,
+    "explanation": "を (wo) marca o objeto direto que recebe a ação do verbo (beber água)."
+  },
+  {
+    "id": "pl_n5_11",
+    "level": "N5",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "大きい",
+    "options": [
+      "Grande",
+      "Pequeno",
+      "Novo",
+      "Caro"
+    ],
+    "correctIndex": 0,
+    "explanation": "大きい (おおきい / ookii) é o adjetivo-i 'grande'."
+  },
+  {
+    "id": "pl_n5_12",
+    "level": "N5",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "天気",
+    "options": [
+      "Eletricidade",
+      "Clima / tempo",
+      "Doença",
+      "Energia"
+    ],
+    "correctIndex": 1,
+    "explanation": "天気 (てんき / tenki) significa 'clima / tempo meteorológico'."
+  },
+  {
+    "id": "pl_n5_13",
+    "level": "N5",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "読む",
+    "options": [
+      "Escrever",
+      "Ouvir",
+      "Ler",
+      "Falar"
+    ],
+    "correctIndex": 2,
+    "explanation": "読む (よむ / yomu) significa 'ler'."
+  },
+  {
+    "id": "pl_n5_14",
+    "level": "N5",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "学校",
+    "options": [
+      "がくせい",
+      "がっこう",
+      "せんせい",
+      "きょうしつ"
+    ],
+    "correctIndex": 1,
+    "explanation": "学校 lê-se がっこう (gakkou) e significa 'escola'."
+  },
+  {
+    "id": "pl_n5_15",
+    "level": "N5",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "雨",
+    "options": [
+      "ゆき",
+      "かぜ",
+      "くも",
+      "あめ"
+    ],
+    "correctIndex": 3,
+    "explanation": "雨 lê-se あめ (ame) e significa 'chuva'."
+  },
+  {
+    "id": "pl_n5_16",
+    "level": "N5",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "時計",
+    "options": [
+      "とけい",
+      "じかん",
+      "てんき",
+      "でんわ"
+    ],
+    "correctIndex": 0,
+    "explanation": "時計 lê-se とけい (tokei) e significa 'relógio'."
+  },
+  {
+    "id": "pl_n5_17",
+    "level": "N5",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "新しい",
+    "options": [
+      "ふるい",
+      "あたらしい",
+      "たのしい",
+      "やさしい"
+    ],
+    "correctIndex": 1,
+    "explanation": "新しい lê-se あたらしい (atarashii) e significa 'novo'."
+  },
+  {
+    "id": "pl_n5_18",
+    "level": "N5",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "これは わたし ＿＿＿ ほんです。",
+    "promptSub": "Este é o meu livro.",
+    "options": [
+      "の",
+      "に",
+      "で",
+      "を"
+    ],
+    "correctIndex": 0,
+    "explanation": "の conecta dois substantivos indicando posse ('livro de mim' = meu livro)."
+  },
+  {
+    "id": "pl_n5_19",
+    "level": "N5",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "としょかん ＿＿＿ べんきょうします。",
+    "promptSub": "Eu estudo na biblioteca.",
+    "options": [
+      "へ",
+      "を",
+      "で",
+      "の"
+    ],
+    "correctIndex": 2,
+    "explanation": "で marca o local onde uma ação ativa (estudar) acontece."
+  },
+  {
+    "id": "pl_n5_20",
+    "level": "N5",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "きのう えいが を ＿＿＿。",
+    "promptSub": "Ontem eu assisti a um filme.",
+    "options": [
+      "みます",
+      "みました",
+      "みません",
+      "みて"
+    ],
+    "correctIndex": 1,
+    "explanation": "きのう (ontem) pede o verbo no passado polido: みました (vi/assisti)."
+  },
+  {
+    "id": "pl_n4_01",
+    "level": "N4",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "準備",
+    "options": [
+      "Preparação",
+      "Decisão",
+      "Promessa",
+      "Explicação"
+    ],
+    "correctIndex": 0,
+    "explanation": "準備 (じゅんび / junbi) significa 'preparação / preparo'."
+  },
+  {
+    "id": "pl_n4_02",
+    "level": "N4",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "約束",
+    "options": [
+      "Desculpa",
+      "Promessa / compromisso",
+      "Pergunta",
+      "Viagem"
+    ],
+    "correctIndex": 1,
+    "explanation": "約束 (やくそく / yakusoku) significa 'promessa' ou 'compromisso marcado'."
+  },
+  {
+    "id": "pl_n4_03",
+    "level": "N4",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "届ける",
+    "options": [
+      "Esquecer",
+      "Receber",
+      "Entregar / fazer chegar",
+      "Procurar"
+    ],
+    "correctIndex": 2,
+    "explanation": "届ける (とどける / todokeru) é o transitivo 'entregar / fazer chegar'."
+  },
+  {
+    "id": "pl_n4_04",
+    "level": "N4",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "珍しい",
+    "options": [
+      "Barulhento",
+      "Perigoso",
+      "Comum",
+      "Raro / incomum"
+    ],
+    "correctIndex": 3,
+    "explanation": "珍しい (めずらしい / mezurashii) significa 'raro / incomum'."
+  },
+  {
+    "id": "pl_n4_05",
+    "level": "N4",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "経験",
+    "options": [
+      "けいけん",
+      "けいかく",
+      "けんきゅう",
+      "けいさつ"
+    ],
+    "correctIndex": 0,
+    "explanation": "経験 lê-se けいけん (keiken) e significa 'experiência'."
+  },
+  {
+    "id": "pl_n4_06",
+    "level": "N4",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "季節",
+    "options": [
+      "きもち",
+      "きせつ",
+      "きそく",
+      "きかい"
+    ],
+    "correctIndex": 1,
+    "explanation": "季節 lê-se きせつ (kisetsu) e significa 'estação do ano'."
+  },
+  {
+    "id": "pl_n4_07",
+    "level": "N4",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "運ぶ",
+    "options": [
+      "えらぶ",
+      "あそぶ",
+      "はこぶ",
+      "よぶ"
+    ],
+    "correctIndex": 2,
+    "explanation": "運ぶ lê-se はこぶ (hakobu) e significa 'carregar / transportar'."
+  },
+  {
+    "id": "pl_n4_08",
+    "level": "N4",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "音楽を ＿＿＿ 勉強します。",
+    "promptSub": "Estudo enquanto ouço música.",
+    "options": [
+      "聴きながら",
+      "聴いてから",
+      "聴くので",
+      "聴くのに"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raiz do verbo + ながら indica duas ações simultâneas ('enquanto ouço')."
+  },
+  {
+    "id": "pl_n4_09",
+    "level": "N4",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "雨が降っている ＿＿＿、傘を持っていきます。",
+    "promptSub": "Como está chovendo, vou levar guarda-chuva.",
+    "options": [
+      "のに",
+      "ので",
+      "なら",
+      "ても"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜ので expressa causa/motivo objetivo ('porque / já que')."
+  },
+  {
+    "id": "pl_n4_10",
+    "level": "N4",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "日本へ ＿＿＿ ことがあります。",
+    "promptSub": "Eu já fui ao Japão (experiência passada).",
+    "options": [
+      "行く",
+      "行って",
+      "行った",
+      "行かない"
+    ],
+    "correctIndex": 2,
+    "explanation": "Forma -ta + ことがある indica experiência de vida ('já fiz X')."
+  },
+  {
+    "id": "pl_n4_11",
+    "level": "N4",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "習慣",
+    "options": [
+      "Semana",
+      "Hábito / costume",
+      "Coleção",
+      "Memória"
+    ],
+    "correctIndex": 1,
+    "explanation": "習慣 (しゅうかん / shuukan) significa 'hábito / costume'."
+  },
+  {
+    "id": "pl_n4_12",
+    "level": "N4",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "複雑",
+    "options": [
+      "Simples",
+      "Estranho",
+      "Complicado / complexo",
+      "Correto"
+    ],
+    "correctIndex": 2,
+    "explanation": "複雑 (ふくざつ / fukuzatsu) é adjetivo-na para 'complicado / complexo'."
+  },
+  {
+    "id": "pl_n4_13",
+    "level": "N4",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "遠慮",
+    "options": [
+      "Recato / cerimônia / contenção",
+      "Coragem",
+      "Curiosidade",
+      "Indiferença"
+    ],
+    "correctIndex": 0,
+    "explanation": "遠慮 (えんりょ / enryo) indica fazer cerimônia ou conter-se por educação."
+  },
+  {
+    "id": "pl_n4_14",
+    "level": "N4",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "丁寧",
+    "options": [
+      "ていねい",
+      "たいへん",
+      "だいじ",
+      "てきとう"
+    ],
+    "correctIndex": 0,
+    "explanation": "丁寧 lê-se ていねい (teinei) e significa 'educado / cuidadoso'."
+  },
+  {
+    "id": "pl_n4_15",
+    "level": "N4",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "小説",
+    "options": [
+      "しょうかい",
+      "しょうせつ",
+      "せつめい",
+      "しょうらい"
+    ],
+    "correctIndex": 1,
+    "explanation": "小説 lê-se しょうせつ (shousetsu) e significa 'romance / livro de ficção'."
+  },
+  {
+    "id": "pl_n4_16",
+    "level": "N4",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "片付ける",
+    "options": [
+      "みつける",
+      "きをつける",
+      "かたづける",
+      "つづける"
+    ],
+    "correctIndex": 2,
+    "explanation": "片付ける lê-se かたづける (katazukeru) e significa 'arrumar / organizar'."
+  },
+  {
+    "id": "pl_n4_17",
+    "level": "N4",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "景色",
+    "options": [
+      "けしき",
+      "かがく",
+      "きぶん",
+      "けいしき"
+    ],
+    "correctIndex": 0,
+    "explanation": "景色 lê-se けしき (keshiki) e significa 'paisagem / vista'."
+  },
+  {
+    "id": "pl_n4_18",
+    "level": "N4",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "電車に傘を忘れて ＿＿＿。",
+    "promptSub": "Acabei esquecendo meu guarda-chuva no trem.",
+    "options": [
+      "おきました",
+      "みました",
+      "しまいました",
+      "ありました"
+    ],
+    "correctIndex": 2,
+    "explanation": "〜てしまう (しまいました) expressa ação feita sem querer ou com pesar."
+  },
+  {
+    "id": "pl_n4_19",
+    "level": "N4",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "薬を飲んだ ＿＿＿、まだ熱が下がらない。",
+    "promptSub": "Apesar de ter tomado remédio, a febre ainda não baixou.",
+    "options": [
+      "ので",
+      "のに",
+      "から",
+      "なら"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜のに expressa contraste inesperado ou frustração ('apesar de / embora')."
+  },
+  {
+    "id": "pl_n4_20",
+    "level": "N4",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "日本語が上手に ＿＿＿ なりました。",
+    "promptSub": "Passei a conseguir falar japonês bem.",
+    "options": [
+      "話せるように",
+      "話すために",
+      "話したそうに",
+      "話してばかり"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verbo potencial + ようになる indica passar a conseguir fazer algo (mudança de capacidade)."
+  },
+  {
+    "id": "pl_n3_01",
+    "level": "N3",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "影響",
+    "options": [
+      "Influência / impacto",
+      "Sombra",
+      "Resposta",
+      "Esforço"
+    ],
+    "correctIndex": 0,
+    "explanation": "影響 (えいきょう / eikyou) significa 'influência / efeito / impacto'."
+  },
+  {
+    "id": "pl_n3_02",
+    "level": "N3",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "確認",
+    "options": [
+      "Comparação",
+      "Confirmação / verificação",
+      "Negação",
+      "Aprovação"
+    ],
+    "correctIndex": 1,
+    "explanation": "確認 (かくにん / kakunin) significa 'confirmação / checagem'."
+  },
+  {
+    "id": "pl_n3_03",
+    "level": "N3",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "我慢",
+    "options": [
+      "Orgulho",
+      "Pressa",
+      "Paciência / aguentar firme",
+      "Desistência"
+    ],
+    "correctIndex": 2,
+    "explanation": "我慢 (がまん / gaman) significa 'suportar / aguentar / ter paciência'."
+  },
+  {
+    "id": "pl_n3_04",
+    "level": "N3",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "諦める",
+    "options": [
+      "Insistir",
+      "Esperar",
+      "Confiar",
+      "Desistir"
+    ],
+    "correctIndex": 3,
+    "explanation": "諦める (あきらめる / akirameru) significa 'desistir / abrir mão'."
+  },
+  {
+    "id": "pl_n3_05",
+    "level": "N3",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "状況",
+    "options": [
+      "じょうきょう",
+      "じょうたい",
+      "じょうけん",
+      "じょうほう"
+    ],
+    "correctIndex": 0,
+    "explanation": "状況 lê-se じょうきょう (joukyou) e significa 'situação / circunstância'."
+  },
+  {
+    "id": "pl_n3_06",
+    "level": "N3",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "偶然",
+    "options": [
+      "とうぜん",
+      "ぐうぜん",
+      "しぜん",
+      "ぜんぜん"
+    ],
+    "correctIndex": 1,
+    "explanation": "偶然 lê-se ぐうぜん (guuzen) e significa 'por acaso / coincidência'."
+  },
+  {
+    "id": "pl_n3_07",
+    "level": "N3",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "抱える",
+    "options": [
+      "かぞえる",
+      "かんがえる",
+      "かかえる",
+      "かなえる"
+    ],
+    "correctIndex": 2,
+    "explanation": "抱える lê-se かかえる (kakaeru) e significa 'segurar nos braços / carregar'."
+  },
+  {
+    "id": "pl_n3_08",
+    "level": "N3",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "先生 ＿＿＿、試験に合格できました。",
+    "promptSub": "Graças ao professor, consegui passar na prova.",
+    "options": [
+      "のおかげで",
+      "のせいで",
+      "のかわりに",
+      "のわりに"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜おかげで expressa gratidão por um resultado positivo ('graças a...')."
+  },
+  {
+    "id": "pl_n3_09",
+    "level": "N3",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "寝不足 ＿＿＿、頭が痛い。",
+    "promptSub": "Por culpa da falta de sono, estou com dor de cabeça.",
+    "options": [
+      "のおかげで",
+      "のせいで",
+      "にとって",
+      "によって"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜せいで indica culpa/causa de um resultado negativo."
+  },
+  {
+    "id": "pl_n3_10",
+    "level": "N3",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "どんなに忙しくても、家族と ＿＿＿ ようにしている。",
+    "promptSub": "Por mais ocupado que esteja, procuro conversar (mutuamente) com a família.",
+    "options": [
+      "話し切る",
+      "話し合う",
+      "話し抜く",
+      "話し込む"
+    ],
+    "correctIndex": 1,
+    "explanation": "Raiz + 合う (話し合う) indica ação mútua: 'conversar / discutir juntos'."
+  },
+  {
+    "id": "pl_n3_11",
+    "level": "N3",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "誤解",
+    "options": [
+      "Mal-entendido",
+      "Solução",
+      "Descoberta",
+      "Acordo"
+    ],
+    "correctIndex": 0,
+    "explanation": "誤解 (ごかい / gokai) significa 'mal-entendido / interpretação errada'."
+  },
+  {
+    "id": "pl_n3_12",
+    "level": "N3",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "矛盾",
+    "options": [
+      "Equilíbrio",
+      "Contradição",
+      "Semelhança",
+      "Conclusão"
+    ],
+    "correctIndex": 1,
+    "explanation": "矛盾 (むじゅん / mujun) significa 'contradição / inconsistência'."
+  },
+  {
+    "id": "pl_n3_13",
+    "level": "N3",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "憧れる",
+    "options": [
+      "Temer",
+      "Lamentar",
+      "Admirar / almejar",
+      "Desconfiar"
+    ],
+    "correctIndex": 2,
+    "explanation": "憧れる (あこがれる / akogareru) significa 'admirar profundamente / aspirar a'."
+  },
+  {
+    "id": "pl_n3_14",
+    "level": "N3",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "雰囲気",
+    "options": [
+      "ふいんき",
+      "ふんいき",
+      "ぶんき",
+      "かぜき"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leitura correta de 雰囲気 ('atmosfera / clima') é ふんいき (fun'iki)."
+  },
+  {
+    "id": "pl_n3_15",
+    "level": "N3",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "緊張",
+    "options": [
+      "きんちょう",
+      "きんじょ",
+      "しんちょう",
+      "けんちょう"
+    ],
+    "correctIndex": 0,
+    "explanation": "緊張 lê-se きんちょう (kinchou) e significa 'tensão / nervosismo'."
+  },
+  {
+    "id": "pl_n3_16",
+    "level": "N3",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "頼る",
+    "options": [
+      "たのむ",
+      "たよる",
+      "たおる",
+      "まもる"
+    ],
+    "correctIndex": 1,
+    "explanation": "頼る lê-se たよる (tayoru) e significa 'depender de / contar com'."
+  },
+  {
+    "id": "pl_n3_17",
+    "level": "N3",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "傾向",
+    "options": [
+      "けいけん",
+      "けいかく",
+      "けいこう",
+      "こうけい"
+    ],
+    "correctIndex": 2,
+    "explanation": "傾向 lê-se けいこう (keikou) e significa 'tendência / inclinação'."
+  },
+  {
+    "id": "pl_n3_18",
+    "level": "N3",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "たとえ失敗した ＿＿＿、挑戦する価値がある。",
+    "promptSub": "Mesmo que eu falhe, vale a pena tentar.",
+    "options": [
+      "としても",
+      "おかげで",
+      "ばかりに",
+      "うちに"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜としても significa 'mesmo que / ainda que' diante de uma hipótese."
+  },
+  {
+    "id": "pl_n3_19",
+    "level": "N3",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "このレストランは安い ＿＿＿、料理がとてもおいしい。",
+    "promptSub": "Para o preço barato que tem, a comida é muito gostosa.",
+    "options": [
+      "せいで",
+      "わりに",
+      "まま",
+      "ほど"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜わりに indica algo surpreendente em comparação ao esperado ('para um X...')."
+  },
+  {
+    "id": "pl_n3_20",
+    "level": "N3",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "彼がこの計画を知らない ＿＿＿ がない。",
+    "promptSub": "Não há a menor chance de ele não saber deste plano.",
+    "options": [
+      "ため",
+      "こと",
+      "はず",
+      "まま"
+    ],
+    "correctIndex": 2,
+    "explanation": "〜はずがない expressa certeza negativa ('não pode ser / é impossível que...')."
+  },
+  {
+    "id": "pl_n2_01",
+    "level": "N2",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "把握",
+    "options": [
+      "Compreender / ter domínio sobre",
+      "Abandonar",
+      "Ignorar",
+      "Adiar"
+    ],
+    "correctIndex": 0,
+    "explanation": "把握 (はあく / haaku) significa 'apreender / compreender plenamente a situação'."
+  },
+  {
+    "id": "pl_n2_02",
+    "level": "N2",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "妥協",
+    "options": [
+      "Competição",
+      "Concessão / acordo mútuo",
+      "Recusa",
+      "Reclamação"
+    ],
+    "correctIndex": 1,
+    "explanation": "妥協 (だきょう / dakyou) significa 'ceder / chegar a um meio-termo'."
+  },
+  {
+    "id": "pl_n2_03",
+    "level": "N2",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "躊躇",
+    "options": [
+      "Determinação",
+      "Pressa",
+      "Hesitação",
+      "Alívio"
+    ],
+    "correctIndex": 2,
+    "explanation": "躊躇 (ちゅうちょ / chuucho) significa 'hesitação / vacilar'."
+  },
+  {
+    "id": "pl_n2_04",
+    "level": "N2",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "損なう",
+    "options": [
+      "Melhorar",
+      "Substituir",
+      "Proteger",
+      "Prejudicar / danificar"
+    ],
+    "correctIndex": 3,
+    "explanation": "損なう (そこなう / sokonau) significa 'prejudicar / estragar' (ex.: 健康を損なう)."
+  },
+  {
+    "id": "pl_n2_05",
+    "level": "N2",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "曖昧",
+    "options": [
+      "あいまい",
+      "あいまつ",
+      "あんまい",
+      "えいまい"
+    ],
+    "correctIndex": 0,
+    "explanation": "曖昧 lê-se あいまい (aimai) e significa 'vago / ambíguo'."
+  },
+  {
+    "id": "pl_n2_06",
+    "level": "N2",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "執着",
+    "options": [
+      "しゅうちゃく",
+      "しっちゃく",
+      "しゅちゃく",
+      "じゅうちゃく"
+    ],
+    "correctIndex": 0,
+    "explanation": "執着 lê-se しゅうちゃく (shuuchaku) e significa 'apego / obsessão'."
+  },
+  {
+    "id": "pl_n2_07",
+    "level": "N2",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "補う",
+    "options": [
+      "うしなう",
+      "おぎなう",
+      "ともなう",
+      "になう"
+    ],
+    "correctIndex": 1,
+    "explanation": "補う lê-se おぎなう (oginau) e significa 'compensar / suprir o que falta'."
+  },
+  {
+    "id": "pl_n2_08",
+    "level": "N2",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "嫌いな ＿＿＿ が、今はあまり食べたくない。",
+    "promptSub": "Não é que eu não goste, mas agora não estou com vontade de comer.",
+    "options": [
+      "わけではない",
+      "に違いない",
+      "どころではない",
+      "わけにはいかない"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜わけではない nega parcialmente uma conclusão ('não significa que / não é que...')."
+  },
+  {
+    "id": "pl_n2_09",
+    "level": "N2",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "激しい雨 ＿＿＿、試合は予定通り行われた。",
+    "promptSub": "Apesar da chuva intensa, a partida ocorreu conforme o previsto.",
+    "options": [
+      "にしたがって",
+      "にもかかわらず",
+      "にくわえて",
+      "にもとづいて"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜にもかかわらず significa 'apesar de / não obstante' em tom formal."
+  },
+  {
+    "id": "pl_n2_10",
+    "level": "N2",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "年をとる ＿＿＿、時間の流れが速く感じられる。",
+    "promptSub": "À medida que envelhecemos, o tempo parece passar mais rápido.",
+    "options": [
+      "につれて",
+      "にたいして",
+      "にかぎって",
+      "にわたって"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜につれて expressa uma mudança paralela e gradual ('à medida que A, B')."
+  },
+  {
+    "id": "pl_n2_11",
+    "level": "N2",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "偏見",
+    "options": [
+      "Preconceito / viés",
+      "Perspectiva ampla",
+      "Descoberta",
+      "Saudade"
+    ],
+    "correctIndex": 0,
+    "explanation": "偏見 (へんけん / henken) significa 'preconceito / opinião enviesada'."
+  },
+  {
+    "id": "pl_n2_12",
+    "level": "N2",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "経緯",
+    "options": [
+      "Distância",
+      "Circunstâncias / histórico de como algo ocorreu",
+      "Resultado final",
+      "Orçamento"
+    ],
+    "correctIndex": 1,
+    "explanation": "経緯 (けいい / keii) refere-se à sequência de fatos/detalhes que levaram a algo."
+  },
+  {
+    "id": "pl_n2_13",
+    "level": "N2",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "怠る",
+    "options": [
+      "Esforçar-se",
+      "Atrasar-se",
+      "Negligenciar / descuidar-se",
+      "Lembrar-se"
+    ],
+    "correctIndex": 2,
+    "explanation": "怠る (おこたる / okotaru) significa 'negligenciar um dever ou cuidado'."
+  },
+  {
+    "id": "pl_n2_14",
+    "level": "N2",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "相殺",
+    "options": [
+      "そうさつ",
+      "そうさい",
+      "あいさつ",
+      "しょうさい"
+    ],
+    "correctIndex": 1,
+    "explanation": "相殺 lê-se そうさい (sousai) e significa 'compensar-se / anular mutuamente'."
+  },
+  {
+    "id": "pl_n2_15",
+    "level": "N2",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "貫く",
+    "options": [
+      "つらぬく",
+      "つぶやく",
+      "つづく",
+      "かたむく"
+    ],
+    "correctIndex": 0,
+    "explanation": "貫く lê-se つらぬく (tsuranuku) e significa 'atravessar / manter firme até o fim'."
+  },
+  {
+    "id": "pl_n2_16",
+    "level": "N2",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "頻繁",
+    "options": [
+      "びんぱん",
+      "ひんぱん",
+      "はんぷく",
+      "ひんはん"
+    ],
+    "correctIndex": 1,
+    "explanation": "頻繁 lê-se ひんぱん (hinpan) e significa 'frequente / constante'."
+  },
+  {
+    "id": "pl_n2_17",
+    "level": "N2",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "偽る",
+    "options": [
+      "あやまる",
+      "ことわる",
+      "いつわる",
+      "うたがう"
+    ],
+    "correctIndex": 2,
+    "explanation": "偽る lê-se いつわる (itsuwaru) e significa 'falsificar / mentir / enganar'."
+  },
+  {
+    "id": "pl_n2_18",
+    "level": "N2",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "このまま放置すれば、大きな事故になり ＿＿＿。",
+    "promptSub": "Se deixarmos como está, há risco de virar um grande acidente.",
+    "options": [
+      "かねない",
+      "がたい",
+      "っこない",
+      "ざるを得ない"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raiz + かねない expressa o risco de um resultado indesejado acontecer."
+  },
+  {
+    "id": "pl_n2_19",
+    "level": "N2",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "彼は漢字 ＿＿＿、ひらがなさえまだ読めない。",
+    "promptSub": "Longe de ler kanji, ele ainda não lê nem hiragana.",
+    "options": [
+      "どころか",
+      "ばかりか",
+      "ばかりに",
+      "どころで"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜どころか ('longe de / muito menos') contrasta um nível com algo ainda mais extremo."
+  },
+  {
+    "id": "pl_n2_20",
+    "level": "N2",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "みんなとよく相談した ＿＿＿、結論を出します。",
+    "promptSub": "Depois de consultar bem a todos, chegaremos a uma conclusão.",
+    "options": [
+      "うえで",
+      "うちに",
+      "あげく",
+      "わりに"
+    ],
+    "correctIndex": 0,
+    "explanation": "Forma -ta + うえで significa 'depois de fazer X (como base para Y)'."
+  },
+  {
+    "id": "pl_n1_01",
+    "level": "N1",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "顕著",
+    "options": [
+      "Notável / evidente / acentuado",
+      "Discreto",
+      "Obscuro",
+      "Provisório"
+    ],
+    "correctIndex": 0,
+    "explanation": "顕著 (けんちょ / kencho) significa 'marcante / evidente / pronunciado'."
+  },
+  {
+    "id": "pl_n1_02",
+    "level": "N1",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "懸念",
+    "options": [
+      "Nostalgia",
+      "Preocupação / apreensão",
+      "Gratidão",
+      "Entusiasmo"
+    ],
+    "correctIndex": 1,
+    "explanation": "懸念 (けねん / kenen) significa 'apreensão / preocupação / receio'."
+  },
+  {
+    "id": "pl_n1_03",
+    "level": "N1",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "模索",
+    "options": [
+      "Cópia exata",
+      "Rejeição",
+      "Busca tateante / procurar saída",
+      "Negociação"
+    ],
+    "correctIndex": 2,
+    "explanation": "模索 (もさく / mosaku) significa 'tatear em busca de solução / explorar caminhos'."
+  },
+  {
+    "id": "pl_n1_04",
+    "level": "N1",
+    "tier": 1,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "覆す",
+    "options": [
+      "Confirmar",
+      "Esconder",
+      "Repetir",
+      "Reverter / derrubar (decisão/teoria)"
+    ],
+    "correctIndex": 3,
+    "explanation": "覆す (くつがえす / kutsugaesu) significa 'virar do avesso / derrubar / anular'."
+  },
+  {
+    "id": "pl_n1_05",
+    "level": "N1",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "頓挫",
+    "options": [
+      "とんざ",
+      "だざ",
+      "どんざ",
+      "とんさく"
+    ],
+    "correctIndex": 0,
+    "explanation": "頓挫 lê-se とんざ (tonza) e significa 'impasse / fracasso súbito de um plano'."
+  },
+  {
+    "id": "pl_n1_06",
+    "level": "N1",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "網羅",
+    "options": [
+      "あみら",
+      "もうら",
+      "ぼうら",
+      "こうら"
+    ],
+    "correctIndex": 1,
+    "explanation": "網羅 lê-se もうら (moura) e significa 'abranger completamente / cobrir tudo'."
+  },
+  {
+    "id": "pl_n1_07",
+    "level": "N1",
+    "tier": 1,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "培う",
+    "options": [
+      "うやまう",
+      "ともなう",
+      "つちかう",
+      "あじわう"
+    ],
+    "correctIndex": 2,
+    "explanation": "培う lê-se つちかう (tsuchikau) e significa 'cultivar / nutrir (habilidade, confiança)'."
+  },
+  {
+    "id": "pl_n1_08",
+    "level": "N1",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "予算が足りないため、計画を見直さ ＿＿＿。",
+    "promptSub": "Por falta de orçamento, não temos escolha senão rever o plano.",
+    "options": [
+      "ざるを得ない",
+      "ないではすまない",
+      "きれない",
+      "かねない"
+    ],
+    "correctIndex": 0,
+    "explanation": "Forma -nai (sem ない) + ざるを得ない significa 'não ter escolha senão / ver-se obrigado a'."
+  },
+  {
+    "id": "pl_n1_09",
+    "level": "N1",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "東京公演 ＿＿＿、全国ツアーが始まった。",
+    "promptSub": "Começando pelo show em Tóquio, iniciou-se a turnê nacional.",
+    "options": [
+      "をめぐって",
+      "を皮切りに",
+      "をよそに",
+      "をものともせず"
+    ],
+    "correctIndex": 1,
+    "explanation": "〜を皮切りに indica o ponto de partida que desencadeia uma série de eventos."
+  },
+  {
+    "id": "pl_n1_10",
+    "level": "N1",
+    "tier": 1,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "このような繊細な表現は、彼女 ＿＿＿ のものだ。",
+    "promptSub": "Uma expressão tão delicada assim é algo exclusivo dela.",
+    "options": [
+      "ならでは",
+      "なりとも",
+      "ながらに",
+      "にしては"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜ならでは indica algo único/característico que só existe naquela pessoa ou lugar."
+  },
+  {
+    "id": "pl_n1_11",
+    "level": "N1",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "乖離",
+    "options": [
+      "Distanciamento / discrepância",
+      "Fusão completa",
+      "Reconciliação",
+      "Estabilidade"
+    ],
+    "correctIndex": 0,
+    "explanation": "乖離 (かいり / kairi) significa 'divergência / afastamento' (ex.: 理想と現実の乖離)."
+  },
+  {
+    "id": "pl_n1_12",
+    "level": "N1",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "斟酌",
+    "options": [
+      "Severidade",
+      "Consideração / levar em conta circunstâncias",
+      "Indiferença",
+      "Pressa excessiva"
+    ],
+    "correctIndex": 1,
+    "explanation": "斟酌 (しんしゃく / shinshaku) significa 'ponderar / levar em consideração o contexto'."
+  },
+  {
+    "id": "pl_n1_13",
+    "level": "N1",
+    "tier": 2,
+    "skill": "vocab",
+    "questionLabel": "Qual é o significado?",
+    "prompt": "蔑ろにする",
+    "options": [
+      "Valorizar ao extremo",
+      "Apoiar em segredo",
+      "Tratar com descaso / desprezar",
+      "Substituir às pressas"
+    ],
+    "correctIndex": 2,
+    "explanation": "蔑ろにする (ないがしろにする / naigashiro ni suru) significa 'menosprezar / ignorar com descaso'."
+  },
+  {
+    "id": "pl_n1_14",
+    "level": "N1",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "軋轢",
+    "options": [
+      "きしれき",
+      "あつれき",
+      "さつれき",
+      "れつれき"
+    ],
+    "correctIndex": 1,
+    "explanation": "軋轢 lê-se あつれき (atsureki) e significa 'atrito / conflito entre pessoas'."
+  },
+  {
+    "id": "pl_n1_15",
+    "level": "N1",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "賄う",
+    "options": [
+      "まかなう",
+      "あがなう",
+      "つぐなう",
+      "うらなう"
+    ],
+    "correctIndex": 0,
+    "explanation": "賄う lê-se まかなう (makanau) e significa 'custear / prover despesas ou refeições'."
+  },
+  {
+    "id": "pl_n1_16",
+    "level": "N1",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "捗る",
+    "options": [
+      "すすむ",
+      "はかどる",
+      "とどこおる",
+      "さかのぼる"
+    ],
+    "correctIndex": 1,
+    "explanation": "捗る lê-se はかどる (hakadoru) e significa 'render bem / avançar rápido (um trabalho)'."
+  },
+  {
+    "id": "pl_n1_17",
+    "level": "N1",
+    "tier": 2,
+    "skill": "leitura",
+    "questionLabel": "Como se lê este kanji?",
+    "prompt": "佇む",
+    "options": [
+      "たじろぐ",
+      "すくむ",
+      "たたずむ",
+      "うなずく"
+    ],
+    "correctIndex": 2,
+    "explanation": "佇む lê-se たたずむ (tatazumu) e significa 'parar em silêncio / ficar parado contemplando'."
+  },
+  {
+    "id": "pl_n1_18",
+    "level": "N1",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "悪天候により、イベントの中止を ＿＿＿。",
+    "promptSub": "Devido ao mau tempo, fomos forçados a cancelar o evento.",
+    "options": [
+      "余儀なくされた",
+      "ものともしなかった",
+      "よそにした",
+      "禁じ得なかった"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜を余儀なくされる significa 'ser forçado pelas circunstâncias a fazer algo'."
+  },
+  {
+    "id": "pl_n1_19",
+    "level": "N1",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "彼の態度は失礼 ＿＿＿ ものだった。",
+    "promptSub": "A atitude dele foi extremamente grosseira.",
+    "options": [
+      "極まる",
+      "極まりない",
+      "きらいがある",
+      "にたえない"
+    ],
+    "correctIndex": 1,
+    "explanation": "Adjetivo-na + 極まりない (きわまりない) significa 'extremamente / sem limites'."
+  },
+  {
+    "id": "pl_n1_20",
+    "level": "N1",
+    "tier": 2,
+    "skill": "gramatica",
+    "questionLabel": "Complete a frase",
+    "prompt": "周りの反対 ＿＿＿、彼は自分の夢を追い続けた。",
+    "promptSub": "Ignorando a oposição ao redor, ele continuou perseguindo seu sonho.",
+    "options": [
+      "をよそに",
+      "を皮切りに",
+      "にかこつけて",
+      "にひきかえ"
+    ],
+    "correctIndex": 0,
+    "explanation": "〜をよそに significa 'sem se importar com / ignorando (críticas, preocupações alheias)'."
+  }
+]

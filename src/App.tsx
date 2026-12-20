@@ -1,12 +1,17 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { catalog } from './data/catalog';
+import {
+  getDueSrsItems,
+  resurrectSrsItem,
+  updateSrsItemExtras,
+} from './services/srsService';
 import {
   exportUserStateJson,
   importUserStateJson,
   loadUserState,
   saveUserState,
-} from './services/storageService';
-import { Sidebar, type AppTab } from './components/Sidebar';
+} from './services/storageService-srs';
+import { Sidebar, type AppTab } from './components/Sidebar-srs';
 import { SongCard } from './components/SongCard';
 import { KanaDrawer } from './components/KanaDrawer';
 import { HomePage } from './pages/HomePage';
@@ -14,8 +19,13 @@ import { SongPage } from './pages/SongPage';
 import { DictionaryPage } from './pages/DictionaryPage';
 import { CadernoPage } from './pages/CadernoPage';
 import { PlaylistsPage } from './pages/PlaylistsPage';
-import { PracticePage, type QuizSource } from './pages/PracticePage';
-import type { ClassifiedJlptLevel, UserState } from './types';
+import { PracticePage, type QuizSource } from './pages/PracticePage-srs';
+import type {
+  ClassifiedJlptLevel,
+  PlacementAttempt,
+  SrsItem,
+  UserState,
+} from './types';
 
 export default function App() {
   const [userState, setUserState] = useState<UserState>(() => loadUserState());
@@ -30,6 +40,11 @@ export default function App() {
   useEffect(() => {
     saveUserState(userState);
   }, [userState]);
+
+  const dueReviewsCount = useMemo(
+    () => getDueSrsItems(userState.srs).length,
+    [userState.srs]
+  );
 
   function handleSelectTab(tab: AppTab) {
     setSelectedSongId(null);
@@ -152,6 +167,66 @@ export default function App() {
     });
   }
 
+  function handleRecordSrsResult(updatedItem: SrsItem, markAsKnown: boolean) {
+    setUserState((prev) => {
+      const nextConhecidas =
+        markAsKnown && !prev.conhecidas.includes(updatedItem.entryId)
+          ? [...prev.conhecidas, updatedItem.entryId]
+          : prev.conhecidas;
+
+      return {
+        ...prev,
+        conhecidas: nextConhecidas,
+        srs: {
+          ...prev.srs,
+          [updatedItem.entryId]: updatedItem,
+        },
+      };
+    });
+  }
+
+  function handleResurrectSrsItem(entryId: string) {
+    setUserState((prev) => {
+      const current = prev.srs[entryId];
+      if (!current) return prev;
+
+      return {
+        ...prev,
+        conhecidas: prev.conhecidas.filter((id) => id !== entryId),
+        srs: {
+          ...prev.srs,
+          [entryId]: resurrectSrsItem(current),
+        },
+      };
+    });
+  }
+
+  function handleUpdateSrsExtras(
+    entryId: string,
+    patch: { synonyms?: string[]; note?: string }
+  ) {
+    setUserState((prev) => ({
+      ...prev,
+      srs: {
+        ...prev.srs,
+        [entryId]: updateSrsItemExtras(prev.srs[entryId], entryId, patch),
+      },
+    }));
+  }
+
+  function handleCompletePlacement(attempt: PlacementAttempt) {
+    setUserState((prev) => ({
+      ...prev,
+      nivelAtual: attempt.level,
+      placement: {
+        currentLevel: attempt.level,
+        currentScore: attempt.score,
+        lastTakenAt: attempt.takenAt,
+        history: [...(prev.placement?.history ?? []), attempt].slice(-20),
+      },
+    }));
+  }
+
   function handleExportBackup() {
     const json = exportUserStateJson(userState);
     const blob = new Blob([json], { type: 'application/json' });
@@ -207,6 +282,7 @@ export default function App() {
         favoritosCount={userState.favoritos.length}
         playlistsCount={userState.playlists.length}
         cadernoCount={userState.caderno.length}
+        dueReviewsCount={dueReviewsCount}
         isKanaOpen={isKanaOpen}
         onOpenKana={() => setIsKanaOpen((prev) => !prev)}
         onExportBackup={handleExportBackup}
@@ -287,10 +363,18 @@ export default function App() {
             cadernoIds={userState.caderno}
             playlists={userState.playlists}
             notasSimulados={userState.notasSimulados}
+            srs={userState.srs}
+            userLevel={userState.nivelAtual}
+            placement={userState.placement}
             initialSource={practiceSource}
             initialPlaylistId={practicePlaylistId}
             onToggleCaderno={handleToggleCaderno}
             onSaveQuizScore={handleSaveQuizScore}
+            onRecordSrsResult={handleRecordSrsResult}
+            onResurrectSrsItem={handleResurrectSrsItem}
+            onUpdateSrsExtras={handleUpdateSrsExtras}
+            onCompletePlacement={handleCompletePlacement}
+            onSelectSong={handleSelectSong}
           />
         )}
       </main>

@@ -569,5 +569,612 @@
       }
     ],
     "dicaFinal": "Quando bater o olho numa palavra em katakana que não parece inglês nenhum, leia em voz alta devagar: pode ser uma palavra japonesa comum estilizada (tipo ココロ = 心) ou uma onomatopeia de sensação!"
+  },
+  {
+    "id": "art_auxiliares_raiz",
+    "categoria": "verbos",
+    "titulo": "Auxiliares na Raiz do Verbo: 〜合う e 〜きる",
+    "subtitulo": "Como dois verbos auxiliares super comuns em músicas transformam ações comuns em ações mútuas ou levadas ao limite",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "auxiliares",
+      "合う",
+      "きる",
+      "raiz",
+      "masu-stem",
+      "verbos compostos",
+      "n3",
+      "n2"
+    ],
+    "resumo": "Em músicas como Charles, a raiz do verbo (masu-stem) se junta a auxiliares que mudam toda a carga da frase. Dominar 〜合う e 〜きる já destrava dezenas de verbos compostos sem precisar decorar cada um isoladamente.",
+    "secoes": [
+      {
+        "subtitulo": "1. 〜合う (au): fazer algo 'um com o outro' (N3)",
+        "conteudo": "Basta colocar o primeiro verbo na raiz (sem る nos Ichidan; trocando o 'u' final por 'i' nos Godan) e encaixar 合う. O sentido vira automaticamente uma ação mútua ou compartilhada — e é o 合う que recebe a conjugação (合って, 合った, 合わない).",
+        "exemplos": [
+          {
+            "jp": "笑い合って / 許し合って",
+            "romaji": "warai atte / yurushi atte",
+            "traducao": "Sorrindo um para o outro / Perdoando um ao outro"
+          },
+          {
+            "jp": "いがみ合って / 譲り合って",
+            "romaji": "igami atte / yuzuri atte",
+            "traducao": "Brigando um com o outro / Cedendo um ao outro"
+          },
+          {
+            "jp": "騙し合うなんて馬鹿らしいよな",
+            "romaji": "damashi au nante bakarashii yo na",
+            "traducao": "Enganar um ao outro é uma tolice, né"
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. 〜きる (kiru): fazer 'completamente / até o limite' (N2)",
+        "conteudo": "Também ligado à raiz do verbo (geralmente escrito em hiragana como auxiliar), 〜きる indica que a ação chegou ao extremo, sem sobrar nada. Atenção: não confunda com 着る (vestir) — como auxiliar, ele é verbo Godan, então sua forma -te é きって e o passado é きった.",
+        "exemplos": [
+          {
+            "jp": "濁りきっては見えないや",
+            "romaji": "nigori kitte wa mienai ya",
+            "traducao": "Ficando completamente turvo assim, já não consigo ver"
+          },
+          {
+            "jp": "汚れきった言葉を",
+            "romaji": "yogore kitta kotoba wo",
+            "traducao": "Palavras completamente manchadas / corrompidas"
+          }
+        ]
+      },
+      {
+        "subtitulo": "Outros auxiliares famosos que seguem a mesma regra",
+        "conteudo": "Depois que você pega o jeito de encaixar auxiliares na raiz, fica fácil reconhecer a família inteira em qualquer letra:",
+        "destaques": [
+          "〜始める (hajimeru): começar a fazer (ex.: 降り始める = começar a chover).",
+          "〜続ける (tsuzukeru): continuar fazendo (ex.: 歩き続ける = continuar caminhando).",
+          "〜忘れる (wasureru): esquecer de fazer (ex.: 言い忘れる = esquecer de dizer)."
+        ]
+      }
+    ],
+    "dicaFinal": "Nem toda combinação com 〜合う ou 〜きる vai ter verbete fechado no Jisho — se não achar a palavra inteira na busca, corte o final (合う ou きる) e procure só o verbo da frente!"
+  },
+  {
+    "id": "art_forma_potencial",
+    "categoria": "verbos",
+    "titulo": "Forma Potencial: 'Poder' ou 'Conseguir Fazer'",
+    "subtitulo": "Como transformar qualquer verbo para expressar capacidade ou possibilidade — e reconhecer formas como 悩める e 変われない",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "potencial",
+      "conjugação",
+      "godan",
+      "ichidan",
+      "悩める",
+      "変われない",
+      "られる"
+    ],
+    "resumo": "Em vez de usar um verbo separado como 'poder' ou 'conseguir', o japonês muda o próprio final do verbo. É uma das conjugações mais úteis para ler letras de música sem travar.",
+    "secoes": [
+      {
+        "subtitulo": "Como formar nos 3 grupos de verbos",
+        "conteudo": "A regra depende do grupo do verbo (Godan, Ichidan ou irregular):",
+        "destaques": [
+          "Verbos Godan (-u): troca o som final de 'u' para 'e' + る → 悩む (nayamu) → 悩める (nayameru, poder se preocupar); 変わる (kawaru) → 変われる (kawareru, conseguir mudar); 行く → 行ける (conseguir ir).",
+          "Verbos Ichidan (-ru): tira o る e coloca られる → 食べる → 食べられる (poder comer). Na fala casual e em músicas, o ら costuma cair (食べれる, 見れる — chamado de ra-nuki).",
+          "Irregulares: する → できる (conseguir fazer); 来る (kuru) → 来られる (korareru, conseguir vir)."
+        ]
+      },
+      {
+        "subtitulo": "Regra de ouro: todo verbo potencial vira Ichidan",
+        "conteudo": "Depois de passar um verbo para a forma potencial, conjugá-lo para o negativo ou passado fica muito fácil — basta tirar o る final como em qualquer verbo Ichidan:",
+        "exemplos": [
+          {
+            "jp": "こんな風に悩めるのかな (悩む → 悩める)",
+            "romaji": "konna fuu ni nayameru no kana",
+            "traducao": "Será que eu consigo me preocupar deste jeito?"
+          },
+          {
+            "jp": "僕等は変われない (変わる → 変われる → 変われない)",
+            "romaji": "bokura wa kawarenai",
+            "traducao": "Nós não conseguimos mudar"
+          }
+        ]
+      },
+      {
+        "subtitulo": "Cuidado para não confundir com outros verbos terminados em -eru",
+        "conteudo": "Nem todo verbo em -eru é potencial! Às vezes é só o par transitivo/intransitivo (como 見える 'ser visível' vs 見られる 'conseguir ver') ou um verbo Ichidan comum (como 忘れる 'esquecer').",
+        "destaques": [
+          "Na forma potencial, o objeto costuma trocar を por が (ex.: 日本語が話せる = conseguir falar japonês).",
+          "Verbos de percepção involuntária como 見える (ser visível) e 聞こえる (ser audível) já carregam a ideia de 'dar para ver/ouvir' naturalmente."
+        ]
+      }
+    ],
+    "dicaFinal": "Se você vir um verbo Godan familiar terminado de repente em '-eru' ou '-enai' (como 悩める, 変われない, 言えない), teste traduzir com 'conseguir / poder' — quase sempre é a forma potencial!"
+  },
+  {
+    "id": "art_teiru_teiku_teshimau",
+    "categoria": "verbos",
+    "titulo": "O Trio da Forma -te: 〜ている, 〜ていく e 〜てしまう",
+    "subtitulo": "Como três auxiliares ligados à forma -te controlam tempo, continuidade, afastamento e emoção nas letras",
+    "tempoLeitura": "5 min",
+    "tags": [
+      "forma-te",
+      "ている",
+      "ていた",
+      "ていく",
+      "てしまう",
+      "でいる",
+      "auxiliares"
+    ],
+    "resumo": "A forma -te não serve só para ligar ações ou fazer pedidos: combinada com いる, いく e しまう, ela cria a maior parte das nuances de tempo e sentimento que aparecem em músicas.",
+    "secoes": [
+      {
+        "subtitulo": "1. 〜ている / 〜ていた (e 〜でいる): ação em curso ou estado contínuo",
+        "conteudo": "Além de indicar algo acontecendo agora ('estou fazendo'), 〜ている descreve um estado que permanece no tempo — por isso verbos como 黙る (calar-se) e わかる (entender) usam 〜ている/〜ていた para dizer 'continuar calado' ou 'já saber'.",
+        "exemplos": [
+          {
+            "jp": "ずっとずっと迷っていた / きっとわかっていた",
+            "romaji": "zutto zutto mayotte ita / kitto wakatte ita",
+            "traducao": "Estive sempre hesitando / Eu já sabia (estado contínuo no passado)"
+          },
+          {
+            "jp": "黙っていよう / 空っぽでいよう",
+            "romaji": "damatte iyou / karappo de iyou",
+            "traducao": "Vou continuar calado / Vou permanecer vazio (forma volitiva de 〜ている e 〜でいる)"
+          },
+          {
+            "jp": "夢を見てる / 描いてた日々",
+            "romaji": "yume wo miteru / egaiteta hibi",
+            "traducao": "Na fala e em músicas, o い cai: 〜ている → 〜てる e 〜ていた → 〜てた"
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. 〜ていく: processo gradual rumo ao futuro",
+        "conteudo": "Combina a forma -te com いく (ir) para mostrar que algo vai mudando ou se afastando progressivamente daqui para frente.",
+        "exemplos": [
+          {
+            "jp": "心を置き去っていく",
+            "romaji": "kokoro wo okisatte iku",
+            "traducao": "Vou deixando meus sentimentos para trás (e seguindo adiante)"
+          },
+          {
+            "jp": "互いの事を忘れていくんだね",
+            "romaji": "tagai no koto wo wasurete iku nda ne",
+            "traducao": "Vamos aos poucos nos esquecendo um do outro, né"
+          }
+        ]
+      },
+      {
+        "subtitulo": "3. 〜てしまう: ação completa, sem volta ou com pesar",
+        "conteudo": "Indica que algo aconteceu até o fim, sem querer ou causando um sentimento de lamento/resignação ('acabar fazendo'). Na fala rápida, costuma contrair para 〜ちゃう / 〜じゃう.",
+        "exemplos": [
+          {
+            "jp": "頬を濡らしてしまうの",
+            "romaji": "hoo wo nurashite shimau no",
+            "traducao": "Acaba molhando as bochechas (involuntário / pesaroso)"
+          },
+          {
+            "jp": "昨日の事も消してしまうなら",
+            "romaji": "kinou no koto mo keshite shimau nara",
+            "traducao": "Se você vai acabar apagando tudo de ontem de vez"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Repare que nos três casos o verbo principal fica congelado na forma -te, e só o auxiliar lá atrás (いる, いく, しまう) muda para passado, negativo ou volitivo. Olhe sempre para o finalzinho do bloco!"
+  },
+  {
+    "id": "art_interrogativos_mo_ka",
+    "categoria": "gramatica",
+    "titulo": "Interrogativos + も ou か: Alguém, Ninguém, Algo e Nada",
+    "subtitulo": "O sistema lógico que cria palavras como 何か, いつか, 誰もいない e 何もない",
+    "tempoLeitura": "3 min",
+    "tags": [
+      "interrogativos",
+      "誰も",
+      "何も",
+      "何か",
+      "いつか",
+      "も",
+      "か"
+    ],
+    "resumo": "Em japonês, você não precisa decorar listas separadas para 'alguém / ninguém / algo / nada / algum dia'. Tudo nasce de uma fórmula simples: palavra de pergunta + か ou も.",
+    "secoes": [
+      {
+        "subtitulo": "Fórmula 1: Interrogativo + か = Indefinido ('algum...')",
+        "conteudo": "Colando か depois de uma palavra de pergunta, você cria ideias indefinidas em frases afirmativas ou perguntas:",
+        "destaques": [
+          "誰 (quem) + か → 誰か (dareka) = alguém.",
+          "何 (o quê) + か → 何か (nanika) = algo / alguma coisa.",
+          "いつ (quando) + か → いつか (itsuka) = algum dia / em algum momento.",
+          "どこ (onde) + か → どこか (dokoka) = em algum lugar."
+        ]
+      },
+      {
+        "subtitulo": "Fórmula 2: Interrogativo + も + Negativo = Negação Total ('nenhum...')",
+        "conteudo": "Quando você troca o か por も e fecha a frase com um verbo ou adjetivo negativo, o sentido vira negação absoluta:",
+        "exemplos": [
+          {
+            "jp": "此処には誰もいない",
+            "romaji": "koko ni wa dare mo inai",
+            "traducao": "Não há ninguém aqui (誰 + も + いない)"
+          },
+          {
+            "jp": "譲り合って何もないな",
+            "romaji": "yuzuri atte nani mo nai na",
+            "traducao": "Cedemos um ao outro e não há nada mesmo (何 + も + ない)"
+          },
+          {
+            "jp": "いつまでも届かない夢",
+            "romaji": "itsumademo todokanai yume",
+            "traducao": "Sonhos que não alcançam nunca / para sempre (いつ + まで + も)"
+          }
+        ]
+      },
+      {
+        "subtitulo": "Dica de leitura para 何 (nani vs nan)",
+        "conteudo": "O kanji 何 muda de leitura dependendo do som que vem depois: antes de も e か ele se lê なに (nani mo, nanika), enquanto antes de sons como d, t, n ou contadores costuma virar なん (ex.: 何だ nanda, 何回 nankai)."
+      }
+    ],
+    "dicaFinal": "Note também o par de verbos de existência nesses exemplos: いない (de いる) para pessoas/seres vivos ('não há ninguém') e ない (negativo de ある) para coisas e abstrações ('não há nada')."
+  },
+  {
+    "id": "art_determinantes_kosoado",
+    "categoria": "gramatica",
+    "titulo": "A Família Ko-So-A-Do e os Determinantes (Rentaishi)",
+    "subtitulo": "O padrão por trás de この, ここ, こんな, それで e そうやって — e o que significa 'Pre-noun adjectival' no Jisho",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "kosoado",
+      "rentaishi",
+      "determinante",
+      "この",
+      "こんな",
+      "ここ",
+      "そう",
+      "それで"
+    ],
+    "resumo": "Muitas palavras pequenininhas que aparecem o tempo todo em músicas pertencem à mesma grade organizada em quatro prefixos: こ, そ, あ e ど. Entender essa grade multiplica seu vocabulário de uma vez.",
+    "secoes": [
+      {
+        "subtitulo": "Os 4 degraus de distância (Ko-So-A-Do)",
+        "conteudo": "O japonês organiza quase todos os demonstrativos seguindo quem está mais perto da coisa ou ideia:",
+        "destaques": [
+          "こ (Ko): perto de quem fala ('este / aqui / assim') → ここ (aqui), この (este), こんな (deste tipo), こうやって (deste jeito).",
+          "そ (So): perto de quem ouve ou algo já citado ('esse / aí / desse jeito') → そこ (aí), その (esse), そんな (desse tipo), そう (assim), それで (com isso / então), そうやって (desse jeito).",
+          "あ (A): longe dos dois ('aquele / lá') → あそこ (lá), あの (aquele), あんな (daquele tipo).",
+          "ど (Do): pergunta ('qual / onde / como?') → どこ (onde), どの (qual), どんな (de que tipo), どう (como)."
+        ]
+      },
+      {
+        "subtitulo": "O que é 'Pre-noun adjectival (rentaishi)' no Jisho?",
+        "conteudo": "Palavras como この/その/あの/どの e こんな/そんな/あんな/どんな aparecem no Jisho como 'Pre-noun adjectival (rentaishi)'. Isso quer dizer apenas uma coisa: elas funcionam como adjetivos, mas SÓ podem existir coladas antes de um substantivo.",
+        "destaques": [
+          "Diferente de um adjetivo-na normal (静か), que pode fechar uma frase (夜は静かだ), um rentaishi nunca fica sozinho nem se conjuga: você diz この街 (esta cidade) e こんな風 (um jeito assim), mas nunca 街はこのだ.",
+          "Por isso, aqui no UtaGaku chamamos essa classe de 'determinante' para ficar mais direto no popup."
+        ]
+      },
+      {
+        "subtitulo": "Exemplos reais ligados na letra",
+        "conteudo": "Veja como a grade Ko-So-A-Do aparece em sequência criando contraste entre 'eu' (こ) e 'você' (そ):",
+        "exemplos": [
+          {
+            "jp": "そうやって昨日の事も / こうやって理想の縁に",
+            "romaji": "souyatte kinou no koto mo / kouyatte risou no fuchi ni",
+            "traducao": "Desse jeito (você) / Deste jeito (eu)"
+          },
+          {
+            "jp": "この街は僕等の夢を見てる",
+            "romaji": "kono machi wa bokura no yume wo miteru",
+            "traducao": "Esta cidade observa os nossos sonhos (この colado em 街)"
+          },
+          {
+            "jp": "こんな風に悩めるのかな / こんな憂いも",
+            "romaji": "konna fuu ni nayameru no kana / konna urei mo",
+            "traducao": "Deste jeito (こんな + 風 + に) / Até uma tristeza assim (こんな + 憂い)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Quando vir uma palavra começando com こ, そ, あ ou ど que você ainda não decorou, olhe o início dela: o prefixo já entrega na hora se está falando de 'aqui/eu', 'aí/você', 'lá' ou de uma pergunta!"
+  },
+  {
+    "id": "art_kanji_dupla_leitura_variantes",
+    "categoria": "kanji",
+    "titulo": "Mesmo Kanji, Outra Palavra — e Mesmo Som, Outro Kanji",
+    "subtitulo": "Por que 風 se lê fuu em こんな風に, por que 笑い合って vira 哂い合って e o uso estético de 此処 e 僕等",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "kanji",
+      "leitura",
+      "風",
+      "方",
+      "笑う",
+      "哂う",
+      "此処",
+      "nuance"
+    ],
+    "resumo": "Nas letras de música, escolher um kanji não é só questão de ortografia — pode mudar completamente a palavra ou injetar uma camada extra de ironia e emoção que o som sozinho não entrega.",
+    "secoes": [
+      {
+        "subtitulo": "1. Mesmo kanji, duas palavras diferentes",
+        "conteudo": "Um único kanji isolado pode representar dois verbetes distintos no dicionário, cada um com leitura, nível JLPT e sentido próprios:",
+        "exemplos": [
+          {
+            "jp": "風: かぜ (vento) vs ふう (jeito / estilo)",
+            "romaji": "kaze vs fuu",
+            "traducao": "Em こんな風に ('deste jeito'), lê-se fuu — nada a ver com vento!"
+          },
+          {
+            "jp": "方: かた (pessoa / maneira) vs ほう (lado / direção)",
+            "romaji": "kata vs hou",
+            "traducao": "Em 静かな方へ ('para o lado silencioso'), lê-se hou."
+          },
+          {
+            "jp": "良い: よい (formal/escrito) vs いい (falado)",
+            "romaji": "yoi vs ii",
+            "traducao": "Em 別に良いんだよ e もう良いか, o kanji 良い quase sempre é cantado como ii."
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. Mesmo som, kanji trocado para mudar o sentimento",
+        "conteudo": "O japonês também tem verbos com a exata mesma pronúncia, mas kanjis diferentes que afinam a emoção da cena. Um exemplo marcante em Charles acontece entre o primeiro refrão e o último verso:",
+        "exemplos": [
+          {
+            "jp": "笑い合ってさよなら → 哂い合ってさよなら",
+            "romaji": "warai atte sayonara",
+            "traducao": "Os dois se cantam igualzinho! Mas 笑う é sorrir/rir normalmente, enquanto 哂う significa rir com desprezo ou escárnio."
+          }
+        ]
+      },
+      {
+        "subtitulo": "3. Palavras de hiragana vestidas em kanji por estilo",
+        "conteudo": "Palavras que no dia a dia quase todo mundo escreve em hiragana (como ここ 'aqui' ou ぼくら 'nós') frequentemente ganham uma roupa literária em kanji dentro de letras Vocaloid e romances:",
+        "destaques": [
+          "此処 = ここ (koko, aqui) — mais dramático e visualmente pesado que ここ.",
+          "僕等 = ぼくら (bokura, nós) — forma em kanji de 僕ら.",
+          "Dica no Jisho: se um kanji tem duas leituras famosas e só aparece a mais comum, pesquise o kanji + espaço + leitura (ex.: 風 ふう) para achar o verbete exato."
+        ]
+      }
+    ],
+    "dicaFinal": "Sempre que ouvir uma palavra conhecida na música mas estranhar o kanji na letra (como 哂い合って ou 謳って), pare para olhar o kanji no dicionário: quase sempre o compositor colocou uma pista emocional escondida ali."
+  },
+  {
+    "id": "art_jogos_som_particulas_finais",
+    "categoria": "musica",
+    "titulo": "Partículas Finais, Tom de Desabafo e Jogos de Som",
+    "subtitulo": "Como や, な, かな e よな moldam o clima do verso — e como letras emendam uma linha na outra pelo som",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "partículas finais",
+      "や",
+      "な",
+      "かな",
+      "よな",
+      "jogos de som",
+      "música",
+      "poético"
+    ],
+    "resumo": "Quem olha só para a tradução em inglês ou português perde metade da graça de uma letra japonesa: as partículas finais carregam suspiros, resignação e até rimas escondidas entre versos.",
+    "secoes": [
+      {
+        "subtitulo": "O mapa emocional das partículas finais mais comuns",
+        "conteudo": "No fim da frase, cada sílaba muda o jeito como o narrador fala consigo mesmo ou com a outra pessoa:",
+        "destaques": [
+          "かな / のかな: dúvida íntima consigo mesmo ('será que...?' — 悩めるのかな).",
+          "や (após negativo/frase casual): resignação leve, 'fazer o quê / deixa pra lá' (見えないや).",
+          "な: suspiro reflexivo ou desabafo consigo mesmo (きりがないな, 何もないな).",
+          "よな: junta ênfase (よ) com reflexão (な) — equivale a um 'né / não é mesmo?' bem coloquial (馬鹿らしいよな).",
+          "んだね / んだよ: constatação emocionada ('então é assim mesmo, né' / 'tudo bem, viu')."
+        ]
+      },
+      {
+        "subtitulo": "Cuidado com os três 'な' diferentes!",
+        "conteudo": "A sílaba な aparece em três lugares completamente diferentes — olhar o que vem antes e depois resolve a dúvida na hora:",
+        "destaques": [
+          "Entre adjetivo-na e substantivo (静かな方): é a cola do adjetivo-na, não partícula final.",
+          "No fim da frase após adjetivo ou negativo (きりがないな, 馬鹿らしいよな): desabafo / reflexão.",
+          "No fim da frase após verbo na forma de dicionário (行くな！, 忘れるな！): proibição forte ('não vá!', 'não esqueça!')."
+        ]
+      },
+      {
+        "subtitulo": "Jogos de som entre versos (o truque do refrão de Charles)",
+        "conteudo": "Compositores adoram aproveitar o som da última partícula de um verso para ecoar a primeira palavra do verso seguinte, criando uma costura musical:",
+        "exemplos": [
+          {
+            "jp": "見えないや → 嫌 嫌",
+            "romaji": "miena[i ya] → [iya iya]",
+            "traducao": "O final '-i ya' de 見えないや ecoa direto no 'iya iya' (não, não) da linha abaixo."
+          },
+          {
+            "jp": "きりがないな → 否 否",
+            "romaji": "kirigana[i na] → [ina ina]",
+            "traducao": "O final '-i na' de きりがないな costura direto no 'ina ina' (não, não) do verso seguinte."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Quando uma letra repetir uma partícula final aparentemente 'sobrando' (como や ou な), leia em voz alta juntando com o início da linha de baixo — muitas vezes o ritmo e o trocadilho sonoro aparecem na hora!"
+  },
+  {
+    "id": "art_modificar_substantivos",
+    "categoria": "gramatica",
+    "titulo": "Verbos que Viram 'Adjetivos': Orações Relativas sem 'Que'",
+    "subtitulo": "Por que o japonês não usa nenhuma palavra para 'que' e como ler blocos longos antes de um substantivo sem se perder",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "orações relativas",
+      "substantivo",
+      "modificador",
+      "forma simples",
+      "leitura",
+      "estrutura"
+    ],
+    "resumo": "Em português dizemos 'sonhos QUE não alcançam' ou 'dias QUE desenhávamos'. Em japonês, a palavra 'que' simplesmente não existe: você pega o verbo (ou a frase inteira) na forma simples e encosta direto na frente do substantivo.",
+    "secoes": [
+      {
+        "subtitulo": "A ordem invertida em relação ao português",
+        "conteudo": "Tudo o que descreve um substantivo em japonês vem ANTES dele — seja um adjetivo curtinho ou uma frase inteira com verbo conjugado no presente, negativo ou passado.",
+        "exemplos": [
+          {
+            "jp": "届かない夢 (届かない + 夢)",
+            "romaji": "todokanai yume",
+            "traducao": "Sonhos que não alcançam (verbo negativo antes de 夢)"
+          },
+          {
+            "jp": "昨日読んだ本 (昨日読んだ + 本)",
+            "romaji": "kinou yonda hon",
+            "traducao": "O livro que li ontem (frase inteira no passado antes de 本)"
+          },
+          {
+            "jp": "雨が降る夜 (雨が降る + 夜)",
+            "romaji": "ame ga furu yoru",
+            "traducao": "Uma noite em que chove"
+          }
+        ]
+      },
+      {
+        "subtitulo": "Como o olho identifica isso no meio da letra",
+        "conteudo": "Sempre que você vir um verbo na forma simples (dicionário, 〜ない, 〜た ou 〜ている) seguido imediatamente por um substantivo — sem ponto e sem vírgula separando —, aquele verbo está qualificando o substantivo logo depois.",
+        "destaques": [
+          "Nunca aparece です/ます antes do substantivo: o verbo fica sempre na forma simples (ex.: 読む本, nunca 読みます本).",
+          "Dentro da oração modificadora, a partícula が muitas vezes troca para の (ex.: 君の描いた絵 = o desenho que você fez).",
+          "Esse bloco inteiro ('verbo + substantivo') passa a funcionar como um único substantivo grande, podendo receber は, が, を ou に logo depois."
+        ]
+      },
+      {
+        "subtitulo": "Passo a passo para desmontar versos longos",
+        "conteudo": "Quando uma linha parecer confusa e comprida, leia de trás para frente a partir do substantivo principal:",
+        "destaques": [
+          "1. Ache o substantivo 'âncora' (geralmente antes de は, が, を ou no fim do verso).",
+          "2. Olhe o verbo colado à esquerda dele — esse verbo diz 'que tipo de substantivo' ele é.",
+          "3. Traduza primeiro o substantivo e depois encaixe um 'que...' em português para puxar o verbo de trás."
+        ]
+      }
+    ],
+    "dicaFinal": "Essa única regra explica metade da estrutura de letras poéticas: um verso inteiro pode ser apenas um único substantivo cheio de descrições penduradas antes dele."
+  },
+  {
+    "id": "art_condicionais_comparativo",
+    "categoria": "gramatica",
+    "titulo": "Condicionais em Japonês: 〜ば, 〜なら, 〜ても e 〜としても",
+    "subtitulo": "Como diferenciar os 'se' e 'mesmo que' que aparecem o tempo todo em letras de música",
+    "tempoLeitura": "5 min",
+    "tags": [
+      "condicional",
+      "ば",
+      "なら",
+      "ても",
+      "たって",
+      "としても",
+      "gramática"
+    ],
+    "resumo": "O português usa basicamente 'se' e 'mesmo que', mas o japonês escolhe o condicional conforme o tipo de hipótese — se é uma condição direta, uma reação a algo dito ou uma concessão emotiva.",
+    "secoes": [
+      {
+        "subtitulo": "1. 〜ば (se / quando — condição lógica ou geral)",
+        "conteudo": "Foca na condição que dispara o resultado: 'se A acontecer, então B'. Nos verbos Godan troca o 'u' final por 'e + ば'; nos Ichidan troca る por れば.",
+        "exemplos": [
+          {
+            "jp": "練習すれば上手になる。",
+            "romaji": "renshuu sureba jouzu ni naru.",
+            "traducao": "Se praticar, fica bom."
+          }
+        ]
+      },
+      {
+        "subtitulo": "2. 〜なら / 〜のなら (se for o caso de... — hipótese ou reação)",
+        "conteudo": "Muito usado para responder a uma situação ou imaginar um cenário ('se você vai fazer isso...', 'se isso tiver sentido...'). Com の antes (〜のなら), ganha um tom mais enfático e reflexivo.",
+        "exemplos": [
+          {
+            "jp": "行くなら教えて。",
+            "romaji": "iku nara oshiete.",
+            "traducao": "Se você for, me avise."
+          },
+          {
+            "jp": "意味があるなら待つよ。",
+            "romaji": "imi ga aru nara matsu yo.",
+            "traducao": "Se tiver sentido, eu espero."
+          }
+        ]
+      },
+      {
+        "subtitulo": "3. 〜ても / 〜たって e 〜としても ('mesmo que / ainda que')",
+        "conteudo": "Quando o resultado NÃO muda mesmo se a condição acontecer, entram os condicionais de concessão:",
+        "destaques": [
+          "〜ても (e a forma falada 〜たって / 〜だって): 'mesmo que / não importa o que' (ex.: 何度転んでも / 何度転んだって = mesmo que eu caia várias vezes).",
+          "〜としても: 'mesmo supondo que / ainda que' — cria uma hipótese mais forte e dramática antes da conclusão (ex.: 失敗したとしても = mesmo que eu falhe)."
+        ]
+      },
+      {
+        "subtitulo": "Cola rápida para escolher e reconhecer",
+        "conteudo": "Em letras de música, você não precisa memorizar exceções acadêmicas — basta olhar a intenção do verso:",
+        "destaques": [
+          "Condição → resultado natural: 〜ば (終われば, 見れば).",
+          "Reação a uma hipótese/contexto: 〜なら / 〜のなら.",
+          "Concessão ('mesmo que... ainda assim'): 〜ても, 〜たって ou 〜としても."
+        ]
+      }
+    ],
+    "dicaFinal": "Repare no contraste direto com 〜のに: enquanto 〜ても / 〜としても olham para uma hipótese ('mesmo que aconteça'), 〜のに olha para um fato real com frustração ('embora já seja assim...')."
+  },
+  {
+    "id": "art_voz_passiva",
+    "categoria": "verbos",
+    "titulo": "Voz Passiva (〜られる / 〜われる) e o Passivo de Sofrimento",
+    "subtitulo": "Como formar a passiva nos verbos, por que ela aparece tanto em letras tristes e como diferenciar da forma potencial",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "passiva",
+      "られる",
+      "われる",
+      "verbos",
+      "conjugação",
+      "potencial",
+      "n4"
+    ],
+    "resumo": "No japonês, a voz passiva vai muito além de 'o bolo foi comido': ela é usada o tempo todo para mostrar perda, vulnerabilidade ou algo que aconteceu fora do controle de quem fala.",
+    "secoes": [
+      {
+        "subtitulo": "Como formar a voz passiva",
+        "conteudo": "Assim como a forma potencial, todo verbo na voz passiva passa a conjugar como Ichidan (tira o る para passado 〜られた e negativo 〜られない):",
+        "destaques": [
+          "Verbos Godan (-u): troca o som final de 'u' para 'a' + れる (se terminar em う, vira われる) → 失う (perder) → 失われる (ser perdido); 苛む (atormentar) → 苛まれる (ser atormentado); 言う → 言われる (ser dito).",
+          "Verbos Ichidan (-ru): tira o る e encaixa られる → 見る → 見られる (ser visto); 忘れる → 忘れられる (ser esquecido).",
+          "Irregulares: する → される (ser feito); 来る (kuru) → 来られる (korareru)."
+        ]
+      },
+      {
+        "subtitulo": "O 'passivo de sofrimento' (meiwaku no ukemi)",
+        "conteudo": "Um traço único do japonês é usar a voz passiva mesmo com verbos intransitivos (como chover ou chorar) para indicar que aquilo afetou ou incomodou quem fala:",
+        "exemplos": [
+          {
+            "jp": "言葉は失われた。",
+            "romaji": "kotoba wa ushinawareta.",
+            "traducao": "As palavras foram perdidas (失う → 失われる → 失われた)."
+          },
+          {
+            "jp": "雨に降られた。",
+            "romaji": "ame ni furareta.",
+            "traducao": "Peguei chuva / 'fui chovido' (降る na passiva expressa incômodo)."
+          },
+          {
+            "jp": "誰かに名前を呼ばれた。",
+            "romaji": "dareka ni namae wo yobareta.",
+            "traducao": "Tive meu nome chamado por alguém (quem pratica a ação vem com に)."
+          }
+        ]
+      },
+      {
+        "subtitulo": "Passiva vs. Potencial: como não confundir?",
+        "conteudo": "Nos verbos Godan, elas nunca se parecem — mas nos Ichidan, ambas terminam em 〜られる!",
+        "destaques": [
+          "Godan: som de 'a' + れる = passiva (書かれる = ser escrito); som de 'e' + る = potencial (書ける = conseguir escrever).",
+          "Ichidan (〜られる): olhe o contexto e as partículas — se houver alguém fazendo a ação marcado por に (ex.: みんなに見られた = fui visto por todos), é passiva; se falar de capacidade, é potencial."
+        ]
+      }
+    ],
+    "dicaFinal": "Sempre que notar um final 〜われた / 〜まれた / 〜られた numa letra melancólica, pense em algo sofrido ou inevitável — é uma das ferramentas favoritas de compositores japoneses para tirar o controle das mãos do narrador."
   }
 ]

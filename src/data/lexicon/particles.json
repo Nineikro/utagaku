@@ -47,7 +47,7 @@
     "romaji": "ni",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "indica alvo, destino, lugar ou resultado ('em' / 'para')"
+    "significado": "indica alvo, destino, lugar, resultado ('em' / 'para') ou modo/maneira (cria advérbios)"
   },
   "p_mo": {
     "id": "p_mo",
@@ -118,5 +118,55 @@
     "classe": "partícula",
     "jlpt": "N?",
     "significado": "indica o lugar onde uma ação acontece ou o meio/material usado ('em' / 'com')"
+  },
+  "p_kana": {
+    "id": "p_kana",
+    "tipo": "particle",
+    "lema": "かな",
+    "kana": "かな",
+    "romaji": "kana",
+    "classe": "partícula final",
+    "jlpt": "N?",
+    "significado": "I wonder; maybe; could it be? (pergunta reflexiva para si mesmo)"
+  },
+  "p_ya": {
+    "id": "p_ya",
+    "tipo": "particle",
+    "lema": "や",
+    "kana": "や",
+    "romaji": "ya",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "entre substantivos lista exemplos ('e', 'etc.'); no fim da frase dá tom casual de resignação ou desabafo"
+  },
+  "p_na": {
+    "id": "p_na",
+    "tipo": "particle",
+    "lema": "な",
+    "kana": "な",
+    "romaji": "na",
+    "classe": "partícula final",
+    "jlpt": "N?",
+    "significado": "tom de reflexão, desabafo ou admiração consigo mesmo ('né...', 'mesmo'); após verbo na forma de dicionário indica proibição ('não faça!')"
+  },
+  "p_ga": {
+    "id": "p_ga",
+    "tipo": "particle",
+    "lema": "が",
+    "kana": "が",
+    "romaji": "ga",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "marca o sujeito da frase; entre orações significa 'mas / porém'"
+  },
+  "p_e": {
+    "id": "p_e",
+    "tipo": "particle",
+    "lema": "へ",
+    "kana": "へ",
+    "romaji": "e",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "indica direção ou destino ('para' / 'em direção a'; lê-se 'e')"
   }
 }

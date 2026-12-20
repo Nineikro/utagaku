@@ -1,5 +1,5 @@
 [
-    {
+  {
     "id": "guide_p_wa",
     "categoria": "particula",
     "titulo": "は",
@@ -67,9 +67,9 @@
     "categoria": "particula",
     "titulo": "に",
     "leitura": "ni",
-    "resumo": "Indica alvo, destino, ponto no tempo, lugar de existência ou resultado.",
+    "resumo": "Indica alvo, destino, ponto no tempo, lugar de existência, resultado ou modo/maneira (cria advérbios).",
     "comoIdentificar": "Vem após um lugar, horário ou alvo onde a ação chega ou se fixa ('em', 'para', 'a').",
-    "dica": "Use に para destino/alvo fixo ('colocar significado NAS palavras') e で para o cenário onde uma ação acontece.",
+    "dica": "Use に para destino/alvo fixo ('nas palavras'), para transformar adjetivos-na e expressões de jeito em advérbios (静かに, こんな風に) e で para o cenário onde uma ação acontece.",
     "exemplos": [
       {
         "jp": "言葉に意味を奏でながら",
@@ -80,6 +80,11 @@
         "jp": "間違い探しに終われば",
         "romaji": "machigai sagashi ni owareba",
         "traducao": "Se acabar na busca por erros"
+      },
+      {
+        "jp": "こんな風に悩めるのかな",
+        "romaji": "konna fuu ni nayameru no kana",
+        "traducao": "Será que consigo me preocupar deste jeito? (に de modo/maneira)"
       }
     ]
   },
@@ -369,6 +374,321 @@
         "jp": "今さら言ってもしょうがない。",
         "romaji": "imasara ittemo shou ga nai.",
         "traducao": "Não adianta mais falar sobre isso agora."
+      }
+    ]
+  },
+  {
+    "id": "guide_p_e",
+    "categoria": "particula",
+    "titulo": "へ",
+    "leitura": "e (escrito com o kana 'he')",
+    "resumo": "Indica direção ou rumo de um movimento ('para / em direção a').",
+    "comoIdentificar": "Vem depois de um lugar, lado ou direção (ex.: 方へ, 未来へ). Como partícula, sempre se lê 'e', nunca 'he'.",
+    "dica": "Parecida com に, mas へ destaca o rumo/trajeto ('em direção a') em vez do ponto exato de chegada — muito comum em letras por soar mais poética.",
+    "exemplos": [
+      {
+        "jp": "静かな方へ",
+        "romaji": "shizuka na hou e",
+        "traducao": "Em direção ao lado silencioso"
+      },
+      {
+        "jp": "明日へ歩く",
+        "romaji": "ashita e aruku",
+        "traducao": "Caminhar rumo ao amanhã"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_kara",
+    "categoria": "particula",
+    "titulo": "から",
+    "leitura": "kara",
+    "resumo": "Indica ponto de partida ('de / a partir de / desde') ou motivo ('porque / já que').",
+    "comoIdentificar": "Depois de substantivos, pessoas ou horários significa 'a partir de / vindo de'. Depois de verbos ou frases inteiras, explica a causa ('porque').",
+    "dica": "Em 'あなたから言った', marca de quem partiu a iniciativa ('foi de você que partiu o adeus').",
+    "exemplos": [
+      {
+        "jp": "さよならはあなたから言った",
+        "romaji": "sayonara wa anata kara itta",
+        "traducao": "Foi você quem disse adeus primeiro (partiu de você)"
+      },
+      {
+        "jp": "今日から始める",
+        "romaji": "kyou kara hajimeru",
+        "traducao": "Começar a partir de hoje"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_ka_kana",
+    "categoria": "particula",
+    "titulo": "か · かな",
+    "leitura": "ka · kana",
+    "resumo": "か marca pergunta direta (ou 'ou' entre opções); かな cria uma pergunta reflexiva feita para si mesmo ('será que...?').",
+    "comoIdentificar": "Aparecem no fim da frase após a forma simples do verbo, adjetivo ou substantivo (sem precisar de ponto de interrogação).",
+    "dica": "Quando o verso tem tom de dúvida íntima ou monólogo, o japonês prefere かな (ou のかな) em vez de か sozinho.",
+    "exemplos": [
+      {
+        "jp": "もういいか",
+        "romaji": "mou ii ka",
+        "traducao": "Já está bom assim? / Isso basta?"
+      },
+      {
+        "jp": "こんな風に悩めるのかな",
+        "romaji": "konna fuu ni nayameru no kana",
+        "traducao": "Será que eu consigo me preocupar deste jeito?"
+      }
+    ]
+  },
+  {
+    "id": "guide_p_ya_na",
+    "categoria": "particula",
+    "titulo": "や · な (finais)",
+    "leitura": "ya · na",
+    "resumo": "No fim da frase, dão tom casual de desabafo, suspiro ou resignação ('ah, deixa pra lá...', 'né...').",
+    "comoIdentificar": "Aparecem na pontinha final do verso, muitas vezes logo depois de 〜ない (見えないや, 何もないな) ou junto de よ (馬鹿らしいよな).",
+    "dica": "Atenção aos outros papéis: や entre substantivos lista exemplos ('e, etc.'); な colado em verbo na forma de dicionário (行くな！) indica proibição ('não vá!').",
+    "exemplos": [
+      {
+        "jp": "濁りきっては見えないや",
+        "romaji": "nigori kitte wa mienai ya",
+        "traducao": "Turvo desse jeito, já não dá pra ver mesmo..."
+      },
+      {
+        "jp": "いがみ合ってきりがないな",
+        "romaji": "igami atte kiri ga nai na",
+        "traducao": "Brigar um com o outro não tem fim mesmo..."
+      }
+    ]
+  },
+  {
+    "id": "guide_c_desho",
+    "categoria": "contracao",
+    "titulo": "でしょ / でしょう",
+    "leitura": "desho / deshou",
+    "resumo": "Versão mais suave ou polida de だろう: expressa suposição ('provavelmente') ou busca de confirmação ('né? / não é verdade?').",
+    "comoIdentificar": "Vem depois da forma simples do verbo, adjetivo ou substantivo. Na fala e em músicas, o う final quase sempre é cortado (でしょう → でしょ).",
+    "dica": "Em perguntas, そうでしょ ('não é verdade?') soa mais gentil e íntimo do que そうだろう, que tem um tom mais seco ou enfático.",
+    "exemplos": [
+      {
+        "jp": "ねえ そうでしょ",
+        "romaji": "nee sou desho",
+        "traducao": "Ei, não é verdade?"
+      },
+      {
+        "jp": "もうわかるでしょ？",
+        "romaji": "mou wakaru desho?",
+        "traducao": "Você já entende, né?"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_teiku",
+    "categoria": "expressao",
+    "titulo": "〜ていく",
+    "leitura": "te iku",
+    "resumo": "Indica uma ação que vai acontecendo gradualmente daqui para frente ou se afastando de quem fala ('ir fazendo').",
+    "comoIdentificar": "Verbo na forma -te seguido de いく (ou 行く). Na fala informal, às vezes contrai para 〜てく.",
+    "dica": "Compare com o par 〜てくる ('vir acontecendo até agora'): 忘れていく passa a sensação de ir esquecendo pouco a pouco daqui em diante.",
+    "exemplos": [
+      {
+        "jp": "心を置き去っていく",
+        "romaji": "kokoro wo okisatte iku",
+        "traducao": "Vou deixando o coração para trás"
+      },
+      {
+        "jp": "互いの事を忘れていくんだね",
+        "romaji": "tagai no koto wo wasurete iku nda ne",
+        "traducao": "Vamos nos esquecendo um do outro aos poucos, né"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_nara",
+    "categoria": "expressao",
+    "titulo": "〜なら / 〜のなら",
+    "leitura": "nara / no nara",
+    "resumo": "Condicional 'se / caso / se for o caso de...' usado para reagir a uma hipótese ou ideia.",
+    "comoIdentificar": "Vem direto após substantivos, verbos na forma simples ou no passado (ex.: 消してしまうなら, 満たしたのなら).",
+    "dica": "Quando ganha o の antes (〜のなら), a hipótese fica mais enfática e reflexiva — muito comum em letras dramáticas.",
+    "exemplos": [
+      {
+        "jp": "昨日の事も消してしまうなら",
+        "romaji": "kinou no koto mo keshite shimau nara",
+        "traducao": "Se você vai acabar apagando até as coisas de ontem"
+      },
+      {
+        "jp": "深い青で満たしたのなら",
+        "romaji": "fukai ao de mitashita no nara",
+        "traducao": "Se por acaso eu preenchesse com um azul profundo"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_toshitemo",
+    "categoria": "expressao",
+    "titulo": "〜としても",
+    "leitura": "to shite mo",
+    "resumo": "Significa 'mesmo que / ainda que' diante de uma hipótese ou situação imaginada.",
+    "comoIdentificar": "Vem após a forma simples do verbo (presente ou passado), adjetivo ou substantivo (ex.: 苛まれたとしても).",
+    "dica": "É irmão mais enfático de 〜ても: prepara o terreno para dizer que, mesmo num cenário ruim, a decisão ou conclusão não muda.",
+    "exemplos": [
+      {
+        "jp": "苛まれたとしても 別に良いんだよ",
+        "romaji": "sainamareta to shite mo betsu ni ii nda yo",
+        "traducao": "Mesmo que isso me atormente, tudo bem"
+      },
+      {
+        "jp": "失敗したとしても続ける",
+        "romaji": "shippai shita to shite mo tsuzukeru",
+        "traducao": "Mesmo que eu falhe, vou continuar"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_noni",
+    "categoria": "expressao",
+    "titulo": "〜のに",
+    "leitura": "no ni",
+    "resumo": "Significa 'embora / apesar de / mesmo que', quase sempre carregando frustração, lamento ou surpresa.",
+    "comoIdentificar": "Liga duas orações ou fecha o verso em aberto após a forma simples do verbo/adjetivo-i (com adjetivo-na ou substantivo, entra な antes: 静かなのに).",
+    "dica": "Não confunda com の + に separados! Em músicas, quando のに encerra o verso sozinho, deixa um ar de 'e mesmo assim...' no ar.",
+    "exemplos": [
+      {
+        "jp": "互いのせいで今があるのに",
+        "romaji": "tagai no sei de ima ga aru no ni",
+        "traducao": "Mesmo que o presente exista por culpa de nós dois..."
+      },
+      {
+        "jp": "わかっていたのに",
+        "romaji": "wakatte ita no ni",
+        "traducao": "Mesmo eu já sabendo disso..."
+      }
+    ]
+  },
+  {
+    "id": "guide_e_seide",
+    "categoria": "expressao",
+    "titulo": "〜せいで",
+    "leitura": "sei de",
+    "resumo": "Significa 'por culpa de / por causa de' — usado exclusivamente para resultados negativos ou indesejados.",
+    "comoIdentificar": "Depois de substantivos pede の (互いのせいで, 雨のせいで); depois de verbos ou adjetivos cola direto na forma simples.",
+    "dica": "Para resultados positivos ('graças a...'), o japonês usa outra expressão: 〜おかげで (okage de).",
+    "exemplos": [
+      {
+        "jp": "互いのせいで今があるのに",
+        "romaji": "tagai no sei de ima ga aru no ni",
+        "traducao": "Embora o presente seja por culpa de nós dois"
+      },
+      {
+        "jp": "私のせいでごめん",
+        "romaji": "watashi no sei de gomen",
+        "traducao": "Desculpa, foi por minha culpa"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_nante",
+    "categoria": "expressao",
+    "titulo": "〜なんて",
+    "leitura": "nante",
+    "resumo": "Significa 'coisas como... / algo como...' com tom emocional de desdém, surpresa ou incredulidade.",
+    "comoIdentificar": "Vem colado depois de um substantivo ou verbo na forma simples (ex.: 騙し合うなんて, 嘘なんて).",
+    "dica": "Funciona quase como uma versão emocional de は ou など — quando aparece, quem fala está reagindo forte à ideia anterior.",
+    "exemplos": [
+      {
+        "jp": "騙し合うなんて馬鹿らしいよな",
+        "romaji": "damashi au nante bakarashii yo na",
+        "traducao": "Enganar um ao outro é tão ridículo, né"
+      },
+      {
+        "jp": "さよならなんて言わないで",
+        "romaji": "sayonara nante iwanaide",
+        "traducao": "Não diga algo como 'adeus'"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_nanimonai",
+    "categoria": "expressao",
+    "titulo": "誰も〜ない / 何も〜ない",
+    "leitura": "dare mo ... nai / nani mo ... nai",
+    "resumo": "Fórmula que transforma palavras interrogativas ('quem', 'o quê') em negação total ('ninguém', 'nada').",
+    "comoIdentificar": "Palavra interrogativa (誰, 何, どこ) + partícula も + verbo ou adjetivo na forma negativa (いない, ない, 見えない).",
+    "dica": "Troque も por か e o sentido vira indefinido afirmativo: 誰か (alguém), 何か (algo), いつか (algum dia).",
+    "exemplos": [
+      {
+        "jp": "此処には誰もいない",
+        "romaji": "koko ni wa dare mo inai",
+        "traducao": "Não há ninguém aqui"
+      },
+      {
+        "jp": "譲り合って何もないな",
+        "romaji": "yuzuri atte nani mo nai na",
+        "traducao": "Cedemos um ao outro e não resta nada mesmo"
+      }
+    ]
+  },
+  {
+    "id": "guide_e_nagara",
+    "categoria": "expressao",
+    "titulo": "〜ながら",
+    "leitura": "nagara",
+    "resumo": "Indica duas ações acontecendo ao mesmo tempo pelo mesmo sujeito ('enquanto faz A, faz B').",
+    "comoIdentificar": "Gruda direto na raiz do verbo (masu-stem): tira o る nos Ichidan ou troca o 'u' final por 'i' nos Godan, e encaixa ながら.",
+    "dica": "A ação principal da frase é sempre a que vem DEPOIS de ながら — o que vem antes é o pano de fundo.",
+    "exemplos": [
+      {
+        "jp": "音楽を聴きながら歩く。",
+        "romaji": "ongaku wo kikinagara aruku.",
+        "traducao": "Caminhar enquanto ouve música."
+      },
+      {
+        "jp": "笑いながら話す。",
+        "romaji": "warainagara hanasu.",
+        "traducao": "Conversar enquanto sorri."
+      }
+    ]
+  },
+  {
+    "id": "guide_e_node",
+    "categoria": "expressao",
+    "titulo": "〜ので",
+    "leitura": "no de",
+    "resumo": "Explica uma causa ou motivo ('porque / já que / como...') de forma mais suave e objetiva do que から.",
+    "comoIdentificar": "Vem depois da forma simples do verbo ou adjetivo-i. Com substantivos e adjetivos-na, pede な antes (静かなので = porque é silencioso).",
+    "dica": "Na fala casual, ので costuma contrair para んで (ex.: まだ見えないんで). Em músicas, às vezes encerra o verso deixando a consequência subentendida.",
+    "exemplos": [
+      {
+        "jp": "雨が降っているので、傘を持つ。",
+        "romaji": "ame ga futte iru no de, kasa wo motsu.",
+        "traducao": "Como está chovendo, vou levar guarda-chuva."
+      },
+      {
+        "jp": "時間がないので急ぐ。",
+        "romaji": "jikan ga nai no de isogu.",
+        "traducao": "Já que não há tempo, vou me apressar."
+      }
+    ]
+  },
+  {
+    "id": "guide_e_ba",
+    "categoria": "expressao",
+    "titulo": "〜ば (condicional)",
+    "leitura": "ba",
+    "resumo": "Condicional clássico ('se / quando') que foca na condição necessária para algo acontecer.",
+    "comoIdentificar": "Em verbos Godan, troca o som final 'u' por 'e' + ば (終わる → 終われば, 行く → 行けば). Em Ichidan, troca る por れば (見る → 見れば). Em adjetivos-i, troca い por ければ (良い → 良ければ).",
+    "dica": "Diferente de なら (que reage a uma hipótese ou fala), 〜ば soa mais direto e geral: 'basta acontecer A que acontece B'.",
+    "exemplos": [
+      {
+        "jp": "春になれば桜が咲く。",
+        "romaji": "haru ni nareba sakura ga saku.",
+        "traducao": "Quando/se chegar a primavera, as cerejeiras florescem."
+      },
+      {
+        "jp": "見ればわかる。",
+        "romaji": "mireba wakaru.",
+        "traducao": "Se você olhar, vai entender."
       }
     ]
   }

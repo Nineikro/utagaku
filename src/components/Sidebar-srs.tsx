@@ -29,6 +29,7 @@ interface SidebarProps {
   favoritosCount: number;
   playlistsCount: number;
   cadernoCount: number;
+  dueReviewsCount?: number;
   isKanaOpen: boolean;
   onOpenKana: () => void;
   onExportBackup: () => void;
@@ -45,6 +46,7 @@ export function Sidebar({
   favoritosCount,
   playlistsCount,
   cadernoCount,
+  dueReviewsCount = 0,
   isKanaOpen,
   onOpenKana,
   onExportBackup,
@@ -146,14 +148,24 @@ export function Sidebar({
         <button
           type="button"
           onClick={() => onSelectTab('praticar')}
-          className={`mt-3 flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all ${
+          className={`mt-3 flex items-center justify-between rounded-xl px-4 py-2.5 text-sm font-semibold transition-all ${
             activeTab === 'praticar'
               ? 'bg-rose-600 text-white shadow-md shadow-rose-950/60'
               : 'bg-rose-500 text-white shadow-sm hover:bg-rose-600'
           }`}
         >
-          <Gamepad2 className="h-4 w-4" />
-          Praticar
+          <span className="flex items-center gap-2">
+            <Gamepad2 className="h-4 w-4" />
+            Praticar
+          </span>
+          {dueReviewsCount > 0 && (
+            <span
+              title={`${dueReviewsCount} revisão(ões) SRS pendente(s)`}
+              className="rounded-full bg-white/20 px-2 py-0.5 text-xs font-bold text-white"
+            >
+              {dueReviewsCount}
+            </span>
+          )}
         </button>
 
         <button

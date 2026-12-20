@@ -48,5 +48,15 @@
     "classe": "expressão coloquial",
     "jlpt": "N?",
     "significado": "don't sweat it; it's fine; that's enough"
+  },
+  "e_deshou": {
+    "id": "e_deshou",
+    "tipo": "expression",
+    "lema": "でしょう",
+    "kana": "でしょう",
+    "romaji": "deshou",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "provavelmente; não é? / né? (versão mais suave/polida de だろう; na fala costuma virar でしょ)"
   }
 }

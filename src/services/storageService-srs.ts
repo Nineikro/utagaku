@@ -10,13 +10,19 @@ export const DEFAULT_USER_STATE: UserState = {
   caderno: [],
   conhecidas: [],
   notasSimulados: {},
+  srs: {},
 };
 
 export function loadUserState(): UserState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_USER_STATE;
-    return { ...DEFAULT_USER_STATE, ...JSON.parse(raw) };
+    const parsed = JSON.parse(raw);
+    return {
+      ...DEFAULT_USER_STATE,
+      ...parsed,
+      srs: parsed?.srs ?? {},
+    };
   } catch {
     return DEFAULT_USER_STATE;
   }
@@ -32,7 +38,11 @@ export function exportUserStateJson(state: UserState): string {
 
 export function importUserStateJson(jsonString: string): UserState {
   const parsed = JSON.parse(jsonString);
-  const merged = { ...DEFAULT_USER_STATE, ...parsed };
+  const merged: UserState = {
+    ...DEFAULT_USER_STATE,
+    ...parsed,
+    srs: parsed?.srs ?? {},
+  };
   saveUserState(merged);
   return merged;
 }

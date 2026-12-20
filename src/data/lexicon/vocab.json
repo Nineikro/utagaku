@@ -37,7 +37,7 @@
     "romaji": "miru",
     "classe": "verbo ichidan",
     "jlpt": "N5",
-    "significado": "to see; to look"
+    "significado": "to see; to look; to take care of"
   },
   "v_sawagu": {
     "id": "v_sawagu",
@@ -707,7 +707,7 @@
     "romaji": "warau",
     "classe": "verbo godan",
     "jlpt": "N4",
-    "significado": "to laugh"
+    "significado": "to laugh; to smile"
   },
   "v_hanataba": {
     "id": "v_hanataba",
@@ -745,7 +745,7 @@
     "lema": "ただ",
     "kana": "ただ",
     "romaji": "tada",
-    "classe": "substantivo",
+    "classe": "advérbio",
     "jlpt": "N3",
     "significado": "simply; merely; only; just"
   },
@@ -878,5 +878,595 @@
     "classe": "verbo godan",
     "jlpt": "N1",
     "significado": "to satisfy; to fill; to fulfill"
+  },
+  "v_nayamu": {
+    "id": "v_nayamu",
+    "tipo": "vocab",
+    "lema": "悩む",
+    "kana": "なやむ",
+    "romaji": "nayamu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to be worried; to be troubled"
+  },
+  "v_konna": {
+    "id": "v_konna",
+    "tipo": "vocab",
+    "lema": "こんな",
+    "kana": "こんな",
+    "romaji": "konna",
+    "classe": "determinante",
+    "jlpt": "N5",
+    "significado": "such; like this; this sort of"
+  },
+  "v_fuu": {
+    "id": "v_fuu",
+    "tipo": "vocab",
+    "lema": "風",
+    "kana": "ふう",
+    "romaji": "fuu",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "method; manner; way; style; appearance"
+  },
+  "v_ai": {
+    "id": "v_ai",
+    "tipo": "vocab",
+    "lema": "愛",
+    "kana": "あい",
+    "romaji": "ai",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "love; affection; care"
+  },
+  "v_utau": {
+    "id": "v_utau",
+    "tipo": "vocab",
+    "lema": "謳う",
+    "kana": "うたう",
+    "romaji": "utau",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to declare; to express"
+  },
+  "v_kumo": {
+    "id": "v_kumo",
+    "tipo": "vocab",
+    "lema": "雲",
+    "kana": "くも",
+    "romaji": "kumo",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "cloud"
+  },
+  "v_ue": {
+    "id": "v_ue",
+    "tipo": "vocab",
+    "lema": "上",
+    "kana": "うえ",
+    "romaji": "ue",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "above; over; up"
+  },
+  "v_nigoru": {
+    "id": "v_nigoru",
+    "tipo": "vocab",
+    "lema": "濁る",
+    "kana": "にごる",
+    "romaji": "nigoru",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to become muddy; to become cloudy"
+  },
+  "v_iya": {
+    "id": "v_iya",
+    "tipo": "vocab",
+    "lema": "嫌",
+    "kana": "いや",
+    "romaji": "iya",
+    "classe": "adjetivo-na",
+    "jlpt": "N5",
+    "significado": "disliking; not wanting; unwilling (to do)"
+  },
+  "v_tooku": {
+    "id": "v_tooku",
+    "tipo": "vocab",
+    "lema": "遠く",
+    "kana": "とおく",
+    "romaji": "tooku",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "far away; distant place"
+  },
+  "v_egaku": {
+    "id": "v_egaku",
+    "tipo": "vocab",
+    "lema": "描く",
+    "kana": "えがく",
+    "romaji": "egaku",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to draw; to imagine; to depict"
+  },
+  "v_hibi": {
+    "id": "v_hibi",
+    "tipo": "vocab",
+    "lema": "日々",
+    "kana": "ひび",
+    "romaji": "hibi",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "days; daily; everyday"
+  },
+  "v_kataru": {
+    "id": "v_kataru",
+    "tipo": "vocab",
+    "lema": "語る",
+    "kana": "かたる",
+    "romaji": "kataru",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to talk about; to speak of"
+  },
+  "v_yoru": {
+    "id": "v_yoru",
+    "tipo": "vocab",
+    "lema": "夜",
+    "kana": "よる",
+    "romaji": "yoru",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "night; evening"
+  },
+  "v_mure": {
+    "id": "v_mure",
+    "tipo": "vocab",
+    "lema": "群れ",
+    "kana": "むれ",
+    "romaji": "mure",
+    "classe": "substantivo",
+    "jlpt": "N2",
+    "significado": "group; crowd; flock"
+  },
+  "v_igamu": {
+    "id": "v_igamu",
+    "tipo": "vocab",
+    "lema": "いがむ",
+    "kana": "いがむ",
+    "romaji": "igamu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to snarl; to growl; to be at odds (quase sempre usado com 〜合う)"
+  },
+  "v_kiriganai": {
+    "id": "v_kiriganai",
+    "tipo": "vocab",
+    "lema": "きりがない",
+    "kana": "きりがない",
+    "romaji": "kiri ga nai",
+    "classe": "expressão",
+    "jlpt": "N?",
+    "significado": "endless; boundless; having no end"
+  },
+  "v_ina": {
+    "id": "v_ina",
+    "tipo": "vocab",
+    "lema": "否",
+    "kana": "いな",
+    "romaji": "ina",
+    "classe": "interjeição",
+    "jlpt": "N?",
+    "significado": "no; nay; not so"
+  },
+  "v_asayake": {
+    "id": "v_asayake",
+    "tipo": "vocab",
+    "lema": "朝焼け",
+    "kana": "あさやけ",
+    "romaji": "asayake",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "morning glow; sunrise colors"
+  },
+  "v_tameiki": {
+    "id": "v_tameiki",
+    "tipo": "vocab",
+    "lema": "溜息",
+    "kana": "ためいき",
+    "romaji": "tameiki",
+    "classe": "substantivo",
+    "jlpt": "N2",
+    "significado": "sigh"
+  },
+  "v_kono": {
+    "id": "v_kono",
+    "tipo": "vocab",
+    "lema": "この",
+    "kana": "この",
+    "romaji": "kono",
+    "classe": "determinante",
+    "jlpt": "N5",
+    "significado": "this"
+  },
+  "v_bokura": {
+    "id": "v_bokura",
+    "tipo": "vocab",
+    "lema": "僕等",
+    "kana": "ぼくら",
+    "romaji": "bokura",
+    "classe": "pronome",
+    "jlpt": "N?",
+    "significado": "we; us"
+  },
+  "v_tagai": {
+    "id": "v_tagai",
+    "tipo": "vocab",
+    "lema": "互い",
+    "kana": "たがい",
+    "romaji": "tagai",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "mutual; reciprocal; each other"
+  },
+  "v_wasureru": {
+    "id": "v_wasureru",
+    "tipo": "vocab",
+    "lema": "忘れる",
+    "kana": "わすれる",
+    "romaji": "wasureru",
+    "classe": "verbo ichidan",
+    "jlpt": "N5",
+    "significado": "to forget"
+  },
+  "v_nee": {
+    "id": "v_nee",
+    "tipo": "vocab",
+    "lema": "ねえ",
+    "kana": "ねえ",
+    "romaji": "nee",
+    "classe": "interjeição",
+    "jlpt": "N?",
+    "significado": "hey; say; listen"
+  },
+  "v_sou": {
+    "id": "v_sou",
+    "tipo": "vocab",
+    "lema": "そう",
+    "kana": "そう",
+    "romaji": "sou",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "so; like that; really; right"
+  },
+  "v_damaru": {
+    "id": "v_damaru",
+    "tipo": "vocab",
+    "lema": "黙る",
+    "kana": "だまる",
+    "romaji": "damaru",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to be silent; to say nothing"
+  },
+  "v_sainamu": {
+    "id": "v_sainamu",
+    "tipo": "vocab",
+    "lema": "苛む",
+    "kana": "さいなむ",
+    "romaji": "sainamu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to torment; to torture; to distress"
+  },
+  "v_betsuni": {
+    "id": "v_betsuni",
+    "tipo": "vocab",
+    "lema": "別に",
+    "kana": "べつに",
+    "romaji": "betsu ni",
+    "classe": "advérbio",
+    "jlpt": "N4",
+    "significado": "(not) particularly; nothing special; doesn't really matter"
+  },
+  "v_urei": {
+    "id": "v_urei",
+    "tipo": "vocab",
+    "lema": "憂い",
+    "kana": "うれい",
+    "romaji": "urei",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "sorrow; grief; distress; worry"
+  },
+  "v_aru": {
+    "id": "v_aru",
+    "tipo": "vocab",
+    "lema": "ある",
+    "kana": "ある",
+    "romaji": "aru",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to be; to exist (inanimate); to have"
+  },
+  "v_koi": {
+    "id": "v_koi",
+    "tipo": "vocab",
+    "lema": "恋",
+    "kana": "こい",
+    "romaji": "koi",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "(romantic) love"
+  },
+  "v_kazaru": {
+    "id": "v_kazaru",
+    "tipo": "vocab",
+    "lema": "飾る",
+    "kana": "かざる",
+    "romaji": "kazaru",
+    "classe": "verbo godan",
+    "jlpt": "N4",
+    "significado": "to decorate; to ornament; to display"
+  },
+  "v_shizuka": {
+    "id": "v_shizuka",
+    "tipo": "vocab",
+    "lema": "静か",
+    "kana": "しずか",
+    "romaji": "shizuka",
+    "classe": "adjetivo-na",
+    "jlpt": "N5",
+    "significado": "quiet; silent"
+  },
+  "v_hou": {
+    "id": "v_hou",
+    "tipo": "vocab",
+    "lema": "方",
+    "kana": "ほう",
+    "romaji": "hou",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "direction; way; side (of an argument, etc.)"
+  },
+  "v_yogoreru": {
+    "id": "v_yogoreru",
+    "tipo": "vocab",
+    "lema": "汚れる",
+    "kana": "よごれる",
+    "romaji": "yogoreru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to get dirty; to become soiled; to be defiled"
+  },
+  "v_iru": {
+    "id": "v_iru",
+    "tipo": "vocab",
+    "lema": "いる",
+    "kana": "いる",
+    "romaji": "iru",
+    "classe": "verbo ichidan",
+    "jlpt": "N5",
+    "significado": "to be; to exist (animate); to stay"
+  },
+  "v_ee": {
+    "id": "v_ee",
+    "tipo": "vocab",
+    "lema": "ええ",
+    "kana": "ええ",
+    "romaji": "ee",
+    "classe": "interjeição",
+    "jlpt": "N5",
+    "significado": "yes; yeah; that's right"
+  },
+  "v_koko": {
+    "id": "v_koko",
+    "tipo": "vocab",
+    "lema": "ここ",
+    "kana": "ここ",
+    "romaji": "koko",
+    "classe": "pronome",
+    "jlpt": "N5",
+    "significado": "here; this place"
+  },
+  "v_dare": {
+    "id": "v_dare",
+    "tipo": "vocab",
+    "lema": "誰",
+    "kana": "だれ",
+    "romaji": "dare",
+    "classe": "pronome",
+    "jlpt": "N5",
+    "significado": "who"
+  },
+  "v_mazaru": {
+    "id": "v_mazaru",
+    "tipo": "vocab",
+    "lema": "混ざる",
+    "kana": "まざる",
+    "romaji": "mazaru",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to be mixed; to be blended with"
+  },
+  "v_futari": {
+    "id": "v_futari",
+    "tipo": "vocab",
+    "lema": "二人",
+    "kana": "ふたり",
+    "romaji": "futari",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "two persons; two people; pair; couple"
+  },
+  "v_hate": {
+    "id": "v_hate",
+    "tipo": "vocab",
+    "lema": "果て",
+    "kana": "はて",
+    "romaji": "hate",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "end; extremity; limit"
+  },
+  "v_yuzuru": {
+    "id": "v_yuzuru",
+    "tipo": "vocab",
+    "lema": "譲る",
+    "kana": "ゆずる",
+    "romaji": "yuzuru",
+    "classe": "verbo godan",
+    "jlpt": "N1",
+    "significado": "to yield; to give way; to concede; to hand over"
+  },
+  "v_nani": {
+    "id": "v_nani",
+    "tipo": "vocab",
+    "lema": "何",
+    "kana": "なに",
+    "romaji": "nani",
+    "classe": "pronome",
+    "jlpt": "N5",
+    "significado": "what"
+  },
+  "v_itami": {
+    "id": "v_itami",
+    "tipo": "vocab",
+    "lema": "痛み",
+    "kana": "いたみ",
+    "romaji": "itami",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "pain; ache; soreness; grief"
+  },
+  "v_oshieru": {
+    "id": "v_oshieru",
+    "tipo": "vocab",
+    "lema": "教える",
+    "kana": "おしえる",
+    "romaji": "oshieru",
+    "classe": "verbo ichidan",
+    "jlpt": "N5",
+    "significado": "to teach; to instruct"
+  },
+  "v_kitto": {
+    "id": "v_kitto",
+    "tipo": "vocab",
+    "lema": "きっと",
+    "kana": "きっと",
+    "romaji": "kitto",
+    "classe": "advérbio",
+    "jlpt": "N4",
+    "significado": "surely; undoubtedly"
+  },
+  "v_wakaru": {
+    "id": "v_wakaru",
+    "tipo": "vocab",
+    "lema": "わかる",
+    "kana": "わかる",
+    "romaji": "wakaru",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to understand; to comprehend"
+  },
+  "v_damasu": {
+    "id": "v_damasu",
+    "tipo": "vocab",
+    "lema": "騙す",
+    "kana": "だます",
+    "romaji": "damasu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to trick; to cheat; to deceive"
+  },
+  "v_bakarashii": {
+    "id": "v_bakarashii",
+    "tipo": "vocab",
+    "lema": "馬鹿らしい",
+    "kana": "ばからしい",
+    "romaji": "bakarashii",
+    "classe": "adjetivo-i",
+    "jlpt": "N?",
+    "significado": "absurd; foolish; ridiculous; pointless"
+  },
+  "v_zutto": {
+    "id": "v_zutto",
+    "tipo": "vocab",
+    "lema": "ずっと",
+    "kana": "ずっと",
+    "romaji": "zutto",
+    "classe": "advérbio",
+    "jlpt": "N4",
+    "significado": "continuously; all the time; for a long time; much (more)"
+  },
+  "v_mayou": {
+    "id": "v_mayou",
+    "tipo": "vocab",
+    "lema": "迷う",
+    "kana": "まよう",
+    "romaji": "mayou",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to lose one's way; to hesitate; to waver"
+  },
+  "v_hora": {
+    "id": "v_hora",
+    "tipo": "vocab",
+    "lema": "ほら",
+    "kana": "ほら",
+    "romaji": "hora",
+    "classe": "interjeição",
+    "jlpt": "N3",
+    "significado": "look!; see!; hey!"
+  },
+  "v_kawaru": {
+    "id": "v_kawaru",
+    "tipo": "vocab",
+    "lema": "変わる",
+    "kana": "かわる",
+    "romaji": "kawaru",
+    "classe": "verbo godan",
+    "jlpt": "N4",
+    "significado": "to change; to be transformed; to vary"
+  },
+  "v_hinihini": {
+    "id": "v_hinihini",
+    "tipo": "vocab",
+    "lema": "日に日に",
+    "kana": "ひにひに",
+    "romaji": "hi ni hi ni",
+    "classe": "advérbio",
+    "jlpt": "N?",
+    "significado": "day by day; by the day"
+  },
+  "v_fueru": {
+    "id": "v_fueru",
+    "tipo": "vocab",
+    "lema": "増える",
+    "kana": "ふえる",
+    "romaji": "fueru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to increase; to multiply; to grow"
+  },
+  "v_koukai": {
+    "id": "v_koukai",
+    "tipo": "vocab",
+    "lema": "後悔",
+    "kana": "こうかい",
+    "romaji": "koukai",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "regret; repentance; remorse"
+  },
+  "v_yurusu": {
+    "id": "v_yurusu",
+    "tipo": "vocab",
+    "lema": "許す",
+    "kana": "ゆるす",
+    "romaji": "yurusu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to permit; to allow; to forgive; to pardon"
   }
 }

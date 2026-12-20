@@ -329,6 +329,1181 @@
                 "nota": "With どう = 'how would it be? / what would happen?'"
             }
             ]
+        },
+        {
+            "id": "ch-12",
+            "traducao": "Then can I worry like this?",
+            "tokens": [
+            {
+                "superficie": "こんな",
+                "entryId": "v_konna"
+            },
+            {
+                "superficie": "風",
+                "entryId": "v_fuu"
+            },
+            {
+                "superficie": "に",
+                "entryId": "p_ni"
+            },
+            {
+                "superficie": "悩める",
+                "entryId": "v_nayamu",
+                "kanaOverride": "なやめる",
+                "romajiOverride": "nayameru",
+                "nota": "Potential form of 悩む (can worry / to be able to worry)."
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "かな",
+                "entryId": "p_kana"
+            }
+            ]
+        },
+        {
+            "id": "ch-13",
+            "traducao": "I talk and talk about love but it's above the clouds",
+            "tokens": [
+            {
+                "superficie": "愛",
+                "entryId": "v_ai"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "雲",
+                "entryId": "v_kumo"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "上",
+                "entryId": "v_ue"
+            }
+            ]
+        },
+        {
+            "id": "ch-14",
+            "traducao": "I can't see it with my clouded mind",
+            "tokens": [
+            {
+                "superficie": "濁り",
+                "entryId": "v_nigoru",
+                "kanaOverride": "にごり",
+                "romajiOverride": "nigori",
+                "nota": "Masu-stem of 濁る (combined with 〜きる)."
+            },
+            {
+                "superficie": "きって",
+                "entryId": "g_kiru",
+                "romajiOverride": "kitte",
+                "nota": "Te-form of 〜きる."
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa",
+                "nota": "〜ては links a state/condition to an unwanted result."
+            },
+            {
+                "superficie": "見えない",
+                "entryId": "v_mieru",
+                "kanaOverride": "みえない",
+                "romajiOverride": "mienai",
+                "nota": "Nai-form (negative) of 見える."
+            },
+            {
+                "superficie": "や",
+                "entryId": "p_ya",
+                "nota": "Final particle of soft resignation."
+            }
+            ]
+        },
+        {
+            "id": "ch-15",
+            "traducao": "No, no, no, we talk and talk about",
+            "tokens": [
+            {
+                "superficie": "嫌",
+                "entryId": "v_iya"
+            },
+            {
+                "superficie": "嫌",
+                "entryId": "v_iya"
+            },
+            {
+                "superficie": "遠く",
+                "entryId": "v_tooku"
+            },
+            {
+                "superficie": "描いてた",
+                "entryId": "v_egaku",
+                "kanaOverride": "えがいてた",
+                "romajiOverride": "egaiteta",
+                "nota": "Te-ita-form. It indicates an action that was ongoing."
+            },
+            {
+                "superficie": "日々",
+                "entryId": "v_hibi"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            }
+            ]
+        },
+        {
+            "id": "ch-16",
+            "traducao": "those faraway days that we've been imagining, and the night swarms",
+            "tokens": [
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "夜",
+                "entryId": "v_yoru"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "群れ",
+                "entryId": "v_mure"
+            }
+            ]
+        },
+        {
+            "id": "ch-17",
+            "traducao": "We have endless quarrels",
+            "tokens": [
+            {
+                "superficie": "いがみ",
+                "entryId": "v_igamu",
+                "romajiOverride": "igami",
+                "nota": "Masu-stem of いがむ (combined with 〜合う)."
+            },
+            {
+                "superficie": "合って",
+                "entryId": "g_au",
+                "kanaOverride": "あって",
+                "romajiOverride": "atte",
+                "nota": "Te-form of 〜合う."
+            },
+            {
+                "superficie": "きりがない",
+                "entryId": "v_kiriganai"
+            },
+            {
+                "superficie": "な",
+                "entryId": "p_na",
+                "nota": "Final particle of reflection/sigh."
+            }
+            ]
+        },
+        {
+            "id": "ch-18",
+            "traducao": "No, no, no, we smile at each other and say goodbye",
+            "tokens": [
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "笑い",
+                "entryId": "v_warau",
+                "kanaOverride": "わらい",
+                "romajiOverride": "warai",
+                "nota": "Masu-stem of 笑う (combined with 〜合う)."
+            },
+            {
+                "superficie": "合って",
+                "entryId": "g_au",
+                "kanaOverride": "あって",
+                "romajiOverride": "atte",
+                "nota": "Te-form of 〜合う."
+            },
+            {
+                "superficie": "さよなら",
+                "entryId": "v_sayonara"
+            }
+            ]
+        },
+        {
+            "id": "ch-19",
+            "traducao": "The morning glow and your sighs",
+            "tokens": [
+            {
+                "superficie": "朝焼け",
+                "entryId": "v_asayake"
+            },
+            {
+                "superficie": "と",
+                "entryId": "p_to"
+            },
+            {
+                "superficie": "あなた",
+                "entryId": "v_anata"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "溜息",
+                "entryId": "v_tameiki"
+            }
+            ]
+        },
+        {
+            "id": "ch-20",
+            "traducao": "This town cradles our dreams",
+            "tokens": [
+            {
+                "superficie": "この",
+                "entryId": "v_kono"
+            },
+            {
+                "superficie": "街",
+                "entryId": "v_machi"
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa"
+            },
+            {
+                "superficie": "僕等",
+                "entryId": "v_bokura"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "夢",
+                "entryId": "v_yume"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "見てる",
+                "entryId": "v_miru",
+                "kanaOverride": "みてる",
+                "romajiOverride": "miteru",
+                "nota": "Te-iru-form. It indicates an action that is ongoing."
+            }
+            ]
+        },
+        {
+            "id": "ch-21",
+            "traducao": "Even today we are forgetting each other",
+            "tokens": [
+            {
+                "superficie": "今日",
+                "entryId": "v_kyou"
+            },
+            {
+                "superficie": "だって",
+                "entryId": "e_datte",
+                "nota": "After a noun, だって = 'even'."
+            },
+            {
+                "superficie": "互い",
+                "entryId": "v_tagai"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "事",
+                "entryId": "v_koto"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "忘れて",
+                "entryId": "v_wasureru",
+                "kanaOverride": "わすれて",
+                "romajiOverride": "wasurete",
+                "nota": "Te-form. Connects to いく"
+            },
+            {
+                "superficie": "いく",
+                "entryId": "g_teiku"
+            },
+            {
+                "superficie": "んだ",
+                "entryId": "g_nda"
+            },
+            {
+                "superficie": "ね",
+                "entryId": "p_ne"
+            }
+            ]
+        },
+        {
+            "id": "ch-22",
+            "traducao": "Isn't that true?",
+            "tokens": [
+            {
+                "superficie": "ねえ",
+                "entryId": "v_nee"
+            },
+            {
+                "superficie": "そう",
+                "entryId": "v_sou"
+            },
+            {
+                "superficie": "でしょ",
+                "entryId": "e_deshou",
+                "romajiOverride": "desho"
+            }
+            ]
+        },
+        {
+            "id": "ch-23",
+            "traducao": "I'll be closing my mouth",
+            "tokens": [
+            {
+                "superficie": "黙って",
+                "entryId": "v_damaru",
+                "kanaOverride": "だまって",
+                "romajiOverride": "damatte",
+                "nota": "Te-form of 黙る (connects to いよう = stay silent)."
+            },
+            {
+                "superficie": "いよう",
+                "entryId": "g_teiru",
+                "romajiOverride": "iyou",
+                "nota": "Volitional form of 〜ている (I'll keep my mouth shut)."
+            },
+            {
+                "superficie": "それで",
+                "entryId": "v_sorede"
+            },
+            {
+                "superficie": "いつか",
+                "entryId": "v_itsuka"
+            }
+            ]
+        },
+        {
+            "id": "ch-24",
+            "traducao": "and even if that distresses me someday",
+            "tokens": [
+            {
+                "superficie": "苛まれた",
+                "entryId": "v_sainamu",
+                "kanaOverride": "さいなまれた",
+                "romajiOverride": "sainamareta",
+                "nota": "Passive past form of 苛む (to be tormented / distressed)."
+            },
+            {
+                "superficie": "としても",
+                "entryId": "g_toshitemo"
+            }
+            ]
+        },
+        {
+            "id": "ch-25",
+            "traducao": "that's fine",
+            "tokens": [
+            {
+                "superficie": "別に",
+                "entryId": "v_betsuni"
+            },
+            {
+                "superficie": "良い",
+                "entryId": "v_yoi",
+                "kanaOverride": "いい",
+                "romajiOverride": "ii"
+            },
+            {
+                "superficie": "んだ",
+                "entryId": "g_nda"
+            },
+            {
+                "superficie": "よ",
+                "entryId": "p_yo"
+            }
+            ]
+        },
+        {
+            "id": "ch-26",
+            "traducao": "Because such sorrow may also mean something to me",
+            "tokens": [
+            {
+                "superficie": "こんな",
+                "entryId": "v_konna"
+            },
+            {
+                "superficie": "憂い",
+                "entryId": "v_urei"
+            },
+            {
+                "superficie": "も",
+                "entryId": "p_mo"
+            },
+            {
+                "superficie": "意味",
+                "entryId": "v_imi"
+            },
+            {
+                "superficie": "が",
+                "entryId": "p_ga"
+            },
+            {
+                "superficie": "ある",
+                "entryId": "v_aru"
+            },
+            {
+                "superficie": "なら",
+                "entryId": "g_nara"
+            }
+            ]
+        },
+        {
+            "id": "ch-27",
+            "traducao": "Disguise with love, with love",
+            "tokens": [
+            {
+                "superficie": "恋",
+                "entryId": "v_koi"
+            },
+            {
+                "superficie": "と",
+                "entryId": "p_to"
+            },
+            {
+                "superficie": "飾って",
+                "entryId": "v_kazaru",
+                "kanaOverride": "かざって",
+                "romajiOverride": "kazatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "飾って",
+                "entryId": "v_kazaru",
+                "kanaOverride": "かざって",
+                "romajiOverride": "kazatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "静かな",
+                "entryId": "v_shizuka",
+                "kanaOverride": "しずかな",
+                "romajiOverride": "shizuka na",
+                "nota": "Na-adjective connected to noun 方 with な."
+            },
+            {
+                "superficie": "方",
+                "entryId": "v_hou"
+            },
+            {
+                "superficie": "へ",
+                "entryId": "p_e"
+            }
+            ]
+        },
+        {
+            "id": "ch-28",
+            "traducao": "we say filthy words to the quiet side",
+            "tokens": [
+            {
+                "superficie": "汚れ",
+                "entryId": "v_yogoreru",
+                "kanaOverride": "よごれ",
+                "romajiOverride": "yogore",
+                "nota": "Masu-stem of 汚れる (combined with 〜きる)."
+            },
+            {
+                "superficie": "きった",
+                "entryId": "g_kiru",
+                "romajiOverride": "kitta",
+                "nota": "Ta-form. It indicates the past tense of the verb."
+            },
+            {
+                "superficie": "言葉",
+                "entryId": "v_kotoba"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            }
+            ]
+        },
+        {
+            "id": "ch-29",
+            "traducao": "Now, now, now, \"Nobody is here\" \"I know\"",
+            "tokens": [
+            {
+                "superficie": "今",
+                "entryId": "v_ima"
+            },
+            {
+                "superficie": "今",
+                "entryId": "v_ima"
+            },
+            {
+                "superficie": "今",
+                "entryId": "v_ima"
+            },
+            {
+                "superficie": "「",
+                "entryId": null
+            },
+            {
+                "superficie": "此処",
+                "entryId": "v_koko",
+                "kanaOverride": "ここ",
+                "romajiOverride": "koko"
+            },
+            {
+                "superficie": "に",
+                "entryId": "p_ni"
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa"
+            },
+            {
+                "superficie": "誰",
+                "entryId": "v_dare"
+            },
+            {
+                "superficie": "も",
+                "entryId": "p_mo"
+            },
+            {
+                "superficie": "いない",
+                "entryId": "v_iru",
+                "romajiOverride": "inai",
+                "nota": "Nai-form (negative) of いる."
+            },
+            {
+                "superficie": "」「",
+                "entryId": null
+            },
+            {
+                "superficie": "ええ",
+                "entryId": "v_ee"
+            },
+            {
+                "superficie": "、",
+                "entryId": null
+            },
+            {
+                "superficie": "そう",
+                "entryId": "v_sou"
+            },
+            {
+                "superficie": "ね",
+                "entryId": "p_ne"
+            },
+            {
+                "superficie": "」",
+                "entryId": null
+            }
+            ]
+        },
+        {
+            "id": "ch-30",
+            "traducao": "We mix, mix and, in the end,",
+            "tokens": [
+            {
+                "superficie": "混ざって",
+                "entryId": "v_mazaru",
+                "kanaOverride": "まざって",
+                "romajiOverride": "mazatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "混ざって",
+                "entryId": "v_mazaru",
+                "kanaOverride": "まざって",
+                "romajiOverride": "mazatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "二人",
+                "entryId": "v_futari"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "果て",
+                "entryId": "v_hate"
+            }
+            ]
+        },
+        {
+            "id": "ch-31",
+            "traducao": "we give way to each other but nothing changes",
+            "tokens": [
+            {
+                "superficie": "譲り",
+                "entryId": "v_yuzuru",
+                "kanaOverride": "ゆずり",
+                "romajiOverride": "yuzuri",
+                "nota": "Masu-stem of 譲る (combined with 〜合う)."
+            },
+            {
+                "superficie": "合って",
+                "entryId": "g_au",
+                "kanaOverride": "あって",
+                "romajiOverride": "atte",
+                "nota": "Te-form of 〜合う."
+            },
+            {
+            "superficie": "何",
+            "entryId": "v_nani"
+            },
+            {
+            "superficie": "も",
+            "entryId": "p_mo"
+            },
+            {
+            "superficie": "ない",
+            "entryId": "v_nai"
+            },
+            {
+            "superficie": "な",
+            "entryId": "p_na"
+            }
+            ]
+        },
+        {
+            "id": "ch-32",
+            "traducao": "No, no, no, tell me what pain is like",
+            "tokens": [
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "痛み",
+                "entryId": "v_itami"
+            },
+            {
+                "superficie": "だって",
+                "entryId": "e_datte"
+            },
+            {
+                "superficie": "教えて",
+                "entryId": "v_oshieru",
+                "kanaOverride": "おしえて",
+                "romajiOverride": "oshiete",
+                "nota": "Te-form used as a request"
+            }
+            ]
+        },
+        {
+            "id": "ch-33",
+            "traducao": "I've always known it",
+            "tokens": [
+            {
+                "superficie": "きっと",
+                "entryId": "v_kitto"
+            },
+            {
+                "superficie": "きっと",
+                "entryId": "v_kitto"
+            },
+            {
+                "superficie": "わかって",
+                "entryId": "v_wakaru",
+                "romajiOverride": "wakatte",
+                "nota": "Te-form of 分かる (connects to いた)."
+            },
+            {
+                "superficie": "いた",
+                "entryId": "g_teiru",
+                "romajiOverride": "ita",
+                "nota": "Past form of 〜ている."
+            }
+            ]
+        },
+        {
+            "id": "ch-34",
+            "traducao": "Deceiving each other is a pointless thing",
+            "tokens": [
+            {
+                "superficie": "騙し",
+                "entryId": "v_damasu",
+                "kanaOverride": "だまし",
+                "romajiOverride": "damashi",
+                "nota": "Masu-stem of 騙す (combined with 〜合う)."
+            },
+            {
+                "superficie": "合う",
+                "entryId": "g_au"
+            },
+            {
+                "superficie": "なんて",
+                "entryId": "g_nante"
+            },
+            {
+                "superficie": "馬鹿らしい",
+                "entryId": "v_bakarashii"
+            },
+            {
+                "superficie": "よ",
+                "entryId": "p_yo"
+            },
+            {
+                "superficie": "な",
+                "entryId": "p_na",
+                "nota": "With よ (よな), adds a casual 'right? / isn't it?' tone."
+            }
+            ]
+        },
+        {
+            "id": "ch-35",
+            "traducao": "I've always been hesitating",
+            "tokens": [
+            {
+                "superficie": "ずっと",
+                "entryId": "v_zutto"
+            },
+            {
+                "superficie": "ずっと",
+                "entryId": "v_zutto"
+            },
+            {
+                "superficie": "迷って",
+                "entryId": "v_mayou",
+                "kanaOverride": "まよって",
+                "romajiOverride": "mayotte",
+                "nota": "Te-form of 迷う (connects to いた)."
+            },
+            {
+                "superficie": "いた",
+                "entryId": "g_teiru",
+                "romajiOverride": "ita",
+                "nota": "Past form of 〜ている (ongoing state in the past)."
+            }
+            ]
+        },
+        {
+            "id": "ch-36",
+            "traducao": "See, you know, we can't change ourselves",
+            "tokens": [
+            {
+                "superficie": "ほら",
+                "entryId": "v_hora"
+            },
+            {
+                "superficie": "ね",
+                "entryId": "p_ne"
+            },
+            {
+                "superficie": "僕等",
+                "entryId": "v_bokura"
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa"
+            },
+            {
+                "superficie": "変われない",
+                "entryId": "v_kawaru",
+                "kanaOverride": "かわれない",
+                "romajiOverride": "kawarenai",
+                "nota": "Potential negative form of 変わる (cannot change)."
+            }
+            ]
+        },
+        {
+            "id": "ch-37",
+            "traducao": "Isn't that true?",
+            "tokens": [
+            {
+                "superficie": "そう",
+                "entryId": "v_sou"
+            },
+            {
+                "superficie": "だろう",
+                "entryId": "e_darou"
+            }
+            ]
+        },
+        {
+            "id": "ch-38",
+            "traducao": "Even though what's happening now is our fault.",
+            "tokens": [
+            {
+                "superficie": "互い",
+                "entryId": "v_tagai"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "せいで",
+                "entryId": "g_seide"
+            },
+            {
+                "superficie": "今",
+                "entryId": "v_ima"
+            },
+            {
+                "superficie": "が",
+                "entryId": "p_ga"
+            },
+            {
+                "superficie": "ある",
+                "entryId": "v_aru"
+            },
+            {
+                "superficie": "のに",
+                "entryId": "g_noni"
+            }
+            ]
+        },
+        {
+            "id": "ch-39",
+            "traducao": "I talk and talk about love but it's above the clouds",
+            "tokens": [
+            {
+                "superficie": "愛",
+                "entryId": "v_ai"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "雲",
+                "entryId": "v_kumo"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "上",
+                "entryId": "v_ue"
+            }
+            ]
+        },
+        {
+            "id": "ch-40",
+            "traducao": "I can't see it with my clouded mind",
+            "tokens": [
+            {
+                "superficie": "濁り",
+                "entryId": "v_nigoru",
+                "kanaOverride": "にごり",
+                "romajiOverride": "nigori",
+                "nota": "Masu-stem of 濁る (combined with 〜きる)."
+            },
+            {
+                "superficie": "きって",
+                "entryId": "g_kiru",
+                "romajiOverride": "kitte",
+                "nota": "Te-form of 〜きる."
+            },
+            {
+                "superficie": "は",
+                "entryId": "p_wa",
+                "nota": "〜ては links a state/condition to an unwanted result."
+            },
+            {
+                "superficie": "見えない",
+                "entryId": "v_mieru",
+                "kanaOverride": "みえない",
+                "romajiOverride": "mienai",
+                "nota": "Nai-form (negative) of 見える."
+            },
+            {
+                "superficie": "や",
+                "entryId": "p_ya",
+                "nota": "Final particle of soft resignation."
+            }
+            ]
+        },
+        {
+            "id": "ch-41",
+            "traducao": "No, no, no, we talk and talk about",
+            "tokens": [
+            {
+                "superficie": "嫌",
+                "entryId": "v_iya"
+            },
+            {
+                "superficie": "嫌",
+                "entryId": "v_iya"
+            },
+            {
+                "superficie": "日に日に",
+                "entryId": "v_hinihini"
+            },
+            {
+                "superficie": "増えて",
+                "entryId": "v_fueru",
+                "kanaOverride": "ふえて",
+                "romajiOverride": "fuete",
+                "nota": "Te-form of 増える (connects to いた)."
+            },
+            {
+                "superficie": "いた",
+                "entryId": "g_teiru",
+                "romajiOverride": "ita",
+                "nota": "Past form of 〜ている (ongoing state in the past)."
+            },
+            {
+                "superficie": "後悔",
+                "entryId": "v_koukai"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            }
+            ]
+        },
+        {
+            "id": "ch-42",
+            "traducao": "those regrets that were growing day by day, and the night swarms",
+            "tokens": [
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "夜",
+                "entryId": "v_yoru"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "群れ",
+                "entryId": "v_mure"
+            }
+            ]
+        },
+        {
+            "id": "ch-43",
+            "traducao": "We forgive each other but there's no meaning",
+            "tokens": [
+            {
+                "superficie": "許し",
+                "entryId": "v_yurusu",
+                "kanaOverride": "ゆるし",
+                "romajiOverride": "yurushi",
+                "nota": "Masu-stem of 許す (combined with 〜合う)."
+            },
+            {
+                "superficie": "合って",
+                "entryId": "g_au",
+                "kanaOverride": "あって",
+                "romajiOverride": "atte",
+                "nota": "Te-form of 〜合う (forgiving each other)."
+            },
+            {
+                "superficie": "意味",
+                "entryId": "v_imi"
+            },
+            {
+                "superficie": "も",
+                "entryId": "p_mo"
+            },
+            {
+                "superficie": "ない",
+                "entryId": "v_nai"
+            },
+            {
+                "superficie": "な",
+                "entryId": "p_na",
+                "nota": "Final particle of reflection/sigh."
+            }
+            ]
+        },
+        {
+            "id": "ch-44",
+            "traducao": "No, no, no,",
+            "tokens": [
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            },
+            {
+                "superficie": "否",
+                "entryId": "v_ina"
+            }
+            ]
+        },
+        {
+            "id": "ch-45",
+            "traducao": "We talk and talk about love but it's above the clouds",
+            "tokens": [
+            {
+                "superficie": "愛",
+                "entryId": "v_ai"
+            },
+            {
+                "superficie": "を",
+                "entryId": "p_wo"
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "謳って",
+                "entryId": "v_utau",
+                "kanaOverride": "うたって",
+                "romajiOverride": "utatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "雲",
+                "entryId": "v_kumo"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "上",
+                "entryId": "v_ue"
+            }
+            ]
+        },
+        {
+            "id": "ch-46",
+            "traducao": "We talk and talk, and the night swarms",
+            "tokens": [
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "語って",
+                "entryId": "v_kataru",
+                "kanaOverride": "かたって",
+                "romajiOverride": "katatte",
+                "nota": "Te-form. It is a connective form of the verb."
+            },
+            {
+                "superficie": "夜",
+                "entryId": "v_yoru"
+            },
+            {
+                "superficie": "の",
+                "entryId": "p_no"
+            },
+            {
+                "superficie": "群れ",
+                "entryId": "v_mure"
+            }
+            ]
+        },
+        {
+            "id": "ch-47",
+            "traducao": "We sneer at each other and say goodbye",
+            "tokens": [
+            {
+                "superficie": "哂い",
+                "entryId": "v_warau",
+                "kanaOverride": "わらい",
+                "romajiOverride": "warai",
+                "nota": "Masu-stem of 哂う (kanji variant of 笑う meaning 'to sneer / laugh scornfully', contrasting with 笑い合って in ch-18)."
+            },
+            {
+                "superficie": "合って",
+                "entryId": "g_au",
+                "kanaOverride": "あって",
+                "romajiOverride": "atte",
+                "nota": "Te-form of 〜合う (sneering at each other)."
+            },
+            {
+                "superficie": "さよなら",
+                "entryId": "v_sayonara"
+            }
+            ]
         }
         ]
     }

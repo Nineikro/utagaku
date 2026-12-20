@@ -58,5 +58,95 @@
     "classe": "gramática",
     "jlpt": "N4",
     "significado": "se; caso (condicional; como 〜のなら ganha tom mais enfático ou hipotético)"
+  },
+  "g_kiru": {
+    "id": "g_kiru",
+    "tipo": "grammar",
+    "lema": "〜きる",
+    "kana": "きる",
+    "romaji": "kiru",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N2",
+    "significado": "fazer completamente / até o limite (liga na raiz do verbo)"
+  },
+  "g_au": {
+    "id": "g_au",
+    "tipo": "grammar",
+    "lema": "〜合う",
+    "kana": "あう",
+    "romaji": "au",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N3",
+    "significado": "fazer algo um com o outro / mutuamente / juntos (liga na raiz do verbo)"
+  },
+    "g_nda": {
+    "id": "g_nda",
+    "tipo": "grammar",
+    "lema": "〜んだ",
+    "kana": "んだ",
+    "romaji": "nda",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "forma falada de 〜のだ; dá tom de explicação, constatação ou carga emocional à frase"
+  },
+  "g_teiru": {
+    "id": "g_teiru",
+    "tipo": "grammar",
+    "lema": "〜ている",
+    "kana": "いる",
+    "romaji": "iru",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N5",
+    "significado": "ação em andamento ou estado contínuo (liga na forma -te do verbo)"
+  },
+  "g_toshitemo": {
+    "id": "g_toshitemo",
+    "tipo": "grammar",
+    "lema": "〜としても",
+    "kana": "としても",
+    "romaji": "to shite mo",
+    "classe": "gramática",
+    "jlpt": "N3",
+    "significado": "mesmo que; ainda que (hipótese)"
+  },
+  "g_nante": {
+    "id": "g_nante",
+    "tipo": "grammar",
+    "lema": "〜なんて",
+    "kana": "なんて",
+    "romaji": "nante",
+    "classe": "gramática",
+    "jlpt": "N3",
+    "significado": "coisas como...; algo como... (expressa surpresa, espanto ou desdém)"
+  },
+  "g_seide": {
+    "id": "g_seide",
+    "tipo": "grammar",
+    "lema": "〜せいで",
+    "kana": "せいで",
+    "romaji": "sei de",
+    "classe": "gramática",
+    "jlpt": "N3",
+    "significado": "por causa de; por culpa de (sempre para uma consequência negativa)"
+  },
+  "g_noni": {
+    "id": "g_noni",
+    "tipo": "grammar",
+    "lema": "〜のに",
+    "kana": "のに",
+    "romaji": "no ni",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "embora; apesar de; mesmo que (indica contraste com frustração ou surpresa)"
+  },
+  "g_awaseru": {
+    "id": "g_awaseru",
+    "tipo": "grammar",
+    "lema": "〜合わせる",
+    "kana": "あわせる",
+    "romaji": "awaseru",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N3",
+    "significado": "juntar / combinar / unir (liga na raiz do verbo)"
   }
 }

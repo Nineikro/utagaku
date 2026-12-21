@@ -58,5 +58,45 @@
     "classe": "expressão coloquial",
     "jlpt": "N?",
     "significado": "provavelmente; não é? / né? (versão mais suave/polida de だろう; na fala costuma virar でしょ)"
+  },
+  "e_nee": {
+    "id": "e_nee",
+    "tipo": "expression",
+    "lema": "ねえ",
+    "kana": "ねえ",
+    "romaji": "nee",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "nonexistent; not; rude form of ~ない"
+  },
+  "e_yone": {
+    "id": "e_yone",
+    "tipo": "expression",
+    "lema": "よね",
+    "kana": "よね",
+    "romaji": "yone",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "isn't that right?"
+  },
+  "e_iine": {
+    "id": "e_iine",
+    "tipo": "expression",
+    "lema": "いいね",
+    "kana": "いいね",
+    "romaji": "iine",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "is that clear?; that's good; that's nice"
+  },
+  "e_niwa": {
+    "id": "e_niwa",
+    "tipo": "expression",
+    "lema": "には",
+    "kana": "には",
+    "romaji": "niwa",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "to; for; on; in; at"
   }
 }

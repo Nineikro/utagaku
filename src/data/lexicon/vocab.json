@@ -1496,7 +1496,7 @@
     "kana": "きょうしん",
     "romaji": "kyoushin",
     "classe": "substantivo",
-    "jlpt": "N1",
+    "jlpt": "N?",
     "significado": "resonance"
   },
   "v_kurushimu": {
@@ -1515,8 +1515,518 @@
     "lema": "罵倒",
     "kana": "ばとう",
     "romaji": "batou",
-    "classe": "substantivo / verbo suru",
-    "jlpt": "N1",
+    "classe": "substantivo",
+    "jlpt": "N?",
     "significado": "abuse; denunciation; berating; verbal attack"
+  },
+  "v_koushin": {
+    "id": "v_koushin",
+    "tipo": "vocab",
+    "lema": "更新",
+    "kana": "こうしん",
+    "romaji": "koushin",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "renewal; update; replacement; renovation"
+  },
+  "v_furu": {
+    "id": "v_furu",
+    "tipo": "vocab",
+    "lema": "降る",
+    "kana": "ふる",
+    "romaji": "furu",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to fall (of rain, snow, ash, etc.); to come down"
+  },
+  "v_inseki": {
+    "id": "v_inseki",
+    "tipo": "vocab",
+    "lema": "隕石",
+    "kana": "いんせき",
+    "romaji": "inseki",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "meteorite"
+  },
+  "v_masshou": {
+    "id": "v_masshou",
+    "tipo": "vocab",
+    "lema": "抹消",
+    "kana": "まっしょう",
+    "romaji": "masshou",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "erasure; striking off; crossing out; cancellation"
+  },
+  "v_ka": {
+    "id": "v_ka",
+    "tipo": "vocab",
+    "lema": "可",
+    "kana": "か",
+    "romaji": "ka",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "acceptable; satisfactory; allowed"
+  },
+  "v_warui": {
+    "id": "v_warui",
+    "tipo": "vocab",
+    "lema": "悪い",
+    "kana": "わるい",
+    "romaji": "warui",
+    "classe": "adjetivo-i",
+    "jlpt": "N5",
+    "significado": "bad; poor; undesirable"
+  },
+  "v_kyoumi": {
+    "id": "v_kyoumi",
+    "tipo": "vocab",
+    "lema": "興味",
+    "kana": "きょうみ",
+    "romaji": "kyoumi",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "interest (in something); curiosity"
+  },
+  "v_sukui": {
+    "id": "v_sukui",
+    "tipo": "vocab",
+    "lema": "救い",
+    "kana": "すくい",
+    "romaji": "sukui",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "help; rescue; aid; relief"
+  },
+  "v_hade": {
+    "id": "v_hade",
+    "tipo": "vocab",
+    "lema": "派手",
+    "kana": "はで",
+    "romaji": "hade",
+    "classe": "adjetivo-na",
+    "jlpt": "N2",
+    "significado": "showy; loud; flashy; gaudy"
+  },
+  "v_kandou": {
+    "id": "v_kandou",
+    "tipo": "vocab",
+    "lema": "感動",
+    "kana": "かんどう",
+    "romaji": "kandou",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "being deeply moved emotionally; excitement; passion"
+  },
+  "v_joubi": {
+    "id": "v_joubi",
+    "tipo": "vocab",
+    "lema": "常備",
+    "kana": "じょうび",
+    "romaji": "joubi",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "(always) having ready; having on hand; being provided with"
+  },
+  "v_kusuri": {
+    "id": "v_kusuri",
+    "tipo": "vocab",
+    "lema": "薬",
+    "kana": "くすり",
+    "romaji": "kusuri",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "medicine; pharmaceuticals; (legal) drugs; pill"
+  },
+  "v_taberu": {
+    "id": "v_taberu",
+    "tipo": "vocab",
+    "lema": "食べる",
+    "kana": "たべる",
+    "romaji": "taberu",
+    "classe": "verbo ichidan",
+    "jlpt": "N5",
+    "significado": "to eat"
+  },
+  "v_chou": {
+    "id": "v_chou",
+    "tipo": "vocab",
+    "lema": "超",
+    "kana": "ちょう",
+    "romaji": "chou",
+    "classe": "prefixo",
+    "jlpt": "N1",
+    "significado": "super-; ultra-; hyper-; extreme"
+  },
+  "v_hidoi": {
+    "id": "v_hidoi",
+    "tipo": "vocab",
+    "lema": "酷い",
+    "kana": "ひどい",
+    "romaji": "hidoi",
+    "classe": "adjetivo-i",
+    "jlpt": "N4",
+    "significado": "cruel; heartless; hard; harsh"
+  },
+  "v_mitame": {
+    "id": "v_mitame",
+    "tipo": "vocab",
+    "lema": "見た目",
+    "kana": "みため",
+    "romaji": "mitame",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "appearance; look"
+  },
+  "v_angouka": {
+    "id": "v_angouka",
+    "tipo": "vocab",
+    "lema": "暗号化",
+    "kana": "あんごうか",
+    "romaji": "angouka",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "encryption; encoding; encipherment"
+  },
+  "v_kane": {
+    "id": "v_kane",
+    "tipo": "vocab",
+    "lema": "金",
+    "kana": "かね",
+    "romaji": "kane",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "money"
+  },
+  "v_joushiki": {
+    "id": "v_joushiki",
+    "tipo": "vocab",
+    "lema": "常識",
+    "kana": "じょうしき",
+    "romaji": "joushiki",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "common sense; good sense; common knowledge"
+  },
+  "v_kuruu": {
+    "id": "v_kuruu",
+    "tipo": "vocab",
+    "lema": "狂",
+    "kana": "くるう",
+    "romaji": "kuruu",
+    "classe": "sufixo",
+    "jlpt": "N?",
+    "significado": "maniac; enthusiast; mania; craze"
+  },
+  "p_rantou": {
+    "id": "p_rantou",
+    "tipo": "vocab",
+    "lema": "乱闘",
+    "kana": "らんとう",
+    "romaji": "rantou",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "confused fight; brawl; melee"
+  },
+  "v_houchi": {
+    "id": "v_houchi",
+    "tipo": "vocab",
+    "lema": "放置",
+    "kana": "ほうち",
+    "romaji": "houchi",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "leaving as is; leaving alone"
+  },
+  "v_suru": {
+    "id": "v_suru",
+    "tipo": "vocab",
+    "lema": "する",
+    "kana": "する",
+    "romaji": "suru",
+    "classe": "verbo suru",
+    "jlpt": "N5",
+    "significado": "to do; to carry out; to perform"
+  },
+  "v_inkya": {
+    "id": "v_inkya",
+    "tipo": "vocab",
+    "lema": "陰キャ",
+    "kana": "いんキャ",
+    "romaji": "inkya",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "gloomy person"
+  },
+  "v_sekai": {
+    "id": "v_sekai",
+    "tipo": "vocab",
+    "lema": "世界",
+    "kana": "せかい",
+    "romaji": "sekai",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "world, society, universe"
+  },
+  "v_ichiban": {
+    "id": "v_ichiban",
+    "tipo": "vocab",
+    "lema": "いちばん",
+    "kana": "いちばん",
+    "romaji": "ichiban",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "number one; first; first place"
+  },
+  "v_ohimesama": {
+    "id": "v_ohimesama",
+    "tipo": "vocab",
+    "lema": "おひめさま",
+    "kana": "おひめさま",
+    "romaji": "ohimesama",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "(very formally) princess"
+  },
+  "v_souiu": {
+    "id": "v_souiu",
+    "tipo": "vocab",
+    "lema": "そういう",
+    "kana": "そういう",
+    "romaji": "souiu",
+    "classe": "determinante",
+    "jlpt": "N?",
+    "significado": "such; like that; that sort of"
+  },
+  "v_atsukai": {
+    "id": "v_atsukai",
+    "tipo": "vocab",
+    "lema": "扱い",
+    "kana": "あつかい",
+    "romaji": "atsukai",
+    "classe": "substantivo",
+    "jlpt": "N1",
+    "significado": "treatment; service; dealing (with); handling"
+  },
+  "v_kokoroeru": {
+    "id": "v_kokoroeru",
+    "tipo": "vocab",
+    "lema": "心得る",
+    "kana": "こころえる",
+    "romaji": "kokoroeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N2",
+    "significado": "to know; to understand; to be aware of"
+  },
+  "v_sono": {
+    "id": "v_sono",
+    "tipo": "vocab",
+    "lema": "その",
+    "kana": "その",
+    "romaji": "sono",
+    "classe": "determinante",
+    "jlpt": "N5",
+    "significado": "that; the"
+  },
+  "v_ichi": {
+    "id": "v_ichi",
+    "tipo": "vocab",
+    "lema": "一",
+    "kana": "いち",
+    "romaji": "ichi",
+    "classe": "numeral",
+    "jlpt": "N5",
+    "significado": "one; 1"
+  },
+  "v_itsumo": {
+    "id": "v_itsumo",
+    "tipo": "vocab",
+    "lema": "いつも",
+    "kana": "いつも",
+    "romaji": "itsumo",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "always; all the time; at all times"
+  },
+  "v_chigau": {
+    "id": "v_chigau",
+    "tipo": "vocab",
+    "lema": "違う",
+    "kana": "ちがう",
+    "romaji": "chigau",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to differ (from); to be different; to disagree (with)"
+  },
+  "v_kamigata": {
+    "id": "v_kamigata",
+    "tipo": "vocab",
+    "lema": "髪形",
+    "kana": "かみがた",
+    "romaji": "kamigata",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "hair style; coiffure; hairdo"
+  },
+  "v_kigatsuku": {
+    "id": "v_kigatsuku",
+    "tipo": "vocab",
+    "lema": "気がつく",
+    "kana": "きがつく",
+    "romaji": "kigatsuku",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to notice; to realize; to realise"
+  },
+  "v_ni": {
+    "id": "v_ni",
+    "tipo": "vocab",
+    "lema": "二",
+    "kana": "に",
+    "romaji": "ni",
+    "classe": "numeral",
+    "jlpt": "N5",
+    "significado": "two; 2"
+  },
+  "v_chanto": {
+    "id": "v_chanto",
+    "tipo": "vocab",
+    "lema": "ちゃんと",
+    "kana": "ちゃんと",
+    "romaji": "chanto",
+    "classe": "advérbio",
+    "jlpt": "N3",
+    "significado": "diligently; seriously; earnestly"
+  },
+  "v_kutsu": {
+    "id": "v_kutsu",
+    "tipo": "vocab",
+    "lema": "靴",
+    "kana": "くつ",
+    "romaji": "kutsu",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "shoe; shoes; boots"
+  },
+  "v_san": {
+    "id": "v_san",
+    "tipo": "vocab",
+    "lema": "三",
+    "kana": "さん",
+    "romaji": "san",
+    "classe": "numeral",
+    "jlpt": "N5",
+    "significado": "three; 3"
+  },
+  "v_hitokoto": {
+    "id": "v_hitokoto",
+    "tipo": "vocab",
+    "lema": "一言",
+    "kana": "ひとこと",
+    "romaji": "hitokoto",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "single word; a few words"
+  },
+  "v_mitsu": {
+    "id": "v_mitsu",
+    "tipo": "vocab",
+    "lema": "三つ",
+    "kana": "みっつ",
+    "romaji": "mittsu",
+    "classe": "numeral",
+    "jlpt": "N5",
+    "significado": "three"
+  },
+  "v_henji": {
+    "id": "v_henji",
+    "tipo": "vocab",
+    "lema": "返事",
+    "kana": "へんじ",
+    "romaji": "henji",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "reply; answer; response"
+  },
+  "v_migite": {
+    "id": "v_migite",
+    "tipo": "vocab",
+    "lema": "右手",
+    "kana": "みぎて",
+    "romaji": "migite",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "right hand"
+  },
+  "v_orusu": {
+    "id": "v_orusu",
+    "tipo": "vocab",
+    "lema": "お留守",
+    "kana": "おるす",
+    "romaji": "orusu",
+    "classe": "adjetivo-na",
+    "jlpt": "N?",
+    "significado": "absence; neglecting; leaving unattended"
+  },
+  "v_nantoka": {
+    "id": "v_nantoka",
+    "tipo": "vocab",
+    "lema": "なんとか",
+    "kana": "なんとか",
+    "romaji": "nantoka",
+    "classe": "advérbio",
+    "jlpt": "N3",
+    "significado": "something; something or other; somehow"
+  },
+  "v_wagamama": {
+    "id": "v_wagamama",
+    "tipo": "vocab",
+    "lema": "わがまま",
+    "kana": "わがまま",
+    "romaji": "wagamama",
+    "classe": "adjetivo-na",
+    "jlpt": "N3",
+    "significado": "selfish; egoist"
+  },
+  "v_nante": {
+    "id": "v_nante",
+    "tipo": "vocab",
+    "lema": "なんて",
+    "kana": "なんて",
+    "romaji": "nante",
+    "classe": "advérbio",
+    "jlpt": "N?",
+    "significado": "things like; something like; just kidding"
+  },
+  "v_omou": {
+    "id": "v_omou",
+    "tipo": "vocab",
+    "lema": "思う",
+    "kana": "おもう",
+    "romaji": "omou",
+    "classe": "verbo godan",
+    "jlpt": "N4",
+    "significado": "to think; to consider; to believe"
+  },
+  "v_hoshii": {
+    "id": "v_hoshii",
+    "tipo": "vocab",
+    "lema": "欲しい",
+    "kana": "ほしい",
+    "romaji": "hoshii",
+    "classe": "adjetivo-i",
+    "jlpt": "N5",
+    "significado": "wanting (to have); desiring; wishing for"
+  },
+  "v_kawaii": {
+    "id": "v_kawaii",
+    "tipo": "vocab",
+    "lema": "かわいい",
+    "kana": "かわいい",
+    "romaji": "kawaii",
+    "classe": "adjetivo-i",
+    "jlpt": "N5",
+    "significado": "cute; adorable; charming; lovely; pretty"
   }
 }

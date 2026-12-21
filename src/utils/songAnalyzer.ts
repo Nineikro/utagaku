@@ -14,6 +14,9 @@ const PESOS: Record<ClassifiedJlptLevel, number> = {
   N1: 5,
 };
 
+const HAS_KANJI = /[\u4e00-\u9faf\u3400-\u4dbf\u3005]/;
+const PESO_N_INTERROGACAO_KANJI = 4; // equivalente a N2 (mude para 5 se quiser peso de N1)
+
 const ORDEM_NIVEIS: ClassifiedJlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
 
 function countsForSongStats(entry: LexiconEntry): boolean {
@@ -45,19 +48,31 @@ export function analisarMusica(
     'N?': 0,
   };
 
+  let desconhecidosComKanji = 0;
+
   for (const id of entryIdsUnicos) {
-    const level = lexicon[id].jlpt;
+    const entry = lexicon[id];
+    const level = entry.jlpt;
     distribuicao[level] += 1;
+
+    if (
+      level === 'N?' &&
+      entry.tipo === 'vocab' &&
+      HAS_KANJI.test(entry.lema)
+    ) {
+      desconhecidosComKanji += 1;
+    }
   }
 
-  const totalClassificados =
+  const totalPonderados =
     distribuicao.N5 +
     distribuicao.N4 +
     distribuicao.N3 +
     distribuicao.N2 +
-    distribuicao.N1;
+    distribuicao.N1 +
+    desconhecidosComKanji;
 
-  if (totalClassificados === 0) {
+  if (totalPonderados === 0) {
     return {
       nivel: 'N5',
       mediaPonderada: 1,
@@ -72,9 +87,10 @@ export function analisarMusica(
     PESOS.N4 * distribuicao.N4 +
     PESOS.N3 * distribuicao.N3 +
     PESOS.N2 * distribuicao.N2 +
-    PESOS.N1 * distribuicao.N1;
+    PESOS.N1 * distribuicao.N1 +
+    PESO_N_INTERROGACAO_KANJI * desconhecidosComKanji;
 
-  const mediaPonderada = somaPonderada / totalClassificados;
+  const mediaPonderada = somaPonderada / totalPonderados;
 
   let nivel: ClassifiedJlptLevel;
   if (mediaPonderada < 1.5) nivel = 'N5';
@@ -83,8 +99,10 @@ export function analisarMusica(
   else if (mediaPonderada < 3.1) nivel = 'N2';
   else nivel = 'N1';
 
-  // Ajuste contra "músicas armadilha": se >20% dos termos classificados são N2+N1, sobe 1 nível
-  const taxaAvancada = (distribuicao.N2 + distribuicao.N1) / totalClassificados;
+  // Ajuste contra "músicas armadilha": se >20% dos termos ponderados são N2, N1 ou N? com kanji, sobe 1 nível
+  const taxaAvancada =
+    (distribuicao.N2 + distribuicao.N1 + desconhecidosComKanji) /
+    totalPonderados;
   if (taxaAvancada > 0.2 && nivel !== 'N1') {
     const idx = ORDEM_NIVEIS.indexOf(nivel);
     nivel = ORDEM_NIVEIS[idx + 1];

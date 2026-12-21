@@ -178,5 +178,25 @@
     "classe": "partícula",
     "jlpt": "N4",
     "significado": "lista motivos ou ações ('e também...'; 'além disso...')"
+  },
+  "p_made": {
+    "id": "p_made",
+    "tipo": "particle",
+    "lema": "まで",
+    "kana": "まで",
+    "romaji": "made",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "until (a time); till; to; up to"
+  },
+  "p_tte": {
+    "id": "p_tte",
+    "tipo": "particle",
+    "lema": "って",
+    "kana": "って",
+    "romaji": "tte",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "you said; he said; she said; they said"
   }
 }

@@ -148,5 +148,35 @@
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N3",
     "significado": "juntar / combinar / unir (liga na raiz do verbo)"
+  },
+  "g_niyoru": {
+    "id": "g_niyoru",
+    "tipo": "grammar",
+    "lema": "による",
+    "kana": "による",
+    "romaji": "ni yoru",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "to depend on; to be due to; by means of; according to"
+  },
+  "g_da": {
+    "id": "g_da",
+    "tipo": "grammar",
+    "lema": "だ",
+    "kana": "だ",
+    "romaji": "da",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "be; is"
+  },
+  "g_dakara": {
+    "id": "g_dakara",
+    "tipo": "grammar",
+    "lema": "だから",
+    "kana": "だから",
+    "romaji": "dakara",
+    "classe": "gramática",
+    "jlpt": "N4",
+    "significado": "so; therefore; accordingly"
   }
 }

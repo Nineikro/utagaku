@@ -1,5 +1,5 @@
 {
-"e_ndattesa": {
+  "e_ndattesa": {
     "id": "e_ndattesa",
     "tipo": "expression",
     "lema": "んだってさ",
@@ -7,7 +7,7 @@
     "romaji": "ndatte sa",
     "classe": "expressão coloquial",
     "jlpt": "N?",
-    "significado": "junção falada (んだ + って + さ): tom despreocupado de 'dizem que / é assim que é, sabe'"
+    "significado": "spoken blend (んだ + って + さ): casual 'they say that / that's just how it is, you know'"
   },
   "e_datte": {
     "id": "e_datte",
@@ -17,86 +17,6 @@
     "romaji": "datte",
     "classe": "expressão coloquial",
     "jlpt": "N?",
-    "significado": "após substantivo = 'até mesmo' (でも); no início = 'mas / é que'; no fim = 'dizem que'"
-  },
-  "e_darou": {
-    "id": "e_darou",
-    "tipo": "expression",
-    "lema": "だろう",
-    "kana": "だろう",
-    "romaji": "darou",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "provavelmente; acho que; não é? (suposição informal)"
-  },
-  "e_rou": {
-    "id": "e_rou",
-    "tipo": "expression",
-    "lema": "〜ろう",
-    "kana": "ろう",
-    "romaji": "rou",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "forma poética/contraída de だろう após verbo no passado (〜たろう = 'provavelmente já...')"
-  },
-  "e_iiyo": {
-    "id": "e_iiyo",
-    "tipo": "expression",
-    "lema": "いいよ",
-    "kana": "いいよ",
-    "romaji": "iiyo",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "don't sweat it; it's fine; that's enough"
-  },
-  "e_deshou": {
-    "id": "e_deshou",
-    "tipo": "expression",
-    "lema": "でしょう",
-    "kana": "でしょう",
-    "romaji": "deshou",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "provavelmente; não é? / né? (versão mais suave/polida de だろう; na fala costuma virar でしょ)"
-  },
-  "e_nee": {
-    "id": "e_nee",
-    "tipo": "expression",
-    "lema": "ねえ",
-    "kana": "ねえ",
-    "romaji": "nee",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "nonexistent; not; rude form of ~ない"
-  },
-  "e_yone": {
-    "id": "e_yone",
-    "tipo": "expression",
-    "lema": "よね",
-    "kana": "よね",
-    "romaji": "yone",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "isn't that right?"
-  },
-  "e_iine": {
-    "id": "e_iine",
-    "tipo": "expression",
-    "lema": "いいね",
-    "kana": "いいね",
-    "romaji": "iine",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "is that clear?; that's good; that's nice"
-  },
-  "e_niwa": {
-    "id": "e_niwa",
-    "tipo": "expression",
-    "lema": "には",
-    "kana": "には",
-    "romaji": "niwa",
-    "classe": "expressão coloquial",
-    "jlpt": "N?",
-    "significado": "to; for; on; in; at"
+    "significado": "after a noun = 'even' (でも); at the start = 'but / because'; at the end = 'they say'"
   }
 }

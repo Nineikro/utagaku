@@ -28,8 +28,8 @@ import {
   type AnswerInputMode,
   type AnsweredItem,
   type EntrySessionTrack,
+  type FreeQuizMode,
   type PracticeTab,
-  type QuizMode,
   type QuizQuestion,
   type QuizSource,
   type SessionKind,
@@ -122,7 +122,7 @@ export function PracticePage({
     useState(false);
   const [srsStyle, setSrsStyle] = useState<SrsStyle>('duplo');
   const [srsInputMode, setSrsInputMode] = useState<AnswerInputMode>('digitar');
-  const [freeMode, setFreeMode] = useState<QuizMode>('misto');
+  const [freeMode, setFreeMode] = useState<FreeQuizMode>('misto');
   const [freeInputMode, setFreeInputMode] =
     useState<AnswerInputMode>('multipla');
   const [questionCount, setQuestionCount] = useState<number>(10);
@@ -319,19 +319,57 @@ export function PracticePage({
     setLastSrsFeedback(null);
   }
 
-  function startFreeQuiz(customEntries?: LexiconEntry[], forceMode?: QuizMode) {
-    const entriesToUse = shuffle(customEntries ?? poolEntries);
+  function startFreeQuiz(
+    customEntries?: LexiconEntry[],
+    forceMode?: FreeQuizMode
+  ) {
+    const sourceEntries = customEntries
+      ? Array.from(new Map(customEntries.map((e) => [e.id, e])).values())
+      : poolEntries;
+    const entriesToUse = shuffle(sourceEntries);
     const chosenMode = forceMode ?? freeMode;
     const limit = customEntries ? 0 : questionCount;
-    const built: QuizQuestion[] = [];
+    let built: QuizQuestion[] = [];
+    let uniqueWordsCount = 0;
 
-    for (const entry of entriesToUse) {
-      const q = createQuestionForEntry(entry, chosenMode, questionDeps, {
-        allowFallbackToMeaning: Boolean(customEntries),
-        useOnlyRelevantSongs: !customEntries,
-      });
-      if (q) built.push(q);
-      if (limit > 0 && built.length >= limit) break;
+    if (chosenMode === 'duplo') {
+      for (const entry of entriesToUse) {
+        const meaningQ = createQuestionForEntry(
+          entry,
+          'significado',
+          questionDeps,
+          {
+            allowFallbackToMeaning: true,
+            useOnlyRelevantSongs: !customEntries,
+          }
+        );
+        const readingQ = hasKanjiReading(entry)
+          ? createQuestionForEntry(entry, 'leitura', questionDeps, {
+              useOnlyRelevantSongs: !customEntries,
+            })
+          : null;
+
+        if (!meaningQ && !readingQ) continue;
+
+        if (meaningQ) built.push(meaningQ);
+        if (readingQ) built.push(readingQ);
+        uniqueWordsCount += 1;
+
+        if (limit > 0 && uniqueWordsCount >= limit) break;
+      }
+      built = spaceOutSameEntry(built);
+    } else {
+      for (const entry of entriesToUse) {
+        const q = createQuestionForEntry(entry, chosenMode, questionDeps, {
+          allowFallbackToMeaning: Boolean(customEntries),
+          useOnlyRelevantSongs: !customEntries,
+        });
+        if (q) {
+          built.push(q);
+          uniqueWordsCount += 1;
+        }
+        if (limit > 0 && built.length >= limit) break;
+      }
     }
 
     if (built.length === 0) return;
@@ -349,7 +387,7 @@ export function PracticePage({
     setActiveInputMode(freeInputMode);
     setActiveQuizKey(customEntries ? '' : `${chosenMode}:${source}${detail}`);
     setQuestions(built);
-    setSessionUniqueTotal(built.length);
+    setSessionUniqueTotal(uniqueWordsCount);
     setEntryTracks({});
     setCurrentIndex(0);
     setAnswers([]);
@@ -474,7 +512,14 @@ export function PracticePage({
     ]);
 
     if (sessionKind !== 'srs') {
-      if (autoAudio) speakJapanese(currentQ.entry.kana || currentQ.entry.lema);
+      const readingStillPending = questions
+        .slice(currentIndex + 1)
+        .some(
+          (q) => q.entry.id === currentQ.entry.id && q.mode === 'leitura'
+        );
+      if (autoAudio && !readingStillPending) {
+        speakJapanese(currentQ.entry.kana || currentQ.entry.lema);
+      }
       return;
     }
 

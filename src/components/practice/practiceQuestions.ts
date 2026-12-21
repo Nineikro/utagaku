@@ -18,6 +18,7 @@ export type QuizSource =
 export type PracticeTab = 'srs' | 'livre' | 'kana';
 export type SessionKind = 'srs' | 'livre';
 export type QuizMode = 'misto' | 'significado' | 'leitura' | 'verso';
+export type FreeQuizMode = 'duplo' | QuizMode;
 export type SrsStyle = 'duplo' | QuizMode;
 export type ConcreteMode = Exclude<QuizMode, 'misto'>;
 export type AnswerInputMode = 'digitar' | 'multipla';
@@ -147,6 +148,7 @@ export function getEffectiveAnswerMode(
 export function getQuizKeyLabel(key: string, playlists: Playlist[]): string {
   const [mode, source, detail] = key.split(':');
   const modeMap: Record<string, string> = {
+    duplo: 'Duplo',
     misto: 'Misto',
     significado: 'Significado',
     leitura: 'Leitura',

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "tell-your-world",
+    "titulo": "Tell Your World",
+    "artista": "kz(livetune)",
+    "bannerUrl": "https://i.scdn.co/image/ab67616d0000b2739ebc45791dad84d03a71c0e0",
+    "youtubeId": "fmrA-gxJxgQ",
+    "linhas": [
+      {
+        "id": "tyw-1",
+        "traducao": "Not to forget the intangible feelings",
+        "tokens": [
+          {
+            "superficie": "形",
+            "entryId": "v_katachi"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "ない",
+            "entryId": "v_nai"
+          },
+          {
+            "superficie": "気持ち",
+            "entryId": "v_kimochi"
+          },
+          {
+            "superficie": "忘れない",
+            "entryId": "v_wasureru",
+            "kanaOverride": "わすれない",
+            "romajiOverride": "wasurenai",
+            "nota": "Nai-form. It indicates the negative form of the verb."
+          },
+          {
+            "superficie": "ように",
+            "entryId": "g_youni"
+          }
+        ]
+      },
+      {
+        "id": "tyw-2",
+        "traducao": "I deleted the routine layout",
+        "tokens": [
+          {
+            "superficie": "決まり",
+            "entryId": "v_kimaru",
+            "kanaOverride": "きまり",
+            "romajiOverride": "kimari",
+            "nota": "Masu-stem of 決まる."
+          },
+          {
+            "superficie": "きった",
+            "entryId": "g_kiru",
+            "romajiOverride": "kitta",
+            "nota": "Past (-ta) form of auxiliary 〜きる.",
+            "kanaOverride": "きった"
+          },
+          {
+            "superficie": "レイアウト",
+            "entryId": null,
+            "romajiOverride": "reiauto"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "消した",
+            "entryId": "v_kesu",
+            "kanaOverride": "けした",
+            "romajiOverride": "keshita",
+            "nota": "Ta-form. It indicates the past tense of the verb."
+          }
+        ]
+      },
+      {
+        "id": "tyw-3",
+        "traducao": "Grasp the phrase I happened to be humming",
+        "tokens": [
+          {
+            "superficie": "ふと",
+            "entryId": "v_futo"
+          },
+          {
+            "superficie": "口ずさんだ",
+            "entryId": "v_kuchizusamu",
+            "kanaOverride": "くちずさんだ",
+            "romajiOverride": "kuchizusanda",
+            "nota": "Ta-form. It indicates the past tense of the verb."
+          },
+          {
+            "superficie": "フレーズ",
+            "entryId": null,
+            "romajiOverride": "fureezu"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "掴まえて",
+            "entryId": "v_tsukamaeru",
+            "kanaOverride": "つかまえて",
+            "romajiOverride": "tsukamaete",
+            "nota": "Te-form. It is a connective form of the verb."
+          }
+        ]
+      },
+      {
+        "id": "tyw-4",
+        "traducao": "Spread secret words of the heart into the sky",
+        "tokens": [
+          {
+            "superficie": "胸",
+            "entryId": "v_mune"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "秘めた",
+            "entryId": "v_himeru",
+            "kanaOverride": "ひめた",
+            "romajiOverride": "himeta",
+            "nota": "Ta-form. It indicates the past tense of the verb."
+          },
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "乗せ",
+            "entryId": "v_noseru",
+            "kanaOverride": "のせ",
+            "romajiOverride": "nose",
+            "nota": "Masu-stem of 乗せる used as a poetic connector (equivalent to 乗せて)."
+          },
+          {
+            "superficie": "空",
+            "entryId": "v_sora"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "解き放つ",
+            "entryId": "v_tokihanatsu"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          }
+        ]
+      }
+    ]
+  }
+]

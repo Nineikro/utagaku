@@ -1,5 +1,5 @@
 {
-    "g_nagara": {
+  "g_nagara": {
     "id": "g_nagara",
     "tipo": "grammar",
     "lema": "〜ながら",
@@ -7,7 +7,7 @@
     "romaji": "nagara",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "while (doing something)"
+    "significado": "while (doing something) (attaches to verb masu-stem)"
   },
   "g_node": {
     "id": "g_node",
@@ -17,7 +17,7 @@
     "romaji": "no de",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "because; since (explica uma causa ou motivo)"
+    "significado": "because; since (states a reason or cause)"
   },
   "g_desu": {
     "id": "g_desu",
@@ -27,9 +27,9 @@
     "romaji": "desu",
     "classe": "cópula polida",
     "jlpt": "N?",
-    "significado": "ser / estar (forma polida de encerrar a frase)"
+    "significado": "to be (polite copula)"
   },
-    "g_teiku": {
+  "g_teiku": {
     "id": "g_teiku",
     "tipo": "grammar",
     "lema": "〜ていく",
@@ -37,7 +37,7 @@
     "romaji": "iku",
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N4",
-    "significado": "ir fazendo (ação que continua no futuro ou se afasta de quem fala)"
+    "significado": "to go on doing; gradual change moving into the future or away from the speaker"
   },
   "g_deiru": {
     "id": "g_deiru",
@@ -47,7 +47,7 @@
     "romaji": "de iru",
     "classe": "gramática",
     "jlpt": "N?",
-    "significado": "permanecer / continuar em certo estado (forma -te de だ + いる)"
+    "significado": "to remain / stay in a certain state (-te form of だ + いる)"
   },
   "g_nara": {
     "id": "g_nara",
@@ -57,7 +57,7 @@
     "romaji": "nara",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "se; caso (condicional; como 〜のなら ganha tom mais enfático ou hipotético)"
+    "significado": "if; in the case that (conditional; as 〜のなら adds an emphatic or reflective tone)"
   },
   "g_kiru": {
     "id": "g_kiru",
@@ -67,7 +67,7 @@
     "romaji": "kiru",
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N2",
-    "significado": "fazer completamente / até o limite (liga na raiz do verbo)"
+    "significado": "to do completely; to the very end / limit (attaches to verb masu-stem)"
   },
   "g_au": {
     "id": "g_au",
@@ -77,9 +77,9 @@
     "romaji": "au",
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N3",
-    "significado": "fazer algo um com o outro / mutuamente / juntos (liga na raiz do verbo)"
+    "significado": "to do something with each other / mutually / together (attaches to verb masu-stem)"
   },
-    "g_nda": {
+  "g_nda": {
     "id": "g_nda",
     "tipo": "grammar",
     "lema": "〜んだ",
@@ -87,7 +87,7 @@
     "romaji": "nda",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "forma falada de 〜のだ; dá tom de explicação, constatação ou carga emocional à frase"
+    "significado": "spoken contraction of 〜のだ; adds an explanatory, realizing, or emotional tone"
   },
   "g_teiru": {
     "id": "g_teiru",
@@ -97,7 +97,7 @@
     "romaji": "iru",
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N5",
-    "significado": "ação em andamento ou estado contínuo (liga na forma -te do verbo)"
+    "significado": "ongoing action (-ing) or continuous/resulting state (attaches to verb -te form)"
   },
   "g_toshitemo": {
     "id": "g_toshitemo",
@@ -107,7 +107,7 @@
     "romaji": "to shite mo",
     "classe": "gramática",
     "jlpt": "N3",
-    "significado": "mesmo que; ainda que (hipótese)"
+    "significado": "even if; assuming that (hypothetical concession)"
   },
   "g_nante": {
     "id": "g_nante",
@@ -117,7 +117,7 @@
     "romaji": "nante",
     "classe": "gramática",
     "jlpt": "N3",
-    "significado": "coisas como...; algo como... (expressa surpresa, espanto ou desdém)"
+    "significado": "things like...; something like... (expresses surprise, disbelief, or disdain)"
   },
   "g_seide": {
     "id": "g_seide",
@@ -127,7 +127,7 @@
     "romaji": "sei de",
     "classe": "gramática",
     "jlpt": "N3",
-    "significado": "por causa de; por culpa de (sempre para uma consequência negativa)"
+    "significado": "because of; due to (always for a negative result/blame)"
   },
   "g_noni": {
     "id": "g_noni",
@@ -137,7 +137,7 @@
     "romaji": "no ni",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "embora; apesar de; mesmo que (indica contraste com frustração ou surpresa)"
+    "significado": "although; even though; despite (expresses contrast with frustration or surprise)"
   },
   "g_awaseru": {
     "id": "g_awaseru",
@@ -147,7 +147,7 @@
     "romaji": "awaseru",
     "classe": "gramática (verbo auxiliar)",
     "jlpt": "N3",
-    "significado": "juntar / combinar / unir (liga na raiz do verbo)"
+    "significado": "to combine; to put together; to blend (attaches to verb masu-stem)"
   },
   "g_niyoru": {
     "id": "g_niyoru",
@@ -167,7 +167,7 @@
     "romaji": "da",
     "classe": "gramática",
     "jlpt": "N?",
-    "significado": "be; is"
+    "significado": "to be; is (plain copula; informal)"
   },
   "g_dakara": {
     "id": "g_dakara",
@@ -177,6 +177,56 @@
     "romaji": "dakara",
     "classe": "gramática",
     "jlpt": "N4",
-    "significado": "so; therefore; accordingly"
+    "significado": "so; therefore; because"
+  },
+  "g_teshimau": {
+    "id": "g_teshimau",
+    "tipo": "grammar",
+    "lema": "〜てしまう",
+    "kana": "しまう",
+    "romaji": "shimau",
+    "classe": "gramática (verbo auxiliar)",
+    "jlpt": "N3",
+    "significado": "to do completely; to end up doing (often unintentionally or with regret; attaches to verb -te form)"
+  },
+  "g_darou": {
+    "id": "g_darou",
+    "tipo": "grammar",
+    "lema": "だろう",
+    "kana": "だろう",
+    "romaji": "darou",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "probably; I guess; right? (casual supposition)"
+  },
+  "g_deshou": {
+    "id": "g_deshou",
+    "tipo": "grammar",
+    "lema": "でしょう",
+    "kana": "でしょう",
+    "romaji": "deshou",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "probably; right?; isn't it? (softer/polite form of だろう; often contracted to でしょ)"
+  },
+  "g_youni": {
+    "id": "g_youni",
+    "tipo": "grammar",
+    "lema": "〜ように",
+    "kana": "ように",
+    "romaji": "you ni",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "so that; in order to; like; as; I hope (that)"
+  },
+  "g_janai": {
+    "id": "g_janai",
+    "tipo": "grammar",
+    "lema": "じゃない",
+    "kana": "じゃない",
+    "romaji": "janai",
+    "classe": "gramática",
+    "jlpt": "N?",
+    "significado": "is not; am not; are not (casual negative copula)"
   }
 }

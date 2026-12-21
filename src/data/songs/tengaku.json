@@ -1,33 +1,155 @@
 [
-    {
-        "id": "tengaku",
-        "titulo": "天樂 ° Tengaku",
-        "artista": "Yuuyu",
-        "bannerUrl": "https://i.ytimg.com/vi/wRoA3VuDK4c/mqdefault.jpg",
-        "youtubeId": "wRoA3VuDK4c",
-        "linhas": [
-        {
-            "id": "rg-1",
-            "traducao": "The blue hour bids me goodbye",
-            "tokens": [
-            {
-                "superficie": "青い",
-                "entryId": "v_aoi"
-            },
-            {
-                "superficie": "時間",
-                "entryId": "v_jikan"
-            },
-            {
-                "superficie": "さよなら",
-                "entryId": "v_sayonara"
-            },
-            {
-                "superficie": "告げる",
-                "entryId": "v_tsugeru"
-            }
-            ]
-        }
+  {
+    "id": "tengaku",
+    "titulo": "天樂 ° Tengaku",
+    "artista": "Yuuyu",
+    "bannerUrl": "https://i.ytimg.com/vi/wRoA3VuDK4c/mqdefault.jpg",
+    "youtubeId": "wRoA3VuDK4c",
+    "linhas": [
+      {
+        "id": "tg-1",
+        "traducao": "The blue hour bids me goodbye",
+        "tokens": [
+          {
+            "superficie": "青い",
+            "entryId": "v_aoi"
+          },
+          {
+            "superficie": "時間",
+            "entryId": "v_jikan"
+          },
+          {
+            "superficie": "さよなら",
+            "entryId": "v_sayonara"
+          },
+          {
+            "superficie": "告げる",
+            "entryId": "v_tsugeru"
+          }
         ]
-    }
+      },
+      {
+        "id": "tg-2",
+        "traducao": "The umbrella sheltering me from the rain cast me aside",
+        "tokens": [
+          {
+            "superficie": "雨避け",
+            "entryId": "v_amayoke"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "傘",
+            "entryId": "v_kasa"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "僕",
+            "entryId": "v_boku"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "抛り",
+            "entryId": "v_houru",
+            "kanaOverride": "ほうり",
+            "romajiOverride": "houri",
+            "nota": "Masu-stem of 放る used to form the compound verb 放り捨てる ('to throw away / cast aside')"
+          },
+          {
+            "superficie": "捨てた",
+            "entryId": "v_suteru",
+            "kanaOverride": "すてた",
+            "romajiOverride": "suteta",
+            "nota": "Past (-ta) form of 捨てる; combines with 抛り to mean 'cast aside / threw away'"
+          }
+        ]
+      },
+      {
+        "id": "tg-3",
+        "traducao": "Without even noticing summer coming around,",
+        "tokens": [
+          {
+            "superficie": "訪れてた",
+            "entryId": "v_otozureru",
+            "kanaOverride": "おとずれてた",
+            "romajiOverride": "otozureteta",
+            "nota": "Te-ita-form. It indicates an action that was ongoing."
+          },
+          {
+            "superficie": "夏",
+            "entryId": "v_natsu"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "も",
+            "entryId": "p_mo"
+          },
+          {
+            "superficie": "気付かず",
+            "entryId": "v_kizuku",
+            "kanaOverride": "きづかず",
+            "romajiOverride": "kizukazu",
+            "nota": "Zu-form of 気付く (equivalent of 気付かないで, 'without noticing')."
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          }
+        ]
+      },
+      {
+        "id": "tg-4",
+        "traducao": "I howl, \"Where am I? Who am I?\"",
+        "tokens": [
+          {
+            "superficie": "此処",
+            "entryId": "v_koko"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "何処",
+            "entryId": "v_doko"
+          },
+          {
+            "superficie": "だ",
+            "entryId": "g_da"
+          },
+          {
+            "superficie": "僕",
+            "entryId": "v_boku"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "誰",
+            "entryId": "v_dare"
+          },
+          {
+            "superficie": "だ",
+            "entryId": "g_da"
+          },
+          {
+            "superficie": "吼える",
+            "entryId": "v_hoeru"
+          }
+        ]
+      }
+    ]
+  }
 ]

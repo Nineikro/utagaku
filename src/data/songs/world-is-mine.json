@@ -1,354 +1,356 @@
 [
-    {
-        "id": "world-is-mine",
-        "titulo": "ワールドイズマイン ° World is Mine",
-        "artista": "ryo",
-        "bannerUrl": "https://i1.sndcdn.com/artworks-000126198854-lyz99t-t1080x1080.jpg",
-        "youtubeId": "KMHXgUr7gYM",
-        "linhas": [
-        {
-            "id": "wim-1",
-            "traducao": "The #1 princess in the whole wide world",
-            "tokens": [
-            {
-                "superficie": "世界",
-                "entryId": "v_sekai"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "いちばん",
-                "entryId": "v_ichiban"
-            },
-            {
-                "superficie": "おひめさま",
-                "entryId": "v_ohimesama"
-            }
-            ]
-        },
-        {
-            "id": "wim-2",
-            "traducao": "So that's how you'll treat me, got it?",
-            "tokens": [
-            {
-                "superficie": "そういう",
-                "entryId": "v_souiu"
-            },
-            {
-                "superficie": "扱い",
-                "entryId": "v_atsukai"
-            },
-            {
-                "superficie": "心得て",
-                "entryId": "v_kokoroeru",
-                "kanaOverride": "こころえて",
-                "romajiOverride": "kokoroete",
-                "nota": "Te-form as a request."
-            },
-            {
-                "superficie": "よね",
-                "entryId": "e_yone"
-            }
-            ]
-        },
-        {
-            "id": "wim-3",
-            "traducao": "One: you must notice when I've changed my hairstyle",
-            "tokens": [
-            {
-                "superficie": "その",
-                "entryId": "v_sono"
-            },
-            {
-                "superficie": "一",
-                "entryId": "v_ichi"
-            },
-            {
-                "superficie": "いつも",
-                "entryId": "v_itsumo"
-            },
-            {
-                "superficie": "と",
-                "entryId": "p_to"
-            },
-            {
-                "superficie": "違う",
-                "entryId": "v_chigau"
-            },
-            {
-                "superficie": "髪形",
-                "entryId": "v_kamigata"
-            },
-            {
-                "superficie": "に",
-                "entryId": "p_ni"
-            },
-            {
-                "superficie": "気がつく",
-                "entryId": "v_kigatsuku"
-            },
-            {
-                "superficie": "こと",
-                "entryId": "v_koto"
-            }
-            ]
-        },
-        {
-            "id": "wim-4",
-            "traducao": "Two: you must always behold me, all the way down to my shoes. You following?",
-            "tokens": [
-            {
-                "superficie": "その",
-                "entryId": "v_sono"
-            },
-            {
-                "superficie": "二",
-                "entryId": "v_ni"
-            },
-            {
-                "superficie": "ちゃんと",
-                "entryId": "v_chanto"
-            },
-            {
-                "superficie": "靴",
-                "entryId": "v_kutsu"
-            },
-            {
-                "superficie": "まで",
-                "entryId": "p_made"
-            },
-            {
-                "superficie": "みる",
-                "entryId": "v_miru"
-            },
-            {
-                "superficie": "こと",
-                "entryId": "v_koto"
-            },
-            {
-                "superficie": "いいね",
-                "entryId": "e_iine"
-            },
-            {
-                "superficie": "？",
-                "entryId": null
-            }
-            ]
-        },
-        {
-            "id": "wim-5",
-            "traducao": "Three: for every word I say, you must reply with three!",
-            "tokens": [
-            {
-                "superficie": "その",
-                "entryId": "v_sono"
-            },
-            {
-                "superficie": "三",
-                "entryId": "v_san"
-            },
-            {
-                "superficie": "わたし",
-                "entryId": "v_watashi"
-            },
-            {
-                "superficie": "の",
-                "entryId": "p_no"
-            },
-            {
-                "superficie": "一言",
-                "entryId": "v_hitokoto"
-            },
-            {
-                "superficie": "には",
-                "entryId": "e_niwa"
-            },
-            {
-                "superficie": "三つ",
-                "entryId": "v_mitsu"
-            },
-            {
-                "superficie": "の",
-                "entryId": "p_no"
-            },
-            {
-                "superficie": "言葉",
-                "entryId": "v_kotoba"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "返事",
-                "entryId": "v_henji"
-            },
-            {
-                "superficie": "する",
-                "entryId": "v_suru"
-            },
-            {
-                "superficie": "こと",
-                "entryId": "v_koto"
-            }
-            ]
-        },
-        {
-            "id": "wim-6",
-            "traducao": "Got that? Now do something about your lazy right hand!",
-            "tokens": [
-            {
-                "superficie": "わかったら",
-                "entryId": "v_wakaru",
-                "romajiOverride": "wakattara",
-                "nota": "Ta-form. It indicates the past tense of the verb."
-            },
-            {
-                "superficie": "右手",
-                "entryId": "v_migite"
-            },
-            {
-                "superficie": "が",
-                "entryId": "p_ga"
-            },
-            {
-                "superficie": "お留守",
-                "entryId": "v_orusu"
-            },
-            {
-                "superficie": "な",
-                "entryId": "g_da",
-                "romajiOverride": "na",
-                "nota": "Attributive form of the copula だ."
-            },
-            {
-                "superficie": "の",
-                "entryId": "p_no"
-            },
-            {
-                "superficie": "を",
-                "entryId": "p_wo"
-            },
-            {
-                "superficie": "なんとか",
-                "entryId": "v_nantoka"
-            },
-            {
-                "superficie": "して",
-                "entryId": "v_suru",
-                "romajiOverride": "shite",
-                "nota": "Te-form used as a request."
-            },
-            {
-                "superficie": "！",
-                "entryId": null
-            }
-            ]
-        },
-        {
-            "id": "wim-7",
-            "traducao": "It's not like I'm acting selfish, I'm not asking for much",
-            "tokens": [
-            {
-                "superficie": "べつに",
-                "entryId": "v_betsuni"
-            },
-            {
-                "superficie": "わがまま",
-                "entryId": "v_wagamama"
-            },
-            {
-                "superficie": "なんて",
-                "entryId": "v_nante"
-            },
-            {
-                "superficie": "言ってな",
-                "entryId": "v_iu",
-                "kanaOverride": "いってな",
-                "romajiOverride": "itenai",
-                "nota": "Te-iru-form. It indicates an action that is ongoing. Nai-form. It indicates the negative form of the verb."
-            },
-            {
-                "superficie": "んだから",
-                "entryId": "g_dakara"
-            }
-            ]
-        },
-        {
-            "id": "wim-8",
-            "traducao": "I just want you to think, from the bottom of your heart,",
-            "tokens": [
-            {
-                "superficie": "キミ",
-                "entryId": "v_kimi"
-            },
-            {
-                "superficie": "に",
-                "entryId": "p_ni"
-            },
-            {
-                "superficie": "心",
-                "entryId": "v_kokoro"
-            },
-            {
-                "superficie": "から",
-                "entryId": "p_kara"
-            },
-            {
-                "superficie": "思って",
-                "entryId": "v_omou",
-                "kanaOverride": "おもって",
-                "romajiOverride": "omotte",
-                "nota": "Te-form used as a request."
-            },
-            {
-                "superficie": "欲しい",
-                "entryId": "v_hoshii"
-            },
-            {
-                "superficie": "の",
-                "entryId": "p_no"
-            }
-            ]
-        },
-        {
-            "id": "wim-9",
-            "traducao": "That I'm adorable",
-            "tokens": [
-            {
-                "superficie": "かわいい",
-                "entryId": "v_kawaii"
-            },
-            {
-                "superficie": "って",
-                "entryId": "p_tte"
-            }
-            ]
-        },
-        {
-            "id": "wim-1",
-            "traducao": "The #1 princess in the whole wide world",
-            "tokens": [
-            {
-                "superficie": "世界",
-                "entryId": "v_sekai"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "一番",
-                "entryId": "v_ichiban"
-            },
-            {
-                "superficie": "おひめさま",
-                "entryId": "v_ohimesama"
-            }
-            ]
-        }
+  {
+    "id": "world-is-mine",
+    "titulo": "ワールドイズマイン ° World is Mine",
+    "artista": "ryo",
+    "bannerUrl": "https://i1.sndcdn.com/artworks-000126198854-lyz99t-t1080x1080.jpg",
+    "youtubeId": "KMHXgUr7gYM",
+    "linhas": [
+      {
+        "id": "wim-1",
+        "traducao": "The #1 princess in the whole wide world",
+        "tokens": [
+          {
+            "superficie": "世界",
+            "entryId": "v_sekai"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "いちばん",
+            "entryId": "v_ichiban"
+          },
+          {
+            "superficie": "おひめさま",
+            "entryId": "v_ohimesama"
+          }
         ]
-    }
+      },
+      {
+        "id": "wim-2",
+        "traducao": "So that's how you'll treat me, got it?",
+        "tokens": [
+          {
+            "superficie": "そういう",
+            "entryId": "v_souiu"
+          },
+          {
+            "superficie": "扱い",
+            "entryId": "v_atsukai"
+          },
+          {
+            "superficie": "心得て",
+            "entryId": "v_kokoroeru",
+            "kanaOverride": "こころえて",
+            "romajiOverride": "kokoroete",
+            "nota": "Te-form as a request."
+          },
+          {
+            "superficie": "よ",
+            "entryId": "p_yo"
+          },
+          {
+            "superficie": "ね",
+            "entryId": "p_ne"
+          }
+        ]
+      },
+      {
+        "id": "wim-3",
+        "traducao": "One: you must notice when I've changed my hairstyle",
+        "tokens": [
+          {
+            "superficie": "その",
+            "entryId": "v_sono"
+          },
+          {
+            "superficie": "一",
+            "entryId": "v_ichi"
+          },
+          {
+            "superficie": "いつも",
+            "entryId": "v_itsumo"
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to"
+          },
+          {
+            "superficie": "違う",
+            "entryId": "v_chigau"
+          },
+          {
+            "superficie": "髪形",
+            "entryId": "v_kamigata"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "気がつく",
+            "entryId": "v_kigatsuku"
+          },
+          {
+            "superficie": "こと",
+            "entryId": "v_koto"
+          }
+        ]
+      },
+      {
+        "id": "wim-4",
+        "traducao": "Two: you must always behold me, all the way down to my shoes. You following?",
+        "tokens": [
+          {
+            "superficie": "その",
+            "entryId": "v_sono"
+          },
+          {
+            "superficie": "二",
+            "entryId": "v_ni"
+          },
+          {
+            "superficie": "ちゃんと",
+            "entryId": "v_chanto"
+          },
+          {
+            "superficie": "靴",
+            "entryId": "v_kutsu"
+          },
+          {
+            "superficie": "まで",
+            "entryId": "p_made"
+          },
+          {
+            "superficie": "みる",
+            "entryId": "v_miru"
+          },
+          {
+            "superficie": "こと",
+            "entryId": "v_koto"
+          },
+          {
+            "superficie": "いい",
+            "entryId": "v_yoi",
+            "kanaOverride": "いい",
+            "romajiOverride": "ii",
+            "nota": "Colloquial form of 良い ('good / okay')."
+          },
+          {
+            "superficie": "ね",
+            "entryId": "p_ne"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "wim-5",
+        "traducao": "Three: for every word I say, you must reply with three!",
+        "tokens": [
+          {
+            "superficie": "その",
+            "entryId": "v_sono"
+          },
+          {
+            "superficie": "三",
+            "entryId": "v_san"
+          },
+          {
+            "superficie": "わたし",
+            "entryId": "v_watashi"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "一言",
+            "entryId": "v_hitokoto"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "三つ",
+            "entryId": "v_mitsu"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "返事",
+            "entryId": "v_henji"
+          },
+          {
+            "superficie": "する",
+            "entryId": "v_suru"
+          },
+          {
+            "superficie": "こと",
+            "entryId": "v_koto"
+          }
+        ]
+      },
+      {
+        "id": "wim-6",
+        "traducao": "Got that? Now do something about your lazy right hand!",
+        "tokens": [
+          {
+            "superficie": "わかったら",
+            "entryId": "v_wakaru",
+            "romajiOverride": "wakattara",
+            "nota": "Conditional -tara form of わかる ('if / once you understand').",
+            "kanaOverride": "わかったら"
+          },
+          {
+            "superficie": "右手",
+            "entryId": "v_migite"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          },
+          {
+            "superficie": "お留守",
+            "entryId": "v_orusu"
+          },
+          {
+            "superficie": "な",
+            "entryId": "g_da",
+            "romajiOverride": "na",
+            "nota": "Attributive form of the copula だ.",
+            "kanaOverride": "な"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "なんとか",
+            "entryId": "v_nantoka"
+          },
+          {
+            "superficie": "して",
+            "entryId": "v_suru",
+            "romajiOverride": "shite",
+            "nota": "Te-form used as a request.",
+            "kanaOverride": "して"
+          },
+          {
+            "superficie": "！",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "wim-7",
+        "traducao": "It's not like I'm acting selfish, I'm not asking for much",
+        "tokens": [
+          {
+            "superficie": "べつに",
+            "entryId": "v_betsuni"
+          },
+          {
+            "superficie": "わがまま",
+            "entryId": "v_wagamama"
+          },
+          {
+            "superficie": "なんて",
+            "entryId": "g_nante"
+          },
+          {
+            "superficie": "言ってない",
+            "entryId": "v_iu",
+            "kanaOverride": "いってない",
+            "romajiOverride": "ittenai",
+            "nota": "Contracted negative continuous form of 言う (言っていない → 言ってない)."
+          },
+          {
+            "superficie": "んだから",
+            "entryId": "g_dakara",
+            "kanaOverride": "んだから",
+            "romajiOverride": "ndakara",
+            "nota": "Spoken contraction of のだから (explanatory 'because')."
+          }
+        ]
+      },
+      {
+        "id": "wim-8",
+        "traducao": "I just want you to think, from the bottom of your heart,",
+        "tokens": [
+          {
+            "superficie": "キミ",
+            "entryId": "v_kimi",
+            "kanaOverride": "きみ",
+            "romajiOverride": "kimi",
+            "nota": "Stylized katakana spelling of 君 ('you')."
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "心",
+            "entryId": "v_kokoro"
+          },
+          {
+            "superficie": "から",
+            "entryId": "p_kara"
+          },
+          {
+            "superficie": "思って",
+            "entryId": "v_omou",
+            "kanaOverride": "おもって",
+            "romajiOverride": "omotte",
+            "nota": "Te-form of 思う, connecting to 欲しい ('want someone to think')."
+          },
+          {
+            "superficie": "欲しい",
+            "entryId": "v_hoshii"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          }
+        ]
+      },
+      {
+        "id": "wim-9",
+        "traducao": "That I'm adorable",
+        "tokens": [
+          {
+            "superficie": "かわいい",
+            "entryId": "v_kawaii"
+          },
+          {
+            "superficie": "って",
+            "entryId": "p_tte"
+          }
+        ]
+      }
+    ]
+  }
 ]

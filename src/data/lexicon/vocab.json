@@ -649,16 +649,6 @@
     "jlpt": "N2",
     "significado": "to wet; to moisten"
   },
-  "v_shimau": {
-    "id": "v_shimau",
-    "tipo": "vocab",
-    "lema": "しまう",
-    "kana": "しまう",
-    "romaji": "shimau",
-    "classe": "verbo godan",
-    "jlpt": "N3",
-    "significado": "to finish; to stop; to end up"
-  },
   "v_souyatte": {
     "id": "v_souyatte",
     "tipo": "vocab",
@@ -1037,7 +1027,7 @@
     "romaji": "igamu",
     "classe": "verbo godan",
     "jlpt": "N?",
-    "significado": "to snarl; to growl; to be at odds (quase sempre usado com 〜合う)"
+    "significado": "to snarl; to growl; to be at odds (usually used with 〜合う)"
   },
   "v_kiriganai": {
     "id": "v_kiriganai",
@@ -1477,7 +1467,7 @@
     "romaji": "doushite",
     "classe": "advérbio",
     "jlpt": "N5",
-    "significado": "how; in what way; by what means"
+    "significado": "why; for what reason; how; in what way"
   },
   "v_shiru": {
     "id": "v_shiru",
@@ -1712,15 +1702,15 @@
   "v_kuruu": {
     "id": "v_kuruu",
     "tipo": "vocab",
-    "lema": "狂",
+    "lema": "狂う",
     "kana": "くるう",
     "romaji": "kuruu",
-    "classe": "sufixo",
+    "classe": "verbo godan",
     "jlpt": "N?",
-    "significado": "maniac; enthusiast; mania; craze"
+    "significado": "to go mad; to lose one's mind; to go crazy"
   },
-  "p_rantou": {
-    "id": "p_rantou",
+  "v_rantou": {
+    "id": "v_rantou",
     "tipo": "vocab",
     "lema": "乱闘",
     "kana": "らんとう",
@@ -1767,12 +1757,12 @@
     "romaji": "sekai",
     "classe": "substantivo",
     "jlpt": "N4",
-    "significado": "world, society, universe"
+    "significado": "world; society; universe"
   },
   "v_ichiban": {
     "id": "v_ichiban",
     "tipo": "vocab",
-    "lema": "いちばん",
+    "lema": "一番",
     "kana": "いちばん",
     "romaji": "ichiban",
     "classe": "substantivo",
@@ -1989,16 +1979,6 @@
     "jlpt": "N3",
     "significado": "selfish; egoist"
   },
-  "v_nante": {
-    "id": "v_nante",
-    "tipo": "vocab",
-    "lema": "なんて",
-    "kana": "なんて",
-    "romaji": "nante",
-    "classe": "advérbio",
-    "jlpt": "N?",
-    "significado": "things like; something like; just kidding"
-  },
   "v_omou": {
     "id": "v_omou",
     "tipo": "vocab",
@@ -2028,5 +2008,315 @@
     "classe": "adjetivo-i",
     "jlpt": "N5",
     "significado": "cute; adorable; charming; lovely; pretty"
+  },
+  "v_katachi": {
+    "id": "v_katachi",
+    "tipo": "vocab",
+    "lema": "形",
+    "kana": "かたち",
+    "romaji": "katachi",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "(physical) form; shape; appearance (of a person)"
+  },
+  "v_kimochi": {
+    "id": "v_kimochi",
+    "tipo": "vocab",
+    "lema": "気持ち",
+    "kana": "きもち",
+    "romaji": "kimochi",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "feeling; sensation; mood; state of mind"
+  },
+  "v_kimaru": {
+    "id": "v_kimaru",
+    "tipo": "vocab",
+    "lema": "決まる",
+    "kana": "きまる",
+    "romaji": "kimaru",
+    "classe": "verbo godan",
+    "jlpt": "N4",
+    "significado": "to be decided; to be settled"
+  },
+  "v_futo": {
+    "id": "v_futo",
+    "tipo": "vocab",
+    "lema": "ふと",
+    "kana": "ふと",
+    "romaji": "futo",
+    "classe": "advérbio",
+    "jlpt": "N3",
+    "significado": "suddenly; casually; accidentally"
+  },
+  "v_kuchizusamu": {
+    "id": "v_kuchizusamu",
+    "tipo": "vocab",
+    "lema": "口ずさむ",
+    "kana": "くちずさむ",
+    "romaji": "kuchizusamu",
+    "classe": "verbo godan",
+    "jlpt": "N1",
+    "significado": "to hum (a tune); to sing to oneself"
+  },
+  "v_tsukamaeru": {
+    "id": "v_tsukamaeru",
+    "tipo": "vocab",
+    "lema": "捕まえる",
+    "kana": "つかまえる",
+    "romaji": "tsukamaeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to catch; to capture; to grab; to catch hold of (someone)"
+  },
+  "v_mune": {
+    "id": "v_mune",
+    "tipo": "vocab",
+    "lema": "胸",
+    "kana": "むね",
+    "romaji": "mune",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "chest; breast"
+  },
+  "v_himeru": {
+    "id": "v_himeru",
+    "tipo": "vocab",
+    "lema": "秘める",
+    "kana": "ひめる",
+    "romaji": "himeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N?",
+    "significado": "to hide; to keep to oneself"
+  },
+  "v_noseru": {
+    "id": "v_noseru",
+    "tipo": "vocab",
+    "lema": "乗せる",
+    "kana": "のせる",
+    "romaji": "noseru",
+    "classe": "verbo ichidan",
+    "jlpt": "N3",
+    "significado": "to place on (something); to send out (on the airwaves, etc.); to give a lift"
+  },
+  "v_sora": {
+    "id": "v_sora",
+    "tipo": "vocab",
+    "lema": "空",
+    "kana": "そら",
+    "romaji": "sora",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "sky; the air; the heavens"
+  },
+  "v_tokihanatsu": {
+    "id": "v_tokihanatsu",
+    "tipo": "vocab",
+    "lema": "解き放つ",
+    "kana": "ときはなつ",
+    "romaji": "tokihanatsu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to release"
+  },
+  "v_te": {
+    "id": "v_te",
+    "tipo": "vocab",
+    "lema": "手",
+    "kana": "て",
+    "romaji": "te",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "hand; arm"
+  },
+  "v_tsunagu": {
+    "id": "v_tsunagu",
+    "tipo": "vocab",
+    "lema": "繋ぐ",
+    "kana": "つなぐ",
+    "romaji": "tsunagu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to connect; to link together"
+  },
+  "v_zotto": {
+    "id": "v_zotto",
+    "tipo": "vocab",
+    "lema": "ゾッと",
+    "kana": "ゾッと",
+    "romaji": "zotto",
+    "classe": "advérbio",
+    "jlpt": "N?",
+    "significado": "shuddering; shivering; trembling; being disgusted"
+  },
+  "v_ichinuke": {
+    "id": "v_ichinuke",
+    "tipo": "vocab",
+    "lema": "一抜け",
+    "kana": "いちぬけ",
+    "romaji": "ichinuke",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "being the first to drop out; being the first to finish or escape"
+  },
+  "v_tsuho": {
+    "id": "v_tsuho",
+    "tipo": "vocab",
+    "lema": "通報",
+    "kana": "つうほう",
+    "romaji": "tsuuhou",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "report; notification; tip; bulletin"
+  },
+  "v_boku": {
+    "id": "v_boku",
+    "tipo": "vocab",
+    "lema": "僕",
+    "kana": "ぼく",
+    "romaji": "boku",
+    "classe": "pronome",
+    "jlpt": "N4",
+    "significado": "I; me"
+  },
+  "v_houru": {
+    "id": "v_houru",
+    "tipo": "vocab",
+    "lema": "放る",
+    "kana": "ほうる",
+    "romaji": "houru",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to throw; to toss; to hurl; to abandon"
+  },
+  "v_suteru": {
+    "id": "v_suteru",
+    "tipo": "vocab",
+    "lema": "捨てる",
+    "kana": "すてる",
+    "romaji": "suteru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to throw away; to cast aside; to abandon"
+  },
+  "v_amayoke": {
+    "id": "v_amayoke",
+    "tipo": "vocab",
+    "lema": "雨避け",
+    "kana": "あまよけ",
+    "romaji": "amayoke",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "rain cover; taking shelter from rain"
+  },
+  "v_kasa": {
+    "id": "v_kasa",
+    "tipo": "vocab",
+    "lema": "傘",
+    "kana": "かさ",
+    "romaji": "kasa",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "umbrella; parasol"
+  },
+  "v_otozureru": {
+    "id": "v_otozureru",
+    "tipo": "vocab",
+    "lema": "訪れる",
+    "kana": "おとずれる",
+    "romaji": "otozureru",
+    "classe": "verbo ichidan",
+    "jlpt": "N1",
+    "significado": "to visit; to call on; to arrive"
+  },
+  "v_natsu": {
+    "id": "v_natsu",
+    "tipo": "vocab",
+    "lema": "夏",
+    "kana": "なつ",
+    "romaji": "natsu",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "summer"
+  },
+    "v_kizuku": {
+    "id": "v_kizuku",
+    "tipo": "vocab",
+    "lema": "気付く",
+    "kana": "きづく",
+    "romaji": "kizuku",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to notice; to recognize; to become aware of"
+  },
+  "v_doko": {
+    "id": "v_doko",
+    "tipo": "vocab",
+    "lema": "何処",
+    "kana": "どこ",
+    "romaji": "doko",
+    "classe": "pronome",
+    "jlpt": "N5",
+    "significado": "where; what place"
+  },
+  "v_hoeru": {
+    "id": "v_hoeru",
+    "tipo": "vocab",
+    "lema": "吼える",
+    "kana": "ほえる",
+    "romaji": "hoeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N3",
+    "significado": "to bark; to howl; to bay; to roar"
+  },
+  "v_soushin": {
+    "id": "v_soushin",
+    "tipo": "vocab",
+    "lema": "送信",
+    "kana": "そうしん",
+    "romaji": "soushin",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "transmission; sending"
+  },
+  "v_kurushii": {
+    "id": "v_kurushii",
+    "tipo": "vocab",
+    "lema": "苦しい",
+    "kana": "くるしい",
+    "romaji": "kurushii",
+    "classe": "adjetivo-i",
+    "jlpt": "N3",
+    "significado": "painful; difficult; tough; hard"
+  },
+  "v_dame": {
+    "id": "v_dame",
+    "tipo": "vocab",
+    "lema": "だめ",
+    "kana": "だめ",
+    "romaji": "dame",
+    "classe": "adjetivo-na",
+    "jlpt": "N3",
+    "significado": "no good; not serving its purpose; cannot"
+  },
+  "v_kusa": {
+    "id": "v_kusa",
+    "tipo": "vocab",
+    "lema": "草",
+    "kana": "くさ",
+    "romaji": "kusa",
+    "classe": "substantivo / expressão",
+    "jlpt": "N4",
+    "significado": "grass; LOL; haha"
+  },
+  "v_haeru": {
+    "id": "v_haeru",
+    "tipo": "vocab",
+    "lema": "生える",
+    "kana": "はえる",
+    "romaji": "haeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N2",
+    "significado": "to grow; to spring up; to sprout"
   }
 }

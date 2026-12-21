@@ -6,7 +6,7 @@ import {
   QUESTION_COUNTS,
   getQuizKeyLabel,
   type AnswerInputMode,
-  type QuizMode,
+  type FreeQuizMode,
   type QuizSource,
 } from './practiceQuestions';
 import type { JlptLevel, Playlist, QuizScore } from '../../types';
@@ -22,8 +22,8 @@ interface FreeQuizSetupPanelProps {
   onToggleLevel: (lvl: JlptLevel) => void;
   cadernoCount: number;
   playlists: Playlist[];
-  freeMode: QuizMode;
-  onChangeFreeMode: (val: QuizMode) => void;
+  freeMode: FreeQuizMode;
+  onChangeFreeMode: (val: FreeQuizMode) => void;
   freeInputMode: AnswerInputMode;
   onChangeFreeInputMode: (val: AnswerInputMode) => void;
   questionCount: number;
@@ -152,6 +152,11 @@ export function FreeQuizSetupPanel({
             {(
               [
                 [
+                  'duplo',
+                  'Duplo (Leitura + Significado)',
+                  'Testa leitura e significado de cada palavra separadamente, no estilo WaniKani',
+                ],
+                [
                   'misto',
                   'Simulado Misto',
                   'Combina significado, leitura e versos',
@@ -178,6 +183,8 @@ export function FreeQuizSetupPanel({
                 type="button"
                 onClick={() => onChangeFreeMode(key)}
                 className={`rounded-2xl border p-3.5 text-left transition-colors ${
+                  key === 'duplo' ? 'sm:col-span-2' : ''
+                } ${
                   freeMode === key
                     ? 'border-rose-500 bg-rose-500/10'
                     : 'border-zinc-800 bg-zinc-950/70 hover:border-zinc-700'
@@ -200,7 +207,9 @@ export function FreeQuizSetupPanel({
           <div className="space-y-3">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-                3. Quantidade
+                {freeMode === 'duplo'
+                  ? '3. Quantidade de palavras (até 2 questões por kanji)'
+                  : '3. Quantidade'}
               </p>
               <div className="mt-2 flex gap-1.5">
                 {QUESTION_COUNTS.map((qty) => (

@@ -371,8 +371,10 @@ export default function App() {
         ) : activeTab === 'caderno' ? (
           <CadernoPage
             cadernoIds={userState.caderno}
+            srs={userState.srs}
             onToggleCaderno={handleToggleCaderno}
             onSelectSong={handleSelectSong}
+            onUpdateSrsExtras={handleUpdateSrsExtras}
             onOpenDictionary={() => handleSelectTab('dicionario')}
             onStartPractice={handleStartPracticeFromCaderno}
           />

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "villain",
+    "titulo": "ヴィラン ° Villain",
+    "artista": "teniwoha",
+    "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6xPj-pd_v69ZhKcHuuzjo_xhZIiETqUmKyK7l3Aom9A&s=10",
+    "youtubeId": "p9FJXfGHtDA",
+    "linhas": [
+      {
+        "id": "vl-1",
+        "traducao": "I'm sure we freak them out just by holding hands",
+        "tokens": [
+          {
+            "superficie": "きっと",
+            "entryId": "v_kitto"
+          },
+          {
+            "superficie": "手",
+            "entryId": "v_te"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "繋ぐ",
+            "entryId": "v_tsunagu"
+          },
+          {
+            "superficie": "だけ",
+            "entryId": "p_dake"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "ゾッと",
+            "entryId": "v_zotto"
+          },
+          {
+            "superficie": "される",
+            "entryId": "v_suru",
+            "kanaOverride": "される",
+            "romajiOverride": "sareru",
+            "nota": "Passive form of する."
+          }
+        ]
+      },
+      {
+        "id": "vl-2",
+        "traducao": "You're reported when you opt out of the \"rat race\"",
+        "tokens": [
+          {
+            "superficie": "ラッと",
+            "entryId": null,
+            "romajiOverride": "ratto"
+          },
+          {
+            "superficie": "レース",
+            "entryId": null,
+            "romajiOverride": "reesu"
+          },
+          {
+            "superficie": "一抜けたら",
+            "entryId": "v_ichinuke",
+            "kanaOverride": "いちぬけたら",
+            "romajiOverride": "ichinuketara",
+            "nota": "Conditional -tara form of 一抜ける ('to be the first to drop out / escape')."
+          },
+          {
+            "superficie": "通報",
+            "entryId": "v_tsuho"
+          },
+          {
+            "superficie": "される",
+            "entryId": "v_suru",
+            "kanaOverride": "される",
+            "romajiOverride": "sareru",
+            "nota": "Passive form of する."
+          }
+        ]
+      },
+      {
+        "id": "vl-3",
+        "traducao": "It's not a mutation; it's just the way I am.",
+        "tokens": [
+          {
+            "superficie": "ミュータント",
+            "entryId": null,
+            "romajiOverride": "myuutanto"
+          },
+          {
+            "superficie": "じゃない",
+            "entryId": "g_janai"
+          },
+          {
+            "superficie": "ただ",
+            "entryId": "v_tada"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "僕",
+            "entryId": "v_boku"
+          },
+          {
+            "superficie": "さ",
+            "entryId": "p_sa"
+          }
+        ]
+      },
+      {
+        "id": "vl-4",
+        "traducao": "Whether that's X or Y",
+        "tokens": [
+          {
+            "superficie": "X",
+            "entryId": null,
+            "romajiOverride": "X"
+          },
+          {
+            "superficie": "とか",
+            "entryId": "p_toka"
+          },
+          {
+            "superficie": "Y",
+            "entryId": null,
+            "romajiOverride": "Y"
+          },
+          {
+            "superficie": "とか",
+            "entryId": "p_toka"
+          }
+        ]
+      }
+    ]
+  }
+]

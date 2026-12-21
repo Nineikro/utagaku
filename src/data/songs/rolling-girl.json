@@ -1,5 +1,3 @@
-
-
 [
   {
     "id": "rolling-girl",
@@ -36,7 +34,7 @@
             "entryId": "v_todoku",
             "kanaOverride": "とどかない",
             "romajiOverride": "todokanai",
-            "nota": "forma negativa (não alcançar / inalcançável)"
+            "nota": "Nai-form (negative) of 届く ('not reaching / unreachable')."
           },
           {
             "superficie": "夢",
@@ -47,7 +45,7 @@
             "entryId": "v_miru",
             "kanaOverride": "みて",
             "romajiOverride": "mite",
-            "nota": "forma -te (sonhando / vendo)"
+            "nota": "Te-form of 見る ('seeing / dreaming')."
           }
         ]
       },
@@ -86,7 +84,7 @@
             "entryId": "v_kakimawasu",
             "kanaOverride": "かきまわして",
             "romajiOverride": "kakimawashite",
-            "nota": "forma -te (revirando / agitando)"
+            "nota": "Te-form of 掻き回す ('stirring / churning')."
           },
           {
             "superficie": "、",
@@ -97,7 +95,7 @@
             "entryId": "v_kakimawasu",
             "kanaOverride": "かきまわして",
             "romajiOverride": "kakimawashite",
-            "nota": "forma -te (revirando / agitando)"
+            "nota": "Te-form of 掻き回す ('stirring / churning')."
           },
           {
             "superficie": "。",
@@ -128,14 +126,14 @@
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (liga a fala ao verbo 呟いて)"
+            "nota": "Quotation particle linking the spoken line to 呟いて."
           },
           {
             "superficie": "呟いて",
             "entryId": "v_tsubuyaku",
             "kanaOverride": "つぶやいて",
             "romajiOverride": "tsubuyaite",
-            "nota": "forma -te (murmurando)"
+            "nota": "Te-form of 呟く ('muttering')."
           },
           {
             "superficie": "、",
@@ -160,7 +158,7 @@
             "entryId": "v_ushinau",
             "kanaOverride": "うしなわれた",
             "romajiOverride": "ushinawareta",
-            "nota": "voz passiva no passado (foram perdidas)"
+            "nota": "Passive past form of 失う ('were lost')."
           },
           {
             "superficie": "？",
@@ -211,7 +209,7 @@
             "entryId": "v_sagasu",
             "kanaOverride": "さがし",
             "romajiOverride": "sagashi",
-            "nota": "raiz nominalizada (busca / procura)"
+            "nota": "Nominalized masu-stem of 探す ('search / hunt')."
           },
           {
             "superficie": "に",
@@ -222,7 +220,7 @@
             "entryId": "v_owaru",
             "kanaOverride": "おわれば",
             "romajiOverride": "owareba",
-            "nota": "forma condicional -ba (se / quando acabar)"
+            "nota": "Conditional -ba form of 終わる ('if / when it ends')."
           },
           {
             "superficie": "、",
@@ -249,7 +247,7 @@
           {
             "superficie": "の",
             "entryId": "p_no",
-            "nota": "partícula final (tom explicativo / emotivo)"
+            "nota": "Sentence-final particle adding an explanatory/emotive tone."
           },
           {
             "superficie": "！",
@@ -316,7 +314,7 @@
             "entryId": "v_korogaru",
             "kanaOverride": "ころがります",
             "romajiOverride": "korogarimasu",
-            "nota": "forma polida -masu"
+            "nota": "Polite -masu form of 転がる."
           },
           {
             "superficie": "。」",
@@ -325,7 +323,7 @@
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (fala dita pela garota)"
+            "nota": "Quotation particle marking the girl's speech."
           },
           {
             "superficie": "、",
@@ -392,7 +390,7 @@
             "entryId": "v_kanaderu",
             "kanaOverride": "かなで",
             "romajiOverride": "kanade",
-            "nota": "raiz do verbo (ligada a 〜ながら)"
+            "nota": "Masu-stem of 奏でる (connects to 〜ながら)."
           },
           {
             "superficie": "ながら",
@@ -421,7 +419,7 @@
             "entryId": "v_yoi",
             "kanaOverride": "いい",
             "romajiOverride": "ii",
-            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+            "nota": "Colloquial reading 'ii' (hide-and-seek phrase: 'ready yet?')."
           },
           {
             "superficie": "かい",
@@ -484,7 +482,7 @@
             "entryId": "v_mieru",
             "kanaOverride": "みえない",
             "romajiOverride": "mienai",
-            "nota": "forma negativa (não ser visível / não conseguir ver)"
+            "nota": "Nai-form (negative) of 見える ('cannot be seen')."
           },
           {
             "superficie": "ので",
@@ -515,7 +513,7 @@
           {
             "superficie": "の",
             "entryId": "p_no",
-            "nota": "partícula final (tom suave / enfático)"
+            "nota": "Sentence-final particle adding a soft/emphatic tone."
           },
           {
             "superficie": "、",
@@ -559,7 +557,7 @@
             "entryId": "v_todoku",
             "kanaOverride": "とどかない",
             "romajiOverride": "todokanai",
-            "nota": "forma negativa (não alcançar / inalcançável)"
+            "nota": "Nai-form (negative) of 届く ('not reaching / unreachable')."
           },
           {
             "superficie": "、",
@@ -594,7 +592,7 @@
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "conector 'e' (voz e voz)"
+            "nota": "Connecting particle 'and' ('voice and voice')."
           },
           {
             "superficie": "声",
@@ -615,13 +613,14 @@
             "entryId": "v_mazeru",
             "kanaOverride": "まぜ",
             "romajiOverride": "maze",
-            "nota": "raiz do verbo 混ぜる (combinada com 〜合わせる)"
+            "nota": "Masu-stem of 混ぜる (combined with 〜合わせる)."
           },
           {
             "superficie": "あわせて",
             "entryId": "g_awaseru",
             "romajiOverride": "awasete",
-            "nota": "forma -te de 〜合わせる (misturando junto / combinando)"
+            "nota": "Te-form of auxiliary 〜合わせる ('blending together').",
+            "kanaOverride": "あわせて"
           },
           {
             "superficie": "、",
@@ -632,13 +631,14 @@
             "entryId": "v_mazeru",
             "kanaOverride": "まぜ",
             "romajiOverride": "maze",
-            "nota": "raiz do verbo 混ぜる (combinada com 〜合わせる)"
+            "nota": "Masu-stem of 混ぜる (combined with 〜合わせる)."
           },
           {
             "superficie": "あわせて",
             "entryId": "g_awaseru",
             "romajiOverride": "awasete",
-            "nota": "forma -te de 〜合わせる (misturando junto / combinando)"
+            "nota": "Te-form of auxiliary 〜合わせる ('blending together').",
+            "kanaOverride": "あわせて"
           },
           {
             "superficie": "。",
@@ -669,14 +669,14 @@
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (liga a fala ao verbo 呟いた)"
+            "nota": "Quotation particle linking the spoken line to 呟いた."
           },
           {
             "superficie": "呟いた",
             "entryId": "v_tsubuyaku",
             "kanaOverride": "つぶやいた",
             "romajiOverride": "tsubuyaita",
-            "nota": "forma -ta (murmurou)"
+            "nota": "Past (-ta) form of 呟く ('muttered')."
           }
         ]
       },
@@ -697,7 +697,7 @@
             "entryId": "v_ushinau",
             "kanaOverride": "うしなわれた",
             "romajiOverride": "ushinawareta",
-            "nota": "voz passiva no passado (foram perdidas)"
+            "nota": "Passive past form of 失う ('were lost')."
           },
           {
             "superficie": "。",
@@ -717,14 +717,15 @@
             "superficie": "なったって",
             "entryId": "v_naru",
             "romajiOverride": "nattatte",
-            "nota": "forma coloquial de なっても (aconteça o que acontecer)"
+            "nota": "Colloquial form of なっても ('no matter how it turns out').",
+            "kanaOverride": "なったって"
           },
           {
             "superficie": "良い",
             "entryId": "v_yoi",
             "kanaOverride": "いい",
             "romajiOverride": "ii",
-            "nota": "leitura coloquial ii (com 〜たって良い = tanto faz / tudo bem)"
+            "nota": "Colloquial reading 'ii' (with 〜たって良い = 'it doesn't matter / it's fine')."
           },
           {
             "superficie": "んだってさ",
@@ -747,19 +748,19 @@
           {
             "superficie": "だって",
             "entryId": "e_datte",
-            "nota": "aqui equivale a でも (até mesmo erros)"
+            "nota": "After a noun, equivalent to でも ('even mistakes')."
           },
           {
             "superficie": "起こしちゃおう",
             "entryId": "v_okosu",
             "kanaOverride": "おこしちゃおう",
             "romajiOverride": "okoshichaou",
-            "nota": "〜ちゃおう (contração de 〜てしまう + volitivo: vamos fazer / causar de uma vez)"
+            "nota": "Contracted volitional of 起こしてしまう (〜てしまう → 〜ちゃう → 〜ちゃおう)."
           },
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (liga a ideia ao verbo 誘う)"
+            "nota": "Quotation particle linking the thought to 誘う."
           },
           {
             "superficie": "誘う",
@@ -830,12 +831,12 @@
             "entryId": "v_korogasu",
             "kanaOverride": "ころがして",
             "romajiOverride": "korogashite",
-            "nota": "forma -te de pedido (faça rolar / role-me)"
+            "nota": "Te-form used as a request ('please roll me')."
           },
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (fala dita pela garota)"
+            "nota": "Quotation particle marking the girl's speech."
           }
         ]
       },
@@ -898,7 +899,7 @@
             "entryId": "v_kasaneru",
             "kanaOverride": "かさね",
             "romajiOverride": "kasane",
-            "nota": "raiz do verbo (ligada a 〜ながら)"
+            "nota": "Masu-stem of 重ねる (connects to 〜ながら)."
           },
           {
             "superficie": "ながら",
@@ -927,7 +928,7 @@
             "entryId": "v_yoi",
             "kanaOverride": "いい",
             "romajiOverride": "ii",
-            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+            "nota": "Colloquial reading 'ii' (hide-and-seek phrase: 'ready yet?')."
           },
           {
             "superficie": "かい",
@@ -983,12 +984,12 @@
           },
           {
             "superficie": "だろう",
-            "entryId": "e_darou"
+            "entryId": "g_darou"
           },
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (pensamento / fala)"
+            "nota": "Quotation particle marking speech/thought."
           },
           {
             "superficie": "。",
@@ -1015,7 +1016,7 @@
           {
             "superficie": "の",
             "entryId": "p_no",
-            "nota": "partícula final (tom suave / enfático)"
+            "nota": "Sentence-final particle adding a soft/emphatic tone."
           },
           {
             "superficie": "、",
@@ -1090,7 +1091,7 @@
             "entryId": "v_korogaru",
             "kanaOverride": "ころがります",
             "romajiOverride": "korogarimasu",
-            "nota": "forma polida -masu"
+            "nota": "Polite -masu form of 転がる."
           },
           {
             "superficie": "。」",
@@ -1099,7 +1100,7 @@
           {
             "superficie": "と",
             "entryId": "p_to",
-            "nota": "partícula de citação (fala dita pela garota)"
+            "nota": "Quotation particle marking the girl's speech."
           }
         ]
       },
@@ -1162,7 +1163,7 @@
             "entryId": "v_kanaderu",
             "kanaOverride": "かなで",
             "romajiOverride": "kanade",
-            "nota": "raiz do verbo (ligada a 〜ながら)"
+            "nota": "Masu-stem of 奏でる (connects to 〜ながら)."
           },
           {
             "superficie": "ながら",
@@ -1191,7 +1192,7 @@
             "entryId": "v_yoi",
             "kanaOverride": "いい",
             "romajiOverride": "ii",
-            "nota": "leitura coloquial ii (expressão de esconde-esconde: já está pronto?)"
+            "nota": "Colloquial reading 'ii' (hide-and-seek phrase: 'ready yet?')."
           },
           {
             "superficie": "かい",
@@ -1210,7 +1211,7 @@
             "entryId": "v_yoi",
             "kanaOverride": "いい",
             "romajiOverride": "ii",
-            "nota": "leitura coloquial ii (resposta do esconde-esconde: já pode! / tudo bem)"
+            "nota": "Colloquial reading 'ii' (hide-and-seek reply: 'ready now / okay')."
           },
           {
             "superficie": "よ",
@@ -1243,11 +1244,14 @@
             "entryId": "v_tsukareru",
             "kanaOverride": "つかれた",
             "romajiOverride": "tsukareta",
-            "nota": "forma -ta (ficou cansado; com ろう = ただろう, deve estar cansado)"
+            "nota": "Past (-ta) form of 疲れる ('got tired'; with ろう = ただろう, 'must be tired')."
           },
           {
             "superficie": "ろう",
-            "entryId": "e_rou"
+            "entryId": "g_darou",
+            "kanaOverride": "ろう",
+            "romajiOverride": "rou",
+            "nota": "Poetic contraction of だろう after past tense (〜たろう = 'must have already...')."
           },
           {
             "superficie": "、",
@@ -1282,7 +1286,7 @@
           {
             "superficie": "の",
             "entryId": "p_no",
-            "nota": "partícula final (tom suave / enfático)"
+            "nota": "Sentence-final particle adding a soft/emphatic tone."
           },
           {
             "superficie": "、",

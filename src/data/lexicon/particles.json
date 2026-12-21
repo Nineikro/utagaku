@@ -1,5 +1,5 @@
 {
-    "p_wa": {
+  "p_wa": {
     "id": "p_wa",
     "tipo": "particle",
     "lema": "は",
@@ -7,7 +7,7 @@
     "romaji": "wa",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "marca o tópico da frase ('quanto a...'; lê-se 'wa')"
+    "significado": "marks the sentence topic ('as for...'; read as 'wa')"
   },
   "p_no": {
     "id": "p_no",
@@ -17,7 +17,7 @@
     "romaji": "no",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "posse ou conexão ('de'); no fim da frase dá tom explicativo ou emotivo"
+    "significado": "possession or modifier connector ('of'); sentence-final explanatory or emotive tone"
   },
   "p_wo": {
     "id": "p_wo",
@@ -27,7 +27,7 @@
     "romaji": "wo",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "marca o objeto direto que recebe a ação do verbo"
+    "significado": "marks the direct object of a verb"
   },
   "p_to": {
     "id": "p_to",
@@ -37,7 +37,7 @@
     "romaji": "to",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "liga substantivos ('e' / 'com') ou marca fala e pensamento (citação)"
+    "significado": "connects nouns ('and' / 'with') or marks speech and thought (quotation)"
   },
   "p_ni": {
     "id": "p_ni",
@@ -47,7 +47,7 @@
     "romaji": "ni",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "indica alvo, destino, lugar, resultado ('em' / 'para') ou modo/maneira (cria advérbios)"
+    "significado": "target, destination, location, result ('in' / 'to'), or manner (forms adverbs)"
   },
   "p_mo": {
     "id": "p_mo",
@@ -57,7 +57,7 @@
     "romaji": "mo",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "também; até mesmo"
+    "significado": "also; too; even"
   },
   "p_kai": {
     "id": "p_kai",
@@ -67,7 +67,7 @@
     "romaji": "kai",
     "classe": "partícula final",
     "jlpt": "N?",
-    "significado": "marca pergunta informal ou carinhosa no fim da frase"
+    "significado": "casual or gentle question marker at the end of a sentence"
   },
   "p_yo": {
     "id": "p_yo",
@@ -77,7 +77,7 @@
     "romaji": "yo",
     "classe": "partícula final",
     "jlpt": "N?",
-    "significado": "dá ênfase ou informa algo novo ao ouvinte"
+    "significado": "adds emphasis or shares new information with the listener"
   },
   "p_ne": {
     "id": "p_ne",
@@ -87,7 +87,7 @@
     "romaji": "ne",
     "classe": "partícula final",
     "jlpt": "N?",
-    "significado": "busca concordância ou carinho no fim da frase ('né?' / 'não é?')"
+    "significado": "seeks agreement or adds warmth at the end of a sentence ('right?' / 'isn't it?')"
   },
   "p_kara": {
     "id": "p_kara",
@@ -97,7 +97,7 @@
     "romaji": "kara",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "from; since; at"
+    "significado": "from; since; at; because"
   },
   "p_ka": {
     "id": "p_ka",
@@ -117,7 +117,7 @@
     "romaji": "de",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "indica o lugar onde uma ação acontece ou o meio/material usado ('em' / 'com')"
+    "significado": "marks the location of an action or the means/tool used ('at' / 'by' / 'with')"
   },
   "p_kana": {
     "id": "p_kana",
@@ -127,7 +127,7 @@
     "romaji": "kana",
     "classe": "partícula final",
     "jlpt": "N?",
-    "significado": "I wonder; maybe; could it be? (pergunta reflexiva para si mesmo)"
+    "significado": "I wonder; maybe; could it be? (self-directed question)"
   },
   "p_ya": {
     "id": "p_ya",
@@ -137,7 +137,7 @@
     "romaji": "ya",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "entre substantivos lista exemplos ('e', 'etc.'); no fim da frase dá tom casual de resignação ou desabafo"
+    "significado": "lists non-exhaustive examples ('and', 'such as'); sentence-final casual resignation"
   },
   "p_na": {
     "id": "p_na",
@@ -147,7 +147,7 @@
     "romaji": "na",
     "classe": "partícula final",
     "jlpt": "N?",
-    "significado": "tom de reflexão, desabafo ou admiração consigo mesmo ('né...', 'mesmo'); após verbo na forma de dicionário indica proibição ('não faça!')"
+    "significado": "reflective sigh or self-directed emotion; after a dictionary-form verb, strong prohibition ('don't!')"
   },
   "p_ga": {
     "id": "p_ga",
@@ -157,7 +157,7 @@
     "romaji": "ga",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "marca o sujeito da frase; entre orações significa 'mas / porém'"
+    "significado": "marks the grammatical subject; between clauses means 'but / however'"
   },
   "p_e": {
     "id": "p_e",
@@ -167,7 +167,7 @@
     "romaji": "e",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "indica direção ou destino ('para' / 'em direção a'; lê-se 'e')"
+    "significado": "indicates direction or destination ('toward' / 'to'; read as 'e')"
   },
   "p_shi": {
     "id": "p_shi",
@@ -177,7 +177,7 @@
     "romaji": "shi",
     "classe": "partícula",
     "jlpt": "N4",
-    "significado": "lista motivos ou ações ('e também...'; 'além disso...')"
+    "significado": "lists reasons or actions ('and moreover...'; 'not only... but also')"
   },
   "p_made": {
     "id": "p_made",
@@ -197,6 +197,36 @@
     "romaji": "tte",
     "classe": "partícula",
     "jlpt": "N?",
-    "significado": "you said; he said; she said; they said"
+    "significado": "casual quotation particle (equivalent to と) or casual topic marker (equivalent to は); 'they say / heard that'"
+  },
+  "p_dake": {
+    "id": "p_dake",
+    "tipo": "particle",
+    "lema": "だけ",
+    "kana": "だけ",
+    "romaji": "dake",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "only; just; merely; simply"
+  },
+  "p_sa": {
+    "id": "p_sa",
+    "tipo": "particle",
+    "lema": "さ",
+    "kana": "さ",
+    "romaji": "sa",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "casual sentence-final or filler particle adding lightness, assertion, or 'you know'"
+  },
+  "p_toka": {
+    "id": "p_toka",
+    "tipo": "particle",
+    "lema": "とか",
+    "kana": "とか",
+    "romaji": "toka",
+    "classe": "partícula",
+    "jlpt": "N?",
+    "significado": "and the like; such as; among other things"
   }
 }

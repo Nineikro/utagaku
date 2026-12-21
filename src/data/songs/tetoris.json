@@ -1,287 +1,350 @@
 [
-    {
-        "id": "tetoris",
-        "titulo": "テトリス ° Tetoris",
-        "artista": "Hiiragi Magnetite",
-        "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrhHVWiXx_EXY5IjUJiJoU1v8q1CypaJoM-y2AcYgayBIbtvflgxYLUk&s=10",
-        "youtubeId": "Soy4jGPHr3g",
-        "linhas": [
-        {
-            "id": "tt-1",
-            "traducao": "How do they find out so quickly?",
-            "tokens": [
-            {
-                "superficie": "どうして",
-                "entryId": "v_doushite"
-            },
-            {
-                "superficie": "すぐ",
-                "entryId": "v_sugu"
-            },
-            {
-                "superficie": "知って",
-                "entryId": "v_shiru",
-                "kanaOverride": "しって",
-                "romajiOverride": "shitte",
-                "nota": "Te-form. It is a connective form of the verb."
-            },
-            {
-                "superficie": "しまう",
-                "entryId": "v_shimau"
-            },
-            {
-                "superficie": "の",
-                "entryId": "p_no"
-            }
-            ]
-        },
-        {
-            "id": "tt-2",
-            "traducao": "Berated with threats like, \"suffer the resonance!\"",
-            "tokens": [
-            {
-                "superficie": "共振",
-                "entryId": "v_kyoushin"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "苦しんで",
-                "entryId": "v_kurushimu",
-                "kanaOverride": "くるしんで",
-                "romajiOverride": "kurushinde",
-                "nota": "Te-form used as a request: suffer."
-            },
-            {
-                "superficie": "し",
-                "entryId": "p_shi"
-            },
-            {
-                "superficie": "罵倒",
-                "entryId": "v_batou"
-            }
-            ]
-        },
-        {
-            "id": "tt-3",
-            "traducao": "Q. Is updating to delete the meteor shower permitted?",
-            "tokens": [
-            {
-                "superficie": "Q.",
-                "entryId": null
-            },
-            {
-                "superficie": "更新",
-                "entryId": "v_koushin"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "降る",
-                "entryId": "v_furu"
-            },
-            {
-                "superficie": "隕石",
-                "entryId": "v_inseki"
-            },
-            {
-                "superficie": "抹消",
-                "entryId": "v_masshou"
-            },
-            {
-                "superficie": "可",
-                "entryId": "v_ka"
-            },
-            {
-                "superficie": "？",
-                "entryId": null
-            }
-            ]
-        },
-        {
-            "id": "tt-4",
-            "traducao": "Well, it's not wrong",
-            "tokens": [
-            {
-                "superficie": "悪くない",
-                "entryId": "v_warui",
-                "kanaOverride": "わるくない",
-                "romajiOverride": "warukunai",
-                "nota": "Nai-form. It indicates the negative form of the verb."
-            }
-            ]
-        },
-        {
-            "id": "tt-5",
-            "traducao": "To hell with salvation, that skin-deep melodrama",
-            "tokens": [
-            {
-                "superficie": "興味",
-                "entryId": "v_kyoumi"
-            },
-            {
-                "superficie": "ねえ",
-                "entryId": "e_nee"
-            },
-            {
-                "superficie": "救い",
-                "entryId": "v_sukui"
-            },
-            {
-                "superficie": "派手",
-                "entryId": "v_hade"
-            },
-            {
-                "superficie": "感動",
-                "entryId": "v_kandou"
-            }
-            ]
-        },
-        {
-            "id": "tt-6",
-            "traducao": "I take my orphan drugs―they're BAD",
-            "tokens": [
-            {
-                "superficie": "常備",
-                "entryId": "v_joubi"
-            },
-            {
-                "superficie": "ねえ",
-                "entryId": "e_nee"
-            },
-            {
-                "superficie": "薬",
-                "entryId": "v_kusuri"
-            },
-            {
-                "superficie": "食べ",
-                "entryId": "v_taberu",
-                "kanaOverride": "食べ",
-                "romajiOverride": "tabe",
-                "nota": "Masu-stem of 食べる used as a clipped connector (equivalent to 食べて)."
-            },
-            {
-                "superficie": "BAD",
-                "entryId": null,
-                "romajiOverride": "BAD"
-            }
-            ]
-        },
-        {
-            "id": "tt-7",
-            "traducao": "Q. Could you fully encrypt the god-awful look?",
-            "tokens": [
-            {
-                "superficie": "Q.",
-                "entryId": null
-            },
-            {
-                "superficie": "超",
-                "entryId": "v_chou"
-            },
-            {
-                "superficie": "酷え",
-                "entryId": "v_hidoi",
-                "kanaOverride": "ひでえ",
-                "romajiOverride": "hidee",
-                "nota": "Colloquial contraction of 酷い (awful/terrible)."
-            },
-            {
-                "superficie": "フル",
-                "entryId": null,
-                "romajiOverride": "furu"
-            },
-            {
-                "superficie": "見た目",
-                "entryId": "v_mitame"
-            },
-            {
-                "superficie": "暗号化",
-                "entryId": "v_angouka"
-            }
-            ]
-        },
-        {
-            "id": "tt-8",
-            "traducao": "For a price",
-            "tokens": [
-            {
-                "superficie": "金",
-                "entryId": "v_kane"
-            },
-            {
-                "superficie": "による",
-                "entryId": "g_niyoru",
-                "nota": "Grammar structure 'to depend on / by means of'"
-            }
-            ]
-        },
-        {
-            "id": "tt-9",
-            "traducao": "Forget common sense―let the brawl run amok",
-            "tokens": [
-            {
-                "superficie": "常識",
-                "entryId": "v_joushiki"
-            },
-            {
-                "superficie": "ねえ",
-                "entryId": "e_nee"
-            },
-            {
-                "superficie": "狂いっぱ",
-                "entryId": "v_kuruu",
-                "kanaOverride": "くるいっぱ",
-                "romajiOverride": "kuruippa",
-                "nota": "Colloquial form with a clipped -ppa suffix."
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "乱闘",
-                "entryId": "p_rantou"
-            }
-            ]
-        },
-        {
-            "id": "tt-10",
-            "traducao": "A band of loners playing idle games",
-            "tokens": [
-            {
-                "superficie": "放置",
-                "entryId": "v_houchi"
-            },
-            {
-                "superficie": "ゲー",
-                "entryId": null,
-                "romajiOverride": "gee",
-                "nota": "Colloquial form abbreviation of game."
-            },
-            {
-                "superficie": "する",
-                "entryId": "v_suru"
-            },
-            {
-                "superficie": "陰キャ",
-                "entryId": "v_inkya"
-            },
-            {
-                "superficie": "で",
-                "entryId": "p_de"
-            },
-            {
-                "superficie": "バンド",
-                "entryId": null,
-                "romajiOverride": "bando"
-            }
-            ]
-        }
+  {
+    "id": "tetoris",
+    "titulo": "テトリス ° Tetoris",
+    "artista": "Hiiragi Magnetite",
+    "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrhHVWiXx_EXY5IjUJiJoU1v8q1CypaJoM-y2AcYgayBIbtvflgxYLUk&s=10",
+    "youtubeId": "Soy4jGPHr3g",
+    "linhas": [
+      {
+        "id": "tt-1",
+        "traducao": "How do they find out so quickly?",
+        "tokens": [
+          {
+            "superficie": "どうして",
+            "entryId": "v_doushite"
+          },
+          {
+            "superficie": "すぐ",
+            "entryId": "v_sugu"
+          },
+          {
+            "superficie": "知って",
+            "entryId": "v_shiru",
+            "kanaOverride": "しって",
+            "romajiOverride": "shitte",
+            "nota": "Te-form. It is a connective form of the verb."
+          },
+          {
+            "superficie": "しまう",
+            "entryId": "g_teshimau"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          }
         ]
-    }
+      },
+      {
+        "id": "tt-2",
+        "traducao": "Berated with threats like, \"suffer the resonance!\"",
+        "tokens": [
+          {
+            "superficie": "共振",
+            "entryId": "v_kyoushin"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "苦しんで",
+            "entryId": "v_kurushimu",
+            "kanaOverride": "くるしんで",
+            "romajiOverride": "kurushinde",
+            "nota": "Te-form used as a request: suffer."
+          },
+          {
+            "superficie": "し",
+            "entryId": "p_shi"
+          },
+          {
+            "superficie": "罵倒",
+            "entryId": "v_batou"
+          }
+        ]
+      },
+      {
+        "id": "tt-3",
+        "traducao": "Q. Is updating to delete the meteor shower permitted?",
+        "tokens": [
+          {
+            "superficie": "Q.",
+            "entryId": null
+          },
+          {
+            "superficie": "更新",
+            "entryId": "v_koushin"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "降る",
+            "entryId": "v_furu"
+          },
+          {
+            "superficie": "隕石",
+            "entryId": "v_inseki"
+          },
+          {
+            "superficie": "抹消",
+            "entryId": "v_masshou"
+          },
+          {
+            "superficie": "可",
+            "entryId": "v_ka"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "tt-4",
+        "traducao": "Well, it's not wrong",
+        "tokens": [
+          {
+            "superficie": "悪くない",
+            "entryId": "v_warui",
+            "kanaOverride": "わるくない",
+            "romajiOverride": "warukunai",
+            "nota": "Negative (-kunai) form of i-adjective 悪い."
+          }
+        ]
+      },
+      {
+        "id": "tt-5",
+        "traducao": "To hell with salvation, that skin-deep melodrama",
+        "tokens": [
+          {
+            "superficie": "興味",
+            "entryId": "v_kyoumi"
+          },
+          {
+            "superficie": "ねえ",
+            "entryId": "v_nai",
+            "kanaOverride": "ねえ",
+            "romajiOverride": "nee",
+            "nota": "Colloquial/slang contraction of ない."
+          },
+          {
+            "superficie": "救い",
+            "entryId": "v_sukui"
+          },
+          {
+            "superficie": "派手",
+            "entryId": "v_hade"
+          },
+          {
+            "superficie": "感動",
+            "entryId": "v_kandou"
+          }
+        ]
+      },
+      {
+        "id": "tt-6",
+        "traducao": "I take my orphan drugs―they're BAD",
+        "tokens": [
+          {
+            "superficie": "常備",
+            "entryId": "v_joubi"
+          },
+          {
+            "superficie": "ねえ",
+            "entryId": "v_nai",
+            "kanaOverride": "ねえ",
+            "romajiOverride": "nee",
+            "nota": "Colloquial/slang contraction of ない."
+          },
+          {
+            "superficie": "薬",
+            "entryId": "v_kusuri"
+          },
+          {
+            "superficie": "食べ",
+            "entryId": "v_taberu",
+            "kanaOverride": "たべ",
+            "romajiOverride": "tabe",
+            "nota": "Masu-stem of 食べる used as a clipped connector (equivalent to 食べて)."
+          },
+          {
+            "superficie": "BAD",
+            "entryId": null,
+            "romajiOverride": "BAD"
+          }
+        ]
+      },
+      {
+        "id": "tt-7",
+        "traducao": "Q. Could you fully encrypt the god-awful look?",
+        "tokens": [
+          {
+            "superficie": "Q.",
+            "entryId": null
+          },
+          {
+            "superficie": "超",
+            "entryId": "v_chou"
+          },
+          {
+            "superficie": "酷え",
+            "entryId": "v_hidoi",
+            "kanaOverride": "ひでえ",
+            "romajiOverride": "hidee",
+            "nota": "Colloquial contraction of 酷い (awful/terrible)."
+          },
+          {
+            "superficie": "フル",
+            "entryId": null,
+            "romajiOverride": "furu"
+          },
+          {
+            "superficie": "見た目",
+            "entryId": "v_mitame"
+          },
+          {
+            "superficie": "暗号化",
+            "entryId": "v_angouka"
+          }
+        ]
+      },
+      {
+        "id": "tt-8",
+        "traducao": "For a price",
+        "tokens": [
+          {
+            "superficie": "金",
+            "entryId": "v_kane"
+          },
+          {
+            "superficie": "による",
+            "entryId": "g_niyoru",
+            "nota": "Grammar structure 'to depend on / by means of'."
+          }
+        ]
+      },
+      {
+        "id": "tt-9",
+        "traducao": "Forget common sense―let the brawl run amok",
+        "tokens": [
+          {
+            "superficie": "常識",
+            "entryId": "v_joushiki"
+          },
+          {
+            "superficie": "ねえ",
+            "entryId": "v_nai",
+            "kanaOverride": "ねえ",
+            "romajiOverride": "nee",
+            "nota": "Colloquial/slang contraction of ない."
+          },
+          {
+            "superficie": "狂いっぱ",
+            "entryId": "v_kuruu",
+            "kanaOverride": "くるいっぱ",
+            "romajiOverride": "kuruippa",
+            "nota": "Colloquial form with a clipped -ppa suffix."
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "乱闘",
+            "entryId": "v_rantou"
+          }
+        ]
+      },
+      {
+        "id": "tt-10",
+        "traducao": "A band of loners playing idle games",
+        "tokens": [
+          {
+            "superficie": "放置",
+            "entryId": "v_houchi"
+          },
+          {
+            "superficie": "ゲー",
+            "entryId": null,
+            "romajiOverride": "gee",
+            "nota": "Colloquial form abbreviation of game."
+          },
+          {
+            "superficie": "する",
+            "entryId": "v_suru"
+          },
+          {
+            "superficie": "陰キャ",
+            "entryId": "v_inkya"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "バンド",
+            "entryId": null,
+            "romajiOverride": "bando"
+          }
+        ]
+      },
+      {
+        "id": "tt-11",
+        "traducao": "Q. Sending it is too painful―can I cancel?",
+        "tokens": [
+          {
+            "superficie": "Q.",
+            "entryId": null
+          },
+          {
+            "superficie": "送信",
+            "entryId": "v_soushin"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "苦しい",
+            "entryId": "v_kurushii"
+          },
+          {
+            "superficie": "ダメ",
+            "entryId": "v_dame"
+          },
+          {
+            "superficie": "Cancel",
+            "entryId": null,
+            "romajiOverride": "Cancel"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "tt-12",
+        "traducao": "Don't make me laugh",
+        "tokens": [
+          {
+            "superficie": "草",
+            "entryId": "v_kusa"
+          },
+          {
+            "superficie": "生える",
+            "entryId": "v_haeru",
+            "nota": "Part of the slang phrase 草生える, used sarcastically)."
+          }
+        ]
+      }
+    ]
+  }
 ]

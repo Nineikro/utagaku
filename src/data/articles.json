@@ -376,6 +376,182 @@
     "dicaFinal": "Repare que quase toda conjugação preserva o kanji inicial intacto — o que muda é só o 'rabinho' em hiragana no final. Treine o olho para isolar o kanji primeiro e depois ler o final para descobrir o tempo e a intenção."
   },
   {
+    "id": "art_regras_mecanicas_conjugacao",
+    "categoria": "verbos",
+    "titulo": "Cola Rápida: Como Conjugar Verbos (-nai, -te, -ta e -tara)",
+    "subtitulo": "As regras mecânicas exatas de troca de sílaba para Ichidan, Godan e irregulares — incluindo a tabela da forma -te/-ta",
+    "tempoLeitura": "4 min",
+    "tags": [
+      "conjugação",
+      "forma-te",
+      "forma-ta",
+      "forma-nai",
+      "tara",
+      "condicional",
+      "godan",
+      "ichidan",
+      "regras"
+    ],
+    "resumo": "Os outros artigos explicam o que cada conjugação significa; este aqui é a cola mecânica para saber exatamente qual sílaba muda na hora de conjugar ou desmontar um verbo numa letra.",
+    "secoes": [
+      {
+        "subtitulo": "1. Regra geral: Ichidan vs. Godan vs. Irregulares",
+        "conteudo": "Nos verbos Ichidan (-iru / -eru), você quase sempre só arranca o る e cola o final novo. Nos Godan, a última sílaba gira na escala de vogais (a - i - u - e - o) ou segue a tabela da forma -te/-ta.",
+        "destaques": [
+          "Raiz (-masu / compostos): Ichidan tira る (捨てる → 捨て) | Godan troca -u por -i (放る → 放り, 決まる → 決まり) | Irregulares: する → し, 来る → き.",
+          "Negativo (-nai): Ichidan tira る + ない (捨てない) | Godan troca -u por -a + ない (分かる → 分からない; atenção: final う vira わ → 言う → 言わない) | Irregulares: する → しない, 来る → こない.",
+          "Verbos compostos (ex.: 放り捨てる, 決まりきる): o primeiro verbo fica congelado na raiz e quem manda na conjugação final é sempre o último verbo (放り捨てる conjuga igual a 捨てる → 放り捨てた)."
+        ]
+      },
+      {
+        "subtitulo": "2. A tabela da forma -te e do passado -ta",
+        "conteudo": "Nos verbos Ichidan é só trocar る por て (ou た) e nos irregulares vira して/した (する) e きて/きた (来る). Já nos Godan, o final muda conforme a última sílaba — e a forma -ta é idêntica à -te, só trocando て/で por た/だ:",
+        "destaques": [
+          "う, つ, る → って / った (ex.: 分かる → 分かって / 分かった; 待つ → 待って / 待った).",
+          "む, ぶ, ぬ → んで / んだ (ex.: 苦しむ → 苦しんで / 苦しんだ; 飛ぶ → 飛んで / 飛んだ).",
+          "く → いて / いた (ex.: 書く → 書いて / 書いた). Única exceção: 行く (ir) → 行って / 行った.",
+          "ぐ → いで / いだ (ex.: 泳ぐ → 泳いで / 泳いだ).",
+          "す → して / した (ex.: 消す → 消して / 消した; 話す → 話して / 話した)."
+        ]
+      },
+      {
+        "subtitulo": "3. Condicional -tara (se / quando fizer...)",
+        "conteudo": "Depois que você sabe fazer o passado -ta, o condicional -tara sai de graça: basta colar ら direto no final da forma -ta (ou -da).",
+        "exemplos": [
+          {
+            "jp": "分かる → 分かった → 分かったら",
+            "romaji": "wakaru → wakatta → wakattara",
+            "traducao": "entender → entendeu → se/quando você entender"
+          },
+          {
+            "jp": "抜ける → 抜けた → 抜けたら",
+            "romaji": "nukeru → nuketa → nuketara",
+            "traducao": "sair/escapar → escapou → se escapar"
+          },
+          {
+            "jp": "する → した → したら",
+            "romaji": "suru → shita → shitara",
+            "traducao": "fazer → fez → se/quando fizer"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Para fazer o caminho inverso ao cadastrar uma música (descobrir o verbo original a partir da letra), olhe o finalzinho: った/って costuma voltar para う, つ ou る; んだ/んで volta para む, ぶ ou ぬ; いた/いて volta para く; した/して volta para す (ou する)."
+  },
+  {
+    "id": "art_mapa_encaixes_verbos",
+    "categoria": "verbos",
+    "titulo": "Mapa Geral dos Verbos: Os 6 Encaixes e o 'Efeito Cebola'",
+    "subtitulo": "Como o japonês monta gramáticas verbais como peças de Lego — da base do verbo até verbos gigantes empilhados",
+    "tempoLeitura": "7 min",
+    "tags": [
+      "verbos",
+      "conjugação",
+      "bases",
+      "gramática",
+      "causativa",
+      "passiva",
+      "potencial",
+      "efeito cebola",
+      "forma-te",
+      "ていた",
+      "でいた",
+      "forma-nai"
+    ],
+    "resumo": "Diferente do português, o japonês não conjuga verbos por pessoa (eu/tu/nós) e quase não tem irregulares. Quase toda gramática verbal funciona como Lego: você muda o final do verbo para um de 6 encaixes e vai colando blocos atrás dele.",
+    "secoes": [
+      {
+        "subtitulo": "1. Os 6 encaixes (bases) de qualquer verbo",
+        "conteudo": "Nos verbos Ichidan (ex.: 食べる), você quase sempre só tira o る. Nos Godan (ex.: 書く), o último kana passeia pelas 5 vogais (a - i - u - e - o). Os únicos dois irregulares são する (fazer) e 来る (kuru, vir):",
+        "destaques": [
+          "1. Dicionário (-u): 食べる / 書く / する・来る — presente ou futuro informal e modificador direto de substantivos (書く人 = pessoa que escreve).",
+          "2. Base -i (raiz / masu-stem): 食べ / 書き / し・き — conecta -ます, -たい e forma verbos compostos (放り + 捨てる).",
+          "3. Base -a: 食べ / 書か (obs.: final う vira わ) / し・さ・こ — base para negativo (-ない), passiva (-れる) e causativa (-せる).",
+          "4. Base -e: 食べ / 書け / でき・すれ — base para potencial ('conseguir'), condicional (-ば) e imperativo nos Godan.",
+          "5. Base -o (volitiva): 食べよう / 書こう / しよう・こよう — decisão própria ou convite ('vou fazer / vamos fazer!').",
+          "6. Forma -te e passado -ta: 食べて・食べた / 書いて・書いた / して・した・きて・きた — conecta ações, marca o passado e recebe a maior parte dos auxiliares."
+        ]
+      },
+      {
+        "subtitulo": "2. Peças de gramática que grudam na forma -te",
+        "conteudo": "Depois de colocar o verbo na forma -te (ou -de), você pode encaixar vários auxiliares que mudam o tempo, a direção ou a intenção da ação:",
+        "destaques": [
+          "〜ている (passado 〜ていた; falado 〜てる / 〜てた): ação acontecendo agora ou estado contínuo (食べている = estou comendo; 分かっていた = eu já sabia).",
+          "〜てしまう (falado 〜ちゃう / 〜じゃう): fazer até o fim, sem querer ou com arrependimento (忘れてしまう / 忘れちゃう = acabar esquecendo).",
+          "〜ていく / 〜てくる: processo gradual indo para o futuro ou vindo até o presente (忘れていく = ir esquecendo aos poucos).",
+          "〜てみる: tentar ou experimentar para ver no que dá (食べてみる = provar / tentar comer).",
+          "〜ても (falado 〜たって): concessão 'mesmo que...' (食べても = mesmo que eu coma).",
+          "〜て (ください): pedido direto ou polido (食べて = coma / por favor, coma).",
+          "〜てあげる / 〜てくれる / 〜てもらう: fazer algo como favor para alguém ou receber uma ação/favor de alguém."
+        ]
+      },
+      {
+        "subtitulo": "3. Por que 〜ている vira 〜ていた? (O truque do último verbo)",
+        "conteudo": "Em português, quando 'estou comendo' vai para o passado ('estava comendo'), a palavra 'comendo' não muda — só o verbo 'estar' é conjugado. No japonês é igualzinho: o primeiro verbo fica congelado na forma -te (que serve de cola) e só o auxiliar lá atrás (いる, 'estar', que é Ichidan) muda de tempo ou vai para o negativo:",
+        "exemplos": [
+          {
+            "jp": "食べて + いる / 食べて + いた",
+            "romaji": "tabete iru / tabete ita",
+            "traducao": "Estou comendo (presente) / Estava comendo (passado de いる = いた)"
+          },
+          {
+            "jp": "食べて + いない / 食べて + いなかった",
+            "romaji": "tabete inai / tabete inakatta",
+            "traducao": "Não estou comendo (negativo) / Não estava comendo (passado negativo)"
+          },
+          {
+            "jp": "飲んで + いた (飲む → 飲んで)",
+            "romaji": "nonde ita",
+            "traducao": "Estava bebendo (quando a forma -te termina em で, vira 〜でいた)"
+          }
+        ],
+        "destaques": [
+          "Essa mesma regra vale para TODOS os outros auxiliares da forma -te: o verbo da frente fica parado no -te/-de e só o último verbo recebe a conjugação (〜ていく → 〜ていった, 〜てしまう → 〜てしまった, 〜てみる → 〜てみた)."
+        ]
+      },
+      {
+        "subtitulo": "4. Peças que grudam na raiz (-i), no passado (-ta) e no negativo (-nai)",
+        "conteudo": "Cada encaixe abre um grupo diferente de estruturas muito frequentes em letras e conversas:",
+        "destaques": [
+          "Na raiz (-i): 〜ます (polido), 〜たい ('querer': 会いたい), 〜ながら ('enquanto': 聞きながら), 〜すぎる ('demais': 食べすぎる), 〜やすい / 〜にくい ('fácil / difícil de': 分かりやすい) e verbos compostos (決まり + きる).",
+          "No passado (-ta): 〜たら (condicional 'se/quando': 分かったら), 〜たり〜たりする (listar ações) e 〜ことがある (experiência: 食べたことがある = já comi antes).",
+          "No negativo (-nai): 〜ないで ('sem fazer' ou pedido negativo: 行かないで = não vá!), 〜なければいけない (falado 〜なきゃ = 'ter que fazer') e 〜なくなる ('deixar de fazer': 見えなくなる)."
+        ]
+      },
+      {
+        "subtitulo": "5. As 3 transformações que criam um 'verbo novo' (e viram Ichidan)",
+        "conteudo": "Potencial, Passiva e Causativa mudam quem controla a ação — e o melhor truque é que o resultado sempre vira um verbo Ichidan, podendo receber negativo, passado ou forma -te só tirando o る final:",
+        "destaques": [
+          "Potencial ('poder / conseguir'): Ichidan tira る + られる (falado れる: 食べれる) | Godan troca -u por -e + る (書ける, 変われる) | Irregulares: する → できる, 来る → こられる.",
+          "Passiva ('ser feito / sofrer a ação'): Ichidan tira る + られる (食べられる) | Godan troca -u por -a + れる (書かれる, 言われる) | Irregulares: する → される (通報される), 来る → こられる.",
+          "Causativa ('fazer / deixar alguém fazer'): Ichidan tira る + させる (食べさせる) | Godan troca -u por -a + せる (書かせる) | Irregulares: する → させる, 来る → こさせる."
+        ]
+      },
+      {
+        "subtitulo": "6. O 'efeito cebola': empilhando tudo junto",
+        "conteudo": "Verbos gigantes em músicas quase nunca são palavras novas — são só peças encaixadas em sequência. Um detalhe essencial: 〜ない (negativo) e 〜たい (querer) se comportam como adjetivos-i, trocando い por くない no negativo e かった no passado:",
+        "exemplos": [
+          {
+            "jp": "行きたくなかった (行き + たく + なかっ + た)",
+            "romaji": "ikitakunakatta",
+            "traducao": "Não queria ir (raiz de 行く + querer no negativo + passado)"
+          },
+          {
+            "jp": "変われなかった (変われ + なかっ + た)",
+            "romaji": "kawarenakatta",
+            "traducao": "Não consegui mudar (potencial de 変わる + negativo + passado)"
+          },
+          {
+            "jp": "食べさせられなかった (食べ + させ + られ + なかっ + た)",
+            "romaji": "tabesaserarenakatta",
+            "traducao": "Não fui obrigado a comer (comer + causativa + passiva + negativo + passado)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Quando bater o olho num verbo enorme na letra, descasque a cebola de trás para frente: primeiro veja o tempo no finzinho (た = passado, ない = negativo), depois identifique os auxiliares no meio e só no fim leia o kanji lá na frente."
+  },
+  {
     "id": "art_raiz_verbo_lego",
     "categoria": "verbos",
     "titulo": "A Raiz do Verbo (Forma -masu): o 'Lego' do Japonês",

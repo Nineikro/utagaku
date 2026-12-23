@@ -1,7 +1,7 @@
 import { Capacitor } from '@capacitor/core';
 import { Directory, Encoding, Filesystem } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { catalog } from './data/catalog';
 import {
   getDueSrsItems,
@@ -15,17 +15,21 @@ import {
   saveUserState,
 } from './services/storageService-srs';
 import { Sidebar, type AppTab } from './components/Sidebar-srs';
-import { SongCard } from './components/SongCard';
 import { KanaDrawer } from './components/KanaDrawer';
 import { HomePage } from './pages/HomePage';
 import { SongPage } from './pages/SongPage';
 import { DictionaryPage } from './pages/DictionaryPage';
 import { CadernoPage } from './pages/CadernoPage';
-import { PlaylistsPage } from './pages/PlaylistsPage';
+import {
+  FAVORITES_PLAYLIST_ID,
+  PlaylistsPage,
+} from './pages/PlaylistsPage';
 import { PracticePage, type QuizSource } from './pages/PracticePage-srs';
+import { TrilhaPage } from './pages/TrilhaPage';
 import type {
   ClassifiedJlptLevel,
   PlacementAttempt,
+  Playlist,
   SrsItem,
   UserState,
 } from './types';
@@ -34,28 +38,121 @@ export default function App() {
   const [userState, setUserState] = useState<UserState>(() => loadUserState());
   const [activeTab, setActiveTab] = useState<AppTab>('home');
   const [selectedSongId, setSelectedSongId] = useState<string | null>(null);
+  const [selectedLessonId, setSelectedLessonId] = useState<string | null>(null);
+  const [lessonTab, setLessonTab] = useState<'conteudo' | 'quiz'>('conteudo');
   const [practiceSource, setPracticeSource] = useState<QuizSource>('catalogo');
   const [practicePlaylistId, setPracticePlaylistId] = useState<string | null>(
     null
   );
   const [isKanaOpen, setIsKanaOpen] = useState(false);
 
+  const mainRef = useRef<HTMLElement | null>(null);
+  const scrollPositionsRef = useRef<Record<string, number>>({});
+  const activeViewKeyRef = useRef<string>('tab:home');
+  const isRestoringScrollRef = useRef(false);
+
+  const currentViewKey = selectedSongId
+    ? `song:${selectedSongId}`
+    : activeTab === 'trilha' && selectedLessonId
+      ? `lesson:${selectedLessonId}:${lessonTab}`
+      : `tab:${activeTab}`;
+
   useEffect(() => {
     saveUserState(userState);
   }, [userState]);
+
+  // Restaura o scroll salvo de cada tela (ou volta ao topo para músicas/novas telas)
+  useLayoutEffect(() => {
+    activeViewKeyRef.current = currentViewKey;
+    const container = mainRef.current;
+    if (!container) return;
+
+    const targetTop = currentViewKey.startsWith('song:')
+      ? 0
+      : (scrollPositionsRef.current[currentViewKey] ?? 0);
+
+    isRestoringScrollRef.current = true;
+    container.scrollTop = targetTop;
+
+    const rafId = requestAnimationFrame(() => {
+      isRestoringScrollRef.current = false;
+    });
+
+    return () => cancelAnimationFrame(rafId);
+  }, [currentViewKey]);
+
+  function handleMainScroll(e: React.UIEvent<HTMLElement>) {
+    if (isRestoringScrollRef.current) return;
+    scrollPositionsRef.current[activeViewKeyRef.current] =
+      e.currentTarget.scrollTop;
+  }
 
   const dueReviewsCount = useMemo(
     () => getDueSrsItems(userState.srs).length,
     [userState.srs]
   );
 
+  const lessonsProgress = userState.lessonsProgress ?? {};
+
+  const completedLessonsCount = useMemo(
+    () =>
+      catalog.lessons.filter((lesson) => lessonsProgress[lesson.id]?.completed)
+        .length,
+    [lessonsProgress]
+  );
+
+  const playlistsForPractice = useMemo<Playlist[]>(() => {
+    if (userState.favoritos.length === 0) return userState.playlists;
+    return [
+      {
+        id: FAVORITES_PLAYLIST_ID,
+        nome: 'Músicas Favoritas',
+        songIds: userState.favoritos,
+      },
+      ...userState.playlists,
+    ];
+  }, [userState.favoritos, userState.playlists]);
+
   function handleSelectTab(tab: AppTab) {
+    // Clicar novamente na aba já ativa volta suavemente ao topo (ou fecha a lição aberta)
+    if (tab === activeTab && !selectedSongId) {
+      if (tab === 'trilha' && selectedLessonId) {
+        setSelectedLessonId(null);
+        return;
+      }
+      scrollPositionsRef.current[`tab:${tab}`] = 0;
+      mainRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
     setSelectedSongId(null);
     if (tab === 'praticar') {
       setPracticeSource('catalogo');
       setPracticePlaylistId(null);
     }
     setActiveTab(tab);
+  }
+
+  function handleOpenLesson(
+    lessonId: string,
+    initialTab: 'conteudo' | 'quiz' = 'conteudo'
+  ) {
+    // Ao abrir uma lição (ou avançar para a próxima), sempre começa do topo
+    scrollPositionsRef.current[`lesson:${lessonId}:conteudo`] = 0;
+    scrollPositionsRef.current[`lesson:${lessonId}:quiz`] = 0;
+    setSelectedLessonId(lessonId);
+    setLessonTab(initialTab);
+  }
+
+  function handleCloseLesson() {
+    setSelectedLessonId(null);
+  }
+
+  function handleChangeLessonTab(tab: 'conteudo' | 'quiz') {
+    if (selectedLessonId && tab === 'quiz') {
+      scrollPositionsRef.current[`lesson:${selectedLessonId}:quiz`] = 0;
+    }
+    setLessonTab(tab);
   }
 
   function handleSelectSong(songId: string) {
@@ -164,6 +261,31 @@ export default function App() {
             ultimaNota: scorePercent,
             tentativas: (existing?.tentativas ?? 0) + 1,
             atualizadoEm: new Date().toISOString(),
+          },
+        },
+      };
+    });
+  }
+
+  function handleCompleteLesson(lessonId: string, scorePercent: number) {
+    setUserState((prev) => {
+      const currentMap = prev.lessonsProgress ?? {};
+      const existing = currentMap[lessonId];
+      const passed = scorePercent >= 70;
+      const now = new Date().toISOString();
+
+      return {
+        ...prev,
+        lessonsProgress: {
+          ...currentMap,
+          [lessonId]: {
+            completed: Boolean(existing?.completed) || passed,
+            bestScore: existing
+              ? Math.max(existing.bestScore, scorePercent)
+              : scorePercent,
+            attempts: (existing?.attempts ?? 0) + 1,
+            completedAt:
+              existing?.completedAt ?? (passed ? now : undefined),
           },
         },
       };
@@ -280,6 +402,7 @@ export default function App() {
     setSelectedSongId(null);
     setPracticeSource('caderno');
     setPracticePlaylistId(null);
+    scrollPositionsRef.current['tab:praticar'] = 0;
     setActiveTab('praticar');
   }
 
@@ -287,16 +410,13 @@ export default function App() {
     setSelectedSongId(null);
     setPracticeSource('playlist');
     setPracticePlaylistId(playlistId);
+    scrollPositionsRef.current['tab:praticar'] = 0;
     setActiveTab('praticar');
   }
 
   const selectedSong = selectedSongId
     ? catalog.songsById[selectedSongId]
     : null;
-
-  const favoriteSongs = catalog.songs.filter((song) =>
-    userState.favoritos.includes(song.id)
-  );
 
   return (
     <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-zinc-950 text-zinc-100 md:flex-row">
@@ -305,7 +425,8 @@ export default function App() {
         onSelectTab={handleSelectTab}
         userLevel={userState.nivelAtual}
         onChangeLevel={handleChangeLevel}
-        favoritosCount={userState.favoritos.length}
+        completedLessonsCount={completedLessonsCount}
+        totalLessonsCount={catalog.lessons.length}
         playlistsCount={userState.playlists.length}
         cadernoCount={userState.caderno.length}
         dueReviewsCount={dueReviewsCount}
@@ -315,7 +436,11 @@ export default function App() {
         onImportBackup={handleImportBackup}
       />
 
-      <main className="flex-1 overflow-y-auto pb-20 md:pb-0">
+      <main
+        ref={mainRef}
+        onScroll={handleMainScroll}
+        className="flex-1 overflow-y-auto pb-20 md:pb-0"
+      >
         {selectedSong ? (
           <SongPage
             song={selectedSong}
@@ -333,29 +458,19 @@ export default function App() {
             onSelectSong={handleSelectSong}
             onToggleFavorite={handleToggleFavorite}
           />
-        ) : activeTab === 'favoritos' ? (
-          <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8 sm:py-7">
-            <h1 className="mb-6 text-2xl font-bold text-zinc-100">
-              Suas Músicas Favoritas
-            </h1>
-            {favoriteSongs.length === 0 ? (
-              <div className="rounded-2xl border border-dashed border-zinc-800 bg-zinc-900/50 p-10 text-center text-sm text-zinc-400">
-                Você ainda não favoritou nenhuma música.
-              </div>
-            ) : (
-              <div className="flex flex-wrap gap-5">
-                {favoriteSongs.map((song) => (
-                  <SongCard
-                    key={song.id}
-                    song={song}
-                    isFavorite
-                    onSelect={handleSelectSong}
-                    onToggleFavorite={handleToggleFavorite}
-                  />
-                ))}
-              </div>
-            )}
-          </div>
+        ) : activeTab === 'trilha' ? (
+          <TrilhaPage
+            lessonsProgress={lessonsProgress}
+            cadernoIds={userState.caderno}
+            selectedLessonId={selectedLessonId}
+            lessonTab={lessonTab}
+            onOpenLesson={handleOpenLesson}
+            onCloseLesson={handleCloseLesson}
+            onChangeLessonTab={handleChangeLessonTab}
+            onCompleteLesson={handleCompleteLesson}
+            onToggleCaderno={handleToggleCaderno}
+            onSelectSong={handleSelectSong}
+          />
         ) : activeTab === 'playlists' ? (
           <PlaylistsPage
             playlists={userState.playlists}
@@ -389,7 +504,7 @@ export default function App() {
         ) : (
           <PracticePage
             cadernoIds={userState.caderno}
-            playlists={userState.playlists}
+            playlists={playlistsForPractice}
             notasSimulados={userState.notasSimulados}
             srs={userState.srs}
             userLevel={userState.nivelAtual}

@@ -1,9 +1,12 @@
 import { analisarMusica } from '../utils/songAnalyzer';
 import type {
   ArtistSummary,
+  AvatarConfig,
   CatalogData,
   ClassifiedJlptLevel,
   EnrichedSong,
+  GrammarLesson,
+  LessonModuleId,
   LexiconEntry,
   Song,
   TermUsage,
@@ -18,6 +21,52 @@ const songModules = import.meta.glob<Song | Song[]>(
   './songs/*.json',
   { eager: true, import: 'default' }
 );
+
+const avatarModules = import.meta.glob<AvatarConfig>(
+  './avatars.json',
+  { eager: true, import: 'default' }
+);
+
+const lessonModules = import.meta.glob<GrammarLesson | GrammarLesson[]>(
+  './lessons/*.json',
+  { eager: true, import: 'default' }
+);
+
+const MODULE_ORDER: Record<LessonModuleId, number> = {
+  basica: 1,
+  essencial: 2,
+  especial: 3,
+  avancada: 4,
+};
+
+function loadAvatars(): Required<AvatarConfig> {
+  const mod = Object.values(avatarModules)[0];
+  return {
+    cantores: mod?.cantores ?? {},
+    produtores: mod?.produtores ?? {},
+  };
+}
+
+function resolveAvatarUrl(
+  customUrl: string | undefined,
+  fallbackUrl: string
+): string {
+  const trimmed = customUrl?.trim();
+  if (!trimmed) return fallbackUrl;
+
+  if (
+    /^https?:\/\//i.test(trimmed) ||
+    trimmed.startsWith('data:') ||
+    trimmed.startsWith('blob:')
+  ) {
+    return trimmed;
+  }
+
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanPath = trimmed.replace(/^\/+/, '');
+  return `${normalizedBase}${cleanPath}`;
+}
 
 function loadLexicon(warnings: string[]): Record<string, LexiconEntry> {
   const lexicon: Record<string, LexiconEntry> = {};
@@ -66,10 +115,57 @@ function loadSongs(warnings: string[]): Song[] {
   return rawSongs;
 }
 
+function loadLessons(
+  lexicon: Record<string, LexiconEntry>,
+  warnings: string[]
+): GrammarLesson[] {
+  const rawLessons: GrammarLesson[] = [];
+  const seenIds = new Set<string>();
+
+  for (const [path, mod] of Object.entries(lessonModules).sort(([a], [b]) =>
+    a.localeCompare(b)
+  )) {
+    const list = Array.isArray(mod) ? mod : [mod];
+
+    for (const lesson of list) {
+      if (seenIds.has(lesson.id)) {
+        warnings.push(
+          `[lessons] ID de lição duplicado "${lesson.id}" encontrado em "${path}".`
+        );
+      }
+      seenIds.add(lesson.id);
+
+      for (const entryId of lesson.relatedEntryIds ?? []) {
+        if (!lexicon[entryId]) {
+          warnings.push(
+            `[lessons] Lição "${lesson.id}" referencia relatedEntryId "${entryId}", que não existe em src/data/lexicon/*.json.`
+          );
+        }
+      }
+
+      rawLessons.push(lesson);
+    }
+  }
+
+  return rawLessons.sort((a, b) => {
+    const modDiff =
+      (MODULE_ORDER[a.moduleId] ?? 99) - (MODULE_ORDER[b.moduleId] ?? 99);
+    if (modDiff !== 0) return modDiff;
+    return a.order - b.order;
+  });
+}
+
+function sortByCountThenName(a: ArtistSummary, b: ArtistSummary): number {
+  if (b.songCount !== a.songCount) return b.songCount - a.songCount;
+  return a.nome.localeCompare(b.nome);
+}
+
 function buildCatalog(): CatalogData {
   const warnings: string[] = [];
   const lexicon = loadLexicon(warnings);
   const rawSongs = loadSongs(warnings);
+  const avatars = loadAvatars();
+  const lessons = loadLessons(lexicon, warnings);
 
   const songs: EnrichedSong[] = [];
   const songsById: Record<string, EnrichedSong> = {};
@@ -82,6 +178,7 @@ function buildCatalog(): CatalogData {
   };
   const termUsage: Record<string, TermUsage> = {};
   const artistsMap: Record<string, ArtistSummary> = {};
+  const singersMap: Record<string, ArtistSummary> = {};
 
   for (const song of rawSongs) {
     const allSongEntryIds = new Set<string>();
@@ -119,10 +216,42 @@ function buildCatalog(): CatalogData {
       artistsMap[song.artista] = {
         nome: song.artista,
         songCount: 0,
-        bannerUrl: song.bannerUrl,
+        bannerUrl: resolveAvatarUrl(
+          avatars.produtores[song.artista],
+          song.bannerUrl
+        ),
       };
     }
     artistsMap[song.artista].songCount += 1;
+
+    for (const rawSinger of song.cantores ?? []) {
+      const singer = rawSinger.trim();
+      if (!singer) continue;
+
+      if (!singersMap[singer]) {
+        singersMap[singer] = {
+          nome: singer,
+          songCount: 0,
+          bannerUrl: resolveAvatarUrl(avatars.cantores[singer], song.bannerUrl),
+        };
+      }
+      singersMap[singer].songCount += 1;
+    }
+  }
+
+  const lessonsById: Record<string, GrammarLesson> = {};
+  const lessonsByModule: Record<LessonModuleId, GrammarLesson[]> = {
+    basica: [],
+    essencial: [],
+    especial: [],
+    avancada: [],
+  };
+
+  for (const lesson of lessons) {
+    lessonsById[lesson.id] = lesson;
+    if (lessonsByModule[lesson.moduleId]) {
+      lessonsByModule[lesson.moduleId].push(lesson);
+    }
   }
 
   if (import.meta.env.DEV && warnings.length > 0) {
@@ -136,7 +265,11 @@ function buildCatalog(): CatalogData {
     songsByLevel,
     lexicon,
     termUsage,
-    artists: Object.values(artistsMap).sort((a, b) => b.songCount - a.songCount),
+    artists: Object.values(artistsMap).sort(sortByCountThenName),
+    singers: Object.values(singersMap).sort(sortByCountThenName),
+    lessons,
+    lessonsById,
+    lessonsByModule,
     totalSongs: songs.length,
   };
 }

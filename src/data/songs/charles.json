@@ -3,6 +3,7 @@
     "id": "charles",
     "titulo": "シャルル ° Charles",
     "artista": "balloon",
+    "cantores": ["flower"],
     "bannerUrl": "https://static.wikia.nocookie.net/vocaloid/images/6/6d/Charles.png/revision/latest/scale-to-width-down/1200?cb=20181102183650",
     "youtubeId": "FFnJOer7F10",
     "linhas": [

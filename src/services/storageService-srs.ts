@@ -11,6 +11,7 @@ export const DEFAULT_USER_STATE: UserState = {
   conhecidas: [],
   notasSimulados: {},
   srs: {},
+  lessonsProgress: {},
 };
 
 export function loadUserState(): UserState {
@@ -22,6 +23,7 @@ export function loadUserState(): UserState {
       ...DEFAULT_USER_STATE,
       ...parsed,
       srs: parsed?.srs ?? {},
+      lessonsProgress: parsed?.lessonsProgress ?? {},
     };
   } catch {
     return DEFAULT_USER_STATE;
@@ -42,6 +44,7 @@ export function importUserStateJson(jsonString: string): UserState {
     ...DEFAULT_USER_STATE,
     ...parsed,
     srs: parsed?.srs ?? {},
+    lessonsProgress: parsed?.lessonsProgress ?? {},
   };
   saveUserState(merged);
   return merged;

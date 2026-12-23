@@ -3,6 +3,7 @@
     "id": "tengaku",
     "titulo": "天樂 ° Tengaku",
     "artista": "Yuuyu",
+    "cantores": ["Kagamine Rin"],
     "bannerUrl": "https://i.ytimg.com/vi/wRoA3VuDK4c/mqdefault.jpg",
     "youtubeId": "wRoA3VuDK4c",
     "linhas": [
@@ -147,6 +148,137 @@
           {
             "superficie": "吼える",
             "entryId": "v_hoeru"
+          }
+        ]
+      },
+      {
+        "id": "tg-5",
+        "traducao": "There's no real end, so I kill my destination",
+        "tokens": [
+          {
+            "superficie": "終わり",
+            "entryId": "v_owari"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          },
+          {
+            "superficie": "無い",
+            "entryId": "v_nai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to"
+          },
+          {
+            "superficie": "行き先",
+            "entryId": "v_yukisaki"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "殺す",
+            "entryId": "v_korosu"
+          }
+        ]
+      },
+      {
+        "id": "tg-6",
+        "traducao": "I just couldn't understand, so I stabbed at the scenery",
+        "tokens": [
+          {
+            "superficie": "分かる",
+            "entryId": "v_wakaru"
+          },
+          {
+            "superficie": "はず",
+            "entryId": "v_hazu"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          },
+          {
+            "superficie": "無い",
+            "entryId": "v_nai"
+          },
+          {
+            "superficie": "、",
+            "entryId": null
+          },
+          {
+            "superficie": "と",
+            "entryId": "p_to"
+          },
+          {
+            "superficie": "景色",
+            "entryId": "v_keshiki"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "刺した",
+            "entryId": "v_sasu",
+            "kanaOverride": "さした",
+            "romajiOverride": "sashita",
+            "nota": "Ta-form. It indicates the past tense of the verb."
+          }
+        ]
+      },
+      {
+        "id": "tg-7",
+        "traducao": "I can't step out of this forest that I've built for myself",
+        "tokens": [
+          {
+            "superficie": "自分",
+            "entryId": "v_jibun"
+          },
+          {
+            "superficie": "で",
+            "entryId": "p_de"
+          },
+          {
+            "superficie": "築いた",
+            "entryId": "v_kizuku",
+            "kanaOverride": "きずいた",
+            "romajiOverride": "kizuita",
+            "nota": "Ta-form. It indicates the past tense of the verb."
+          },
+          {
+            "superficie": "森",
+            "entryId": "v_mori"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "外",
+            "entryId": "v_soto"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "踏み出せず",
+            "entryId": "v_fumidasu",
+            "kanaOverride": "ふみだせず",
+            "romajiOverride": "fumidasezu",
+            "nota": "Se zu form. Potential and negative form of the verb"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
           }
         ]
       }

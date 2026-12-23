@@ -45,6 +45,88 @@ export interface PlacementState {
   history: PlacementAttempt[];
 }
 
+export type LessonModuleId = 'basica' | 'essencial' | 'especial' | 'avancada';
+
+export interface LessonVocabItem {
+  jp: string;
+  kana: string;
+  romaji: string;
+  meaning: string;
+}
+
+export interface LessonExample {
+  jp: string;
+  romaji: string;
+  traducao: string;
+}
+
+export interface LessonSection {
+  subtitulo: string;
+  conteudo: string;
+  destaques?: string[];
+  tabela?: {
+    colunas: string[];
+    linhas: string[][];
+  };
+  exemplos?: LessonExample[];
+}
+
+export type LessonExercise =
+  | {
+      type: 'multiple-choice';
+      prompt: string;
+      sentenceJp?: string;
+      options: string[];
+      correctIndex: number;
+      explanation: string;
+    }
+  | {
+      type: 'fill-blank';
+      prompt: string;
+      before: string;
+      after: string;
+      options: string[];
+      correctAnswer: string;
+      explanation: string;
+    }
+  | {
+      type: 'conjugation';
+      prompt: string;
+      baseWord: string;
+      reading: string;
+      acceptedAnswers: string[];
+      explanation: string;
+    }
+  | {
+      type: 'sentence-build';
+      prompt: string;
+      pieces: string[];
+      correctOrder: string[];
+      explanation: string;
+    };
+
+export interface GrammarLesson {
+  id: string;
+  moduleId: LessonModuleId;
+  taeKimRef?: string;
+  order: number;
+  title: string;
+  subtitle: string;
+  estimatedMinutes: number;
+  relatedEntryIds?: string[];
+  vocabPreview?: LessonVocabItem[];
+  secoes: LessonSection[];
+  dicaFinal?: string;
+  exercises: LessonExercise[];
+}
+
+export interface LessonProgress {
+  completed: boolean;
+  bestScore: number; // 0 a 100
+  attempts: number;
+  completedAt?: string;
+}
+
 export interface LexiconEntry {
   id: string;
   tipo: LexiconType;
@@ -77,6 +159,7 @@ export interface Song {
   id: string;
   titulo: string;
   artista: string;
+  cantores?: string[];
   bannerUrl: string;
   youtubeId: string;
   linhas: LyricLine[];
@@ -113,6 +196,7 @@ export interface UserState {
   notasSimulados: Record<string, QuizScore>;
   srs: Record<string, SrsItem>;
   placement?: PlacementState;
+  lessonsProgress?: Record<string, LessonProgress>;
 }
 
 export interface EnrichedSong extends Song {
@@ -130,6 +214,11 @@ export interface ArtistSummary {
   bannerUrl: string;
 }
 
+export interface AvatarConfig {
+  cantores?: Record<string, string>;
+  produtores?: Record<string, string>;
+}
+
 export interface CatalogData {
   songs: EnrichedSong[];
   songsById: Record<string, EnrichedSong>;
@@ -137,5 +226,9 @@ export interface CatalogData {
   lexicon: Record<string, LexiconEntry>;
   termUsage: Record<string, TermUsage>;
   artists: ArtistSummary[];
+  singers: ArtistSummary[];
+  lessons: GrammarLesson[];
+  lessonsById: Record<string, GrammarLesson>;
+  lessonsByModule: Record<LessonModuleId, GrammarLesson[]>;
   totalSongs: number;
 }

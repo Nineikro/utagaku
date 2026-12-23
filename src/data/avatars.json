@@ -1,0 +1,17 @@
+{
+  "cantores": {
+    "Hatsune Miku": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh1ObVX8Mdbyf2KlPjwezI4STqMuYsaS41jWreY9gG9g&s=10",
+    "flower": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ii20gz_8j2tB9o1SyzaJfHGT2rxvA5rQsLVjIju0jw&s=10",
+    "Kasane Teto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7kcjdZ1VPZ-v0An3CUttkOnnLSfRp8uY-Ws0QNUS8mg&s=10",
+    "Kagamine Rin": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHUS2qsRzQr0nJ-aFTsNXDiW26iD_kSTDQmitjRTwcyA&s=10"
+  },
+  "produtores": {
+    "wowaka": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfBbK18Aa6hOxkYK6hYeSSVQIHMgwMblCF-Fof3ZlyA&s=10",
+    "kz(livetune)": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuk5xYjOYa1GiQxYmgZxbO9-TIYYHcaMUFInEeH--n4g&s=10",
+    "ryo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnqtk6lDVTHV-JX5rl4bY4SmyCqrtjRfZpLdobsr-6gw&s=10",
+    "balloon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMlsszhU0V8bRblwtANsZd8uwnRH-3DZjzcwK7rwHtUA&s=10",
+    "teniwoha": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy1ca8IBZQZC7iR7OQ2wvExhrBm2DJDwra-yr1w4ImhA&s=10",
+    "Hiiragi Magnetite": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFT3v7_WttWmmQw5DVCyDwpHgQI91DmQBX89lUJAh8uQ&s=10",
+    "Yuuyu": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHtg8bbJSKfeWNOj7x_zMG7pGYzMZv_2h1XvP-QLaseg&s=10"
+  }
+}

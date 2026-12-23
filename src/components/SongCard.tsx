@@ -18,6 +18,10 @@ export function SongCard({
   extraTag,
 }: SongCardProps) {
   const levelStyle = JLPT_STYLES[song.stats.nivel];
+  const subtitle =
+    song.cantores && song.cantores.length > 0
+      ? `${song.artista} • ${song.cantores.join(', ')}`
+      : song.artista;
 
   return (
     <div
@@ -74,8 +78,8 @@ export function SongCard({
           <h3 className="truncate text-sm font-bold text-zinc-100">
             {song.titulo}
           </h3>
-          <p className="mt-0.5 truncate text-xs text-zinc-400">
-            {song.artista}
+          <p className="mt-0.5 truncate text-xs text-zinc-400" title={subtitle}>
+            {subtitle}
           </p>
         </div>
 

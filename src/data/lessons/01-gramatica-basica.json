@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "tk_01_estado_de_ser",
+    "moduleId": "basica",
+    "taeKimRef": "3.2",
+    "order": 1,
+    "title": "Estado de Ser (だ・じゃない・だった)",
+    "subtitle": "Como declarar o que algo é, não é, era ou não era — sem usar o verbo 'ser'",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "g_da",
+      "g_janai",
+      "v_nai"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "人",
+        "kana": "ひと",
+        "romaji": "hito",
+        "meaning": "pessoa"
+      },
+      {
+        "jp": "学生",
+        "kana": "がくせい",
+        "romaji": "gakusei",
+        "meaning": "estudante"
+      },
+      {
+        "jp": "友達",
+        "kana": "ともだち",
+        "romaji": "tomodachi",
+        "meaning": "amigo(a)"
+      },
+      {
+        "jp": "元気",
+        "kana": "げんき",
+        "romaji": "genki",
+        "meaning": "saudável; animado; bem"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Declarar algo com 「だ」 (e quando ele some)",
+        "conteudo": "Em japonês não existe um verbo 'ser' igual ao português. Para declarar que algo é alguma coisa, você gruda 「だ」 depois de um substantivo ou adjetivo-na (nunca em adjetivos-i ou verbos).",
+        "destaques": [
+          "「だ」 é declarativo e firme (soando mais direto ou enfático): 人だ (é uma pessoa), 学生だ (é estudante).",
+          "Na fala casual, o estado de ser pode ficar implícito sem 「だ」 — por exemplo: A: 元気？ (Tudo bem?) / B: 元気。(Tudo bem.).",
+          "Mesmo podendo omitir na conversa solta, 「だ」 continua obrigatório dentro de várias estruturas gramaticais que veremos adiante."
+        ]
+      },
+      {
+        "subtitulo": "Negativo, passado e passado negativo",
+        "conteudo": "Em vez de adicionar palavras separadas, o japonês conjuga o próprio final do estado de ser para indicar negativo e passado:",
+        "tabela": {
+          "colunas": [
+            "Tempo",
+            "Positivo",
+            "Negativo"
+          ],
+          "linhas": [
+            [
+              "Não-passado",
+              "学生(だ) — é estudante",
+              "学生じゃない — não é estudante"
+            ],
+            [
+              "Passado",
+              "学生だった — era estudante",
+              "学生じゃなかった — não era estudante"
+            ]
+          ]
+        },
+        "destaques": [
+          "Negativo: grude 「じゃない」 no substantivo ou adjetivo-na (友達じゃない = não é amigo).",
+          "Passado: grude 「だった」 (学生だった = era estudante).",
+          "Passado negativo: troque o 「い」 final de 「じゃない」 por 「かった」 → 「じゃなかった」 (元気じゃなかった = não estava bem)."
+        ],
+        "exemplos": [
+          {
+            "jp": "学生だ。",
+            "romaji": "Gakusei da.",
+            "traducao": "É estudante."
+          },
+          {
+            "jp": "ミュータントじゃない。",
+            "romaji": "Myuutanto janai.",
+            "traducao": "Não é um mutante. (Villain)"
+          },
+          {
+            "jp": "友達だった。",
+            "romaji": "Tomodachi datta.",
+            "traducao": "Era amigo(a)."
+          },
+          {
+            "jp": "元気じゃなかった。",
+            "romaji": "Genki janakatta.",
+            "traducao": "Não estava bem."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Repare que o padrão 「い → かった」 de 「じゃない → じゃなかった」 vai reaparecer em praticamente todos os negativos e adjetivos-i da língua.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase significa 'Não era estudante' em japonês casual?",
+        "options": [
+          "学生じゃない",
+          "学生だった",
+          "学生じゃなかった",
+          "学生だかった"
+        ],
+        "correctIndex": 2,
+        "explanation": "Para o passado negativo, pegamos 「じゃない」 e trocamos o 「い」 final por 「かった」 → 「学生じゃなかった」."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer: 'Não é um mutante' (verso de Villain):",
+        "before": "ミュータント",
+        "after": "。",
+        "options": [
+          "だ",
+          "じゃない",
+          "だった",
+          "じゃなかった"
+        ],
+        "correctAnswer": "じゃない",
+        "explanation": "Para negar um substantivo no presente/não-passado casual, anexamos 「じゃない」."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「友達」 (ともだち — amigo) para o passado positivo ('era amigo'):",
+        "baseWord": "友達",
+        "reading": "ともだち",
+        "acceptedAnswers": [
+          "友達だった",
+          "ともだちだった"
+        ],
+        "explanation": "Basta anexar 「だった」 ao substantivo: 友達 + だった = 友達だった."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Na conversa casual entre amigos, por que alguém pode responder apenas 「元気。」 em vez de 「元気だ。」?",
+        "options": [
+          "Porque 「元気」 é um verbo e não aceita 「だ」",
+          "Porque o estado de ser pode ficar implícito sem 「だ」, soando menos seco/enfático",
+          "Porque 「だ」 só pode ser usado no passado",
+          "Porque 「元気」 só existe na forma negativa"
+        ],
+        "correctIndex": 1,
+        "explanation": "O 「だ」 dá um tom declarativo mais firme; sem ele, o estado de ser fica implícito e a frase soa mais suave."
+      }
+    ]
+  },
+  {
+    "id": "tk_02_particulas_wa_mo_ga",
+    "moduleId": "basica",
+    "taeKimRef": "3.3",
+    "order": 2,
+    "title": "Partículas Centrais: は, も e が",
+    "subtitle": "Definindo sobre o que você fala (tópico), inclusão ('também') e identificação exata",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "p_wa",
+      "p_mo",
+      "p_ga",
+      "v_watashi",
+      "v_dare",
+      "v_kyou"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "試験",
+        "kana": "しけん",
+        "romaji": "shiken",
+        "meaning": "prova; exame"
+      },
+      {
+        "jp": "明日",
+        "kana": "あした",
+        "romaji": "ashita",
+        "meaning": "amanhã"
+      },
+      {
+        "jp": "今日",
+        "kana": "きょう",
+        "romaji": "kyou",
+        "meaning": "hoje"
+      },
+      {
+        "jp": "誰",
+        "kana": "だれ",
+        "romaji": "dare",
+        "meaning": "quem"
+      },
+      {
+        "jp": "うん / ううん",
+        "kana": "うん / ううん",
+        "romaji": "un / uun",
+        "meaning": "sim / não (casual)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Partícula de tópico 「は」 (lida como 'wa')",
+        "conteudo": "Partículas são caracteres de hiragana colados DEPOIS de uma palavra para marcar o papel dela na frase. 「は」 (pronunciada 'wa' quando é partícula) define o tópico — literalmente 'quanto a...' ou 'falando sobre...'.",
+        "destaques": [
+          "Depois que o tópico é estabelecido, não precisa repeti-lo: A: アリスは学生？ / B: うん、学生。",
+          "O tópico pode ser bem abrangente e depender do contexto: 今日は試験だ。ジョンは明日。(Hoje é a prova. Quanto ao John, [a prova dele] é amanhã.)"
+        ]
+      },
+      {
+        "subtitulo": "Partícula inclusiva 「も」 ('também')",
+        "conteudo": "「も」 funciona como o 「は」, mas inclui um novo elemento no que acabou de ser dito — equivalendo a 'também'. Ela substitui o 「は」 (nunca use 「はも」).",
+        "destaques": [
+          "A inclusão precisa manter o mesmo sentido (positivo com positivo, negativo com negativo): うん、トムも学生 (Sim, e o Tom também é estudante) / ううん、トムも学生じゃない (Não, e o Tom também não é).",
+          "Se for quebrar a inclusão e contrastar, volte para 「は」: うん、でもトムは学生じゃない (Sim, mas o Tom não é estudante)."
+        ]
+      },
+      {
+        "subtitulo": "Partícula identificadora 「が」",
+        "conteudo": "Tae Kim chama 「が」 de partícula identificadora: ela aponta exatamente QUEM ou O QUÊ preenche uma lacuna desconhecida (como responder a uma pergunta silenciosa).",
+        "tabela": {
+          "colunas": [
+            "Frase",
+            "Foco real em japonês"
+          ],
+          "linhas": [
+            [
+              "私は学生。",
+              "Quanto a mim, sou estudante. (fala sobre mim)"
+            ],
+            [
+              "私が学生。",
+              "EU sou o(a) estudante. (identifica quem é o estudante)"
+            ]
+          ]
+        },
+        "destaques": [
+          "Com palavras interrogativas como 「誰」(quem), use 「が」 para identificar: 誰が学生？ (Quem é o estudante?) — nunca 「誰は学生？」."
+        ],
+        "exemplos": [
+          {
+            "jp": "今日は試験だ。",
+            "romaji": "Kyou wa shiken da.",
+            "traducao": "Hoje é a prova."
+          },
+          {
+            "jp": "トムも学生じゃない。",
+            "romaji": "Tomu mo gakusei janai.",
+            "traducao": "O Tom também não é estudante."
+          },
+          {
+            "jp": "誰が学生？ — ジョンが学生。",
+            "romaji": "Dare ga gakusei? — Jon ga gakusei.",
+            "traducao": "Quem é o estudante? — O John é o estudante."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Macete do Tae Kim: traduza mentalmente 「は」 como 'quanto a...' e 「が」 como 'é o(a) que...'. Isso elimina quase toda a confusão entre os dois.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Você quer perguntar 'Quem é o estudante?' (identificando quem entre várias pessoas):",
+        "before": "誰",
+        "after": "学生？",
+        "options": [
+          "は",
+          "も",
+          "が",
+          "だ"
+        ],
+        "correctAnswer": "が",
+        "explanation": "Palavras interrogativas como 「誰」 não podem ser tópico com 「は」; usamos 「が」 para identificar quem é."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "A: アリスは学生？ / B: ううん、トム___学生じゃない。(Não, e o Tom também não é estudante.)",
+        "before": "トム",
+        "after": "学生じゃない。",
+        "options": [
+          "は",
+          "も",
+          "が",
+          "の"
+        ],
+        "correctAnswer": "も",
+        "explanation": "Como ambos não são estudantes (inclusão consistente), usamos a partícula inclusiva 「も」."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase faz sentido para contrastar: 'Sim [sou estudante], MAS o Tom não é estudante'?",
+        "options": [
+          "うん、でもトムも学生じゃない。",
+          "うん、でもトムは学生じゃない。",
+          "うん、でもトムはも学生じゃない。",
+          "うん、でも誰は学生じゃない。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quando há contraste (um é, outro não é), não cabe inclusão com 「も」 — voltamos para o tópico 「は」."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte a frase: 'Quanto a hoje, é a prova.'",
+        "pieces": [
+          "試験",
+          "今日",
+          "だ",
+          "は"
+        ],
+        "correctOrder": [
+          "今日",
+          "は",
+          "試験",
+          "だ"
+        ],
+        "explanation": "Em japonês, a partícula vem sempre depois da palavra que marca (今日は) e a declaração fecha a frase (試験だ)."
+      }
+    ]
+  },
+  {
+    "id": "tk_03_adjetivos",
+    "moduleId": "basica",
+    "taeKimRef": "3.4",
+    "order": 3,
+    "title": "Adjetivos: Tipo -na, Tipo -i e a Exceção いい",
+    "subtitle": "Como descrever substantivos e conjugar adjetivos no negativo e no passado",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "v_shizuka",
+      "v_iya",
+      "v_kawaii",
+      "v_warui",
+      "v_yoi",
+      "v_aoi",
+      "v_fukai"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "静か",
+        "kana": "しずか",
+        "romaji": "shizuka",
+        "meaning": "quieto; silencioso (na-adj)"
+      },
+      {
+        "jp": "好き",
+        "kana": "すき",
+        "romaji": "suki",
+        "meaning": "gostável; gostar de (na-adj)"
+      },
+      {
+        "jp": "きれい",
+        "kana": "きれい",
+        "romaji": "kirei",
+        "meaning": "bonito; limpo (na-adj!)"
+      },
+      {
+        "jp": "高い",
+        "kana": "たかい",
+        "romaji": "takai",
+        "meaning": "alto; caro (i-adj)"
+      },
+      {
+        "jp": "いい / 良い",
+        "kana": "いい / よい",
+        "romaji": "ii / yoi",
+        "meaning": "bom (i-adj irregular)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Adjetivos-na (funcionam como substantivos)",
+        "conteudo": "Adjetivos-na conjugam exatamente igual aos substantivos (だ, じゃない, だった, じゃなかった). A diferença principal é que, para modificar um substantivo logo à frente no presente positivo, você precisa encaixar 「な」 entre eles.",
+        "destaques": [
+          "Modificando substantivo: 静かな人 (pessoa quieta), きれいな人 (pessoa bonita).",
+          "Conjugações também modificam substantivos direto (sem 「な」): 魚が好きじゃない人 (pessoa que não gosta de peixe).",
+          "Cuidado com pegadinhas que terminam em 「い」 mas são adjetivos-na: 「きれい」(綺麗) e 「嫌い」(detestar)."
+        ]
+      },
+      {
+        "subtitulo": "Adjetivos-i (nunca levam 「だ」!)",
+        "conteudo": "Todo adjetivo-i termina no hiragana 「い」 e se liga direto ao substantivo, sem 「な」 (高いビル = prédio alto). Regra de ouro: NUNCA grude 「だ」 em um adjetivo-i.",
+        "tabela": {
+          "colunas": [
+            "Tempo",
+            "Positivo",
+            "Negativo"
+          ],
+          "linhas": [
+            [
+              "Não-passado",
+              "高い (alto)",
+              "高くない (troca い → くない)"
+            ],
+            [
+              "Passado",
+              "高かった (troca い → かった)",
+              "高くなかった (troca い de くない → かった)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "A exceção irritante: 「いい」 (e 「かっこいい」)",
+        "conteudo": "A palavra 「いい」 (bom) veio originalmente de 「よい」(良い). Por isso, todas as conjugações dela — e de 「かっこいい」 (legal/bonito) — são feitas a partir de 「よい」:",
+        "tabela": {
+          "colunas": [
+            "Tempo",
+            "Positivo",
+            "Negativo"
+          ],
+          "linhas": [
+            [
+              "Não-passado",
+              "いい / 良い",
+              "よくない (nunca いくない!)"
+            ],
+            [
+              "Passado",
+              "よかった",
+              "よくなかった"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "静かな方へ",
+            "romaji": "Shizuka na hou e",
+            "traducao": "Para o lado silencioso. (Charles)"
+          },
+          {
+            "jp": "悪くない。",
+            "romaji": "Warukunai.",
+            "traducao": "Não é ruim / não está errado. (Tetoris)"
+          },
+          {
+            "jp": "彼はかっこよかった！",
+            "romaji": "Kare wa kakkoyokatta!",
+            "traducao": "Ele estava muito legal!"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde esta regra para nunca errar: adjetivo-na usa 「な」 antes de substantivo e conjuga como substantivo; adjetivo-i nunca leva 「だ」 e troca o 「い」 final por 「くない / かった」.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'lado silencioso' (trecho de Charles):",
+        "before": "静か",
+        "after": "方",
+        "options": [
+          "な",
+          "の",
+          "だ",
+          "い"
+        ],
+        "correctAnswer": "な",
+        "explanation": "「静か」 é um adjetivo-na, portanto precisa de 「な」 para modificar o substantivo 「方」."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o adjetivo-i 「悪い」 (わるい — ruim) para o negativo ('não é ruim', como em Tetoris):",
+        "baseWord": "悪い",
+        "reading": "わるい",
+        "acceptedAnswers": [
+          "悪くない",
+          "わるくない"
+        ],
+        "explanation": "Em adjetivos-i, tiramos o 「い」 final e adicionamos 「くない」: 悪い → 悪くない."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「いい」 (bom) para o passado negativo ('não foi bom'):",
+        "baseWord": "いい",
+        "reading": "いい",
+        "acceptedAnswers": [
+          "よくなかった",
+          "良くなかった"
+        ],
+        "explanation": "「いい」 sempre conjuga a partir de 「よい」: よい → よくない → よくなかった."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual destas frases está gramaticalmente ERRADA em japonês?",
+        "options": [
+          "きれいな人",
+          "高いビル",
+          "かわいいだ。",
+          "静かだった。"
+        ],
+        "correctIndex": 2,
+        "explanation": "「かわいい」 é um adjetivo-i e NUNCA pode receber a cópula declarativa 「だ」."
+      }
+    ]
+  },
+  {
+    "id": "tk_04_verbos_base",
+    "moduleId": "basica",
+    "taeKimRef": "3.5",
+    "order": 4,
+    "title": "Base dos Verbos: Ichidan, Godan e Exceções",
+    "subtitle": "Como classificar qualquer verbo japonês para saber conjugá-lo sem decorar",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "v_taberu",
+      "v_miru",
+      "v_wakaru",
+      "v_suru",
+      "v_iru",
+      "v_aru",
+      "v_shiru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "食べる",
+        "kana": "たべる",
+        "romaji": "taberu",
+        "meaning": "comer (Ichidan / ru-verb)"
+      },
+      {
+        "jp": "見る",
+        "kana": "みる",
+        "romaji": "miru",
+        "meaning": "ver (Ichidan / ru-verb)"
+      },
+      {
+        "jp": "分かる",
+        "kana": "わかる",
+        "romaji": "wakaru",
+        "meaning": "entender (Godan / u-verb)"
+      },
+      {
+        "jp": "知る",
+        "kana": "しる",
+        "romaji": "shiru",
+        "meaning": "saber (Godan disfarçado!)"
+      },
+      {
+        "jp": "する / 来る",
+        "kana": "する / くる",
+        "romaji": "suru / kuru",
+        "meaning": "fazer / vir (irregulares)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Uma frase completa só precisa de um verbo",
+        "conteudo": "Em japonês, verbos sempre fecham a oração. E diferente do português ou inglês, um verbo sozinho já forma uma frase gramaticalmente completa — o sujeito fica subentendido pelo contexto (ex.: 「食べる。」 pode ser 'eu como', 'ela come', 'nós vamos comer').",
+        "destaques": [
+          "Todos os verbos na forma de dicionário terminam em uma sílaba com som de vogal -u."
+        ]
+      },
+      {
+        "subtitulo": "Os 3 grupos (ru-verbs, u-verbs e 2 exceções)",
+        "conteudo": "Tae Kim chama Ichidan de 'ru-verbs' e Godan de 'u-verbs'. A regra de classificação é direta:",
+        "tabela": {
+          "colunas": [
+            "Grupo",
+            "Como identificar",
+            "Exemplos"
+          ],
+          "linhas": [
+            [
+              "Ichidan (ru-verb)",
+              "Termina em -iru ou -eru (maioria)",
+              "食べる, 見る, 寝る, 教える, いる"
+            ],
+            [
+              "Godan (u-verb)",
+              "Não termina em る, OU termina em -aru/-uru/-oru",
+              "話す, 聞く, 飲む, 買う, 分かる, ある"
+            ],
+            [
+              "Irregulares",
+              "Apenas DOIS verbos na língua toda",
+              "する (fazer), 来る (くる — vir)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Atenção aos Godan disfarçados (-iru/-eru)",
+        "conteudo": "Alguns verbos muito comuns terminam em -iru ou -eru, mas na verdade são Godan (u-verbs). Vale guardar os mais frequentes desde já:",
+        "destaques": [
+          "Básicos essenciais: 帰る (voltar pra casa), 走る (correr), 知る (saber), 入る (entrar), 切る (cortar), 要る (precisar), しゃべる (conversar), 減る (diminuir).",
+          "Dica prática: quando 「いる」 significa 'existir (seres vivos)' é Ichidan; quando é 「要る」 ('precisar') é Godan."
+        ],
+        "exemplos": [
+          {
+            "jp": "アリスは食べる。",
+            "romaji": "Arisu wa taberu.",
+            "traducao": "Alice come / vai comer."
+          },
+          {
+            "jp": "お金がある。",
+            "romaji": "Okane ga aru.",
+            "traducao": "Há dinheiro. (inanimado → ある)"
+          },
+          {
+            "jp": "猫はいる。",
+            "romaji": "Neko wa iru.",
+            "traducao": "O gato está aqui / existe. (animado → いる)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "No UtaGaku, cada verbo no dicionário já mostra 'verbo ichidan' ou 'verbo godan' na classe — sempre dê uma olhada nisso quando encontrar um verbo terminado em -iru/-eru.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Por que 「分かる」(わかる — entender) é garantidamente um verbo Godan (u-verb)?",
+        "options": [
+          "Porque tem kanji",
+          "Porque a sílaba antes de る é 「か」 (som de -a, não -i/-e)",
+          "Porque termina em る",
+          "Porque é um dos verbos irregulares"
+        ],
+        "correctIndex": 1,
+        "explanation": "Verbos terminados em -aru, -uru ou -oru são SEMPRE Godan (u-verbs). Apenas finais -iru e -eru podem ser Ichidan."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual destes verbos terminados em -iru/-eru é um Godan 'disfarçado'?",
+        "options": [
+          "食べる (たべる)",
+          "見る (みる)",
+          "知る (しる)",
+          "教える (おしえる)"
+        ],
+        "correctIndex": 2,
+        "explanation": "「知る」(saber) é um dos Godan disfarçados mais famosos (junto com 帰る, 走る, 入る e 切る)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Quais são os únicos dois verbos irregulares principais da língua japonesa?",
+        "options": [
+          "ある e いる",
+          "する e 来る (くる)",
+          "見る e 食べる",
+          "行く e 帰る"
+        ],
+        "correctIndex": 1,
+        "explanation": "Os únicos dois verbos irregulares são 「する」(fazer) e 「来る」(vir)."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Escolha o verbo de existência correto para 'Há dinheiro' (objeto inanimado):",
+        "before": "お金が",
+        "after": "。",
+        "options": [
+          "いる",
+          "ある",
+          "する",
+          "見る"
+        ],
+        "correctAnswer": "ある",
+        "explanation": "「ある」 é usado para existência de objetos inanimados e conceitos abstratos; 「いる」 é para pessoas e animais."
+      }
+    ]
+  },
+  {
+    "id": "tk_05_verbos_negativo",
+    "moduleId": "basica",
+    "taeKimRef": "3.6",
+    "order": 5,
+    "title": "Verbos no Negativo (Forma -nai)",
+    "subtitle": "Como dizer que uma ação não acontece — e as 3 exceções que salvam vidas",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "v_todoku",
+      "v_mieru",
+      "v_wasureru",
+      "v_aru",
+      "v_iru",
+      "v_nai",
+      "v_suru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "届く",
+        "kana": "とどく",
+        "romaji": "todoku",
+        "meaning": "alcançar (Godan)"
+      },
+      {
+        "jp": "忘れる",
+        "kana": "わすれる",
+        "romaji": "wasureru",
+        "meaning": "esquecer (Ichidan)"
+      },
+      {
+        "jp": "買う",
+        "kana": "かう",
+        "romaji": "kau",
+        "meaning": "comprar (Godan em う)"
+      },
+      {
+        "jp": "待つ",
+        "kana": "まつ",
+        "romaji": "matsu",
+        "meaning": "esperar (Godan em つ)"
+      },
+      {
+        "jp": "ある / いる",
+        "kana": "ある / いる",
+        "romaji": "aru / iru",
+        "meaning": "existir (inanimado / animado)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Regras de conjugação para o negativo (〜ない)",
+        "conteudo": "Para negar um verbo na forma simples, o final muda conforme o grupo do verbo:",
+        "destaques": [
+          "Ichidan (ru-verb): arranque o 「る」 e cole 「ない」 → 食べる → 食べない / 忘れる → 忘れない.",
+          "Godan (u-verb): troque a vogal final de -u para -a e cole 「ない」 → 届く(ku) → 届かない(ka) / 待つ(tsu) → 待たない(ta).",
+          "Pegadinha dos Godan terminados em 「う」: em vez de virar 「あ」, o 「う」 vira 「わ」 → 買う → 買わない / 言う → 言わない."
+        ]
+      },
+      {
+        "subtitulo": "As 3 exceções obrigatórias",
+        "conteudo": "Além dos dois irregulares de sempre, o verbo 「ある」 (existir inanimado) tem um negativo especial — ele vira simplesmente 「ない」:",
+        "tabela": {
+          "colunas": [
+            "Verbo",
+            "Forma negativa",
+            "Observação"
+          ],
+          "linhas": [
+            [
+              "する (fazer)",
+              "しない",
+              "Irregular"
+            ],
+            [
+              "来る (くる — vir)",
+              "こない (来ない)",
+              "Irregular (leitura muda para ko-)"
+            ],
+            [
+              "ある (existir — coisas)",
+              "ない",
+              "Nunca diga あらない!"
+            ],
+            [
+              "いる (existir — seres)",
+              "いない",
+              "Ichidan normal (tira る + ない)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "届かない夢。",
+            "romaji": "Todokanai yume.",
+            "traducao": "Sonhos que não alcançam. (Rolling Girl)"
+          },
+          {
+            "jp": "先は見えない。",
+            "romaji": "Saki wa mienai.",
+            "traducao": "Não dá para ver o que está à frente. (Rolling Girl)"
+          },
+          {
+            "jp": "誰もいない。",
+            "romaji": "Dare mo inai.",
+            "traducao": "Não há ninguém. (Charles)"
+          },
+          {
+            "jp": "お金がない。",
+            "romaji": "Okane ga nai.",
+            "traducao": "Não há dinheiro."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde o trio de ouro do negativo: 「う → わない」, 「ある → ない」 e 「来る → こない」. O resto segue a tabela sem nenhuma surpresa.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「届く」 (とどく — alcançar) para o negativo:",
+        "baseWord": "届く",
+        "reading": "とどく",
+        "acceptedAnswers": [
+          "届かない",
+          "とどかない"
+        ],
+        "explanation": "Godan terminado em く troca ku → ka e adiciona ない: 届く → 届かない."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「買う」 (かう — comprar) para o negativo (cuidado com o final う!):",
+        "baseWord": "買う",
+        "reading": "かう",
+        "acceptedAnswers": [
+          "買わない",
+          "かわない"
+        ],
+        "explanation": "Verbos Godan terminados em 「う」 trocam 「う」 por 「わ」 (não 「あ」) antes de 「ない」 → 買わない."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Ichidan 「忘れる」 (わすれる — esquecer) para o negativo:",
+        "baseWord": "忘れる",
+        "reading": "わすれる",
+        "acceptedAnswers": [
+          "忘れない",
+          "わすれない"
+        ],
+        "explanation": "Em verbos Ichidan, basta remover 「る」 e adicionar 「ない」 → 忘れない."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é o negativo correto de 「ある」 ('existir' para objetos inanimados)?",
+        "options": [
+          "あらない",
+          "あわない",
+          "ない",
+          "いない"
+        ],
+        "correctIndex": 2,
+        "explanation": "「ある」 é exceção no negativo e vira simplesmente 「ない」 (ex.: 問題ない = não há problema)."
+      }
+    ]
+  },
+  {
+    "id": "tk_06_passado_verbos",
+    "moduleId": "basica",
+    "taeKimRef": "3.7",
+    "order": 6,
+    "title": "Passado e Passado Negativo (-ta / -nakatta)",
+    "subtitle": "A única tabela que você precisa memorizar nos verbos japoneses — e que destrava também a forma -te",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "v_suteru",
+      "v_iu",
+      "v_kesu",
+      "v_aruku",
+      "v_kuchizusamu",
+      "v_tsubuyaku",
+      "v_suru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "捨てる",
+        "kana": "すてる",
+        "romaji": "suteru",
+        "meaning": "jogar fora (Ichidan)"
+      },
+      {
+        "jp": "消す",
+        "kana": "けす",
+        "romaji": "kesu",
+        "meaning": "apagar (Godan em す)"
+      },
+      {
+        "jp": "歩く",
+        "kana": "あるく",
+        "romaji": "aruku",
+        "meaning": "andar (Godan em く)"
+      },
+      {
+        "jp": "口ずさむ",
+        "kana": "くちずさむ",
+        "romaji": "kuchizusamu",
+        "meaning": "cantarolar (Godan em む)"
+      },
+      {
+        "jp": "行く",
+        "kana": "いく",
+        "romaji": "iku",
+        "meaning": "ir (exceção no passado!)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Passado nos Ichidan (fácil) vs. Godan (a tabela-chave)",
+        "conteudo": "Tae Kim avisa: esta é a regra mais chatinha do japonês inteiro — mas depois que ela entra na cabeça, todas as outras conjugações (inclusive a forma -te e o condicional -tara) ficam automáticas.",
+        "destaques": [
+          "Ichidan (ru-verb): tira 「る」 e coloca 「た」 → 食べる → 食べた / 捨てる → 捨てた / 見る → 見た."
+        ],
+        "tabela": {
+          "colunas": [
+            "Final do Godan",
+            "Vira...",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "う・つ・る",
+              "った",
+              "言う → 言った / 持つ → 持った / 切る → 切った"
+            ],
+            [
+              "む・ぶ・ぬ",
+              "んだ",
+              "飲む → 飲んだ / 遊ぶ → 遊んだ / 死ぬ → 死んだ"
+            ],
+            [
+              "く",
+              "いた",
+              "歩く → 歩いた / 呟く → 呟いた (exceção: 行く → 行った!)"
+            ],
+            [
+              "ぐ",
+              "いだ",
+              "泳ぐ → 泳いだ / 繋ぐ → 繋いだ"
+            ],
+            [
+              "す",
+              "した",
+              "消す → 消した / 話す → 話した"
+            ],
+            [
+              "Irregulares",
+              "especial",
+              "する → した / 来る(くる) → きた(来た)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Passado negativo (mesma regra para TODOS os verbos!)",
+        "conteudo": "Como todo verbo negativo termina em 「ない」, basta fazer exatamente o que você já sabe nos adjetivos-i: trocar o 「い」 final por 「かった」.",
+        "destaques": [
+          "捨てる → 捨てない → 捨てなかった (não joguei fora).",
+          "行く → 行かない → 行かなかった (não fui).",
+          "ある → ない → なかった (não havia)."
+        ],
+        "exemplos": [
+          {
+            "jp": "レイアウトを消した。",
+            "romaji": "Reiauto wo keshita.",
+            "traducao": "Apaguei o layout. (Tell Your World)"
+          },
+          {
+            "jp": "ふと口ずさんだ。",
+            "romaji": "Futo kuchizusanda.",
+            "traducao": "Cantarolei de repente. (Tell Your World)"
+          },
+          {
+            "jp": "「問題ない。」と呟いた。",
+            "romaji": "\"Mondai nai.\" to tsubuyaita.",
+            "traducao": "Murmurou 'sem problemas'. (Rolling Girl)"
+          },
+          {
+            "jp": "お金がなかった。",
+            "romaji": "Okane ga nakatta.",
+            "traducao": "Não havia dinheiro."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde a única pegadinha do passado nos verbos em 「く」: todo verbo em く vira いた (書→書いた, 歩→歩いた), MENOS 「行く」 (ir), que vira 「行った」(いった).",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「消す」 (けす — apagar) para o passado:",
+        "baseWord": "消す",
+        "reading": "けす",
+        "acceptedAnswers": [
+          "消した",
+          "けした"
+        ],
+        "explanation": "Verbos Godan terminados em 「す」 viram 「した」: 消す → 消した."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「飲む」 (のむ — beber) para o passado:",
+        "baseWord": "飲む",
+        "reading": "のむ",
+        "acceptedAnswers": [
+          "飲んだ",
+          "のんだ"
+        ],
+        "explanation": "Verbos Godan terminados em 「む・ぶ・ぬ」 viram 「んだ」: 飲む → 飲んだ."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é o passado correto da exceção 「行く」 (いく — ir)?",
+        "options": [
+          "行いた (いいた)",
+          "行った (いった)",
+          "行んだ (いんだ)",
+          "行した (いした)"
+        ],
+        "correctIndex": 1,
+        "explanation": "「行く」 é a única exceção entre os verbos terminados em く: em vez de いいた, vira 行った (いった)."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「食べる」 (たべる — comer) para o passado NEGATIVO ('não comeu'):",
+        "baseWord": "食べる",
+        "reading": "たべる",
+        "acceptedAnswers": [
+          "食べなかった",
+          "たべなかった"
+        ],
+        "explanation": "Primeiro negativo (食べない), depois troque 「い」 por 「かった」 → 食べなかった."
+      }
+    ]
+  },
+  {
+    "id": "tk_07_particulas_verbais",
+    "moduleId": "basica",
+    "taeKimRef": "3.8",
+    "order": 7,
+    "title": "Partículas Verbais: を, に, へ e で",
+    "subtitle": "Objeto direto, alvo/destino, direção e o local ou meio onde a ação acontece",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "p_wo",
+      "p_ni",
+      "p_e",
+      "p_de",
+      "p_kara",
+      "p_made",
+      "v_aruku",
+      "v_machi"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "街",
+        "kana": "まち",
+        "romaji": "machi",
+        "meaning": "cidade; bairro"
+      },
+      {
+        "jp": "歩く",
+        "kana": "あるく",
+        "romaji": "aruku",
+        "meaning": "andar; caminhar"
+      },
+      {
+        "jp": "家",
+        "kana": "うち / いえ",
+        "romaji": "uchi / ie",
+        "meaning": "lar; casa"
+      },
+      {
+        "jp": "図書館",
+        "kana": "としょかん",
+        "romaji": "toshokan",
+        "meaning": "biblioteca"
+      },
+      {
+        "jp": "何で",
+        "kana": "なにで / なんで",
+        "romaji": "nani de / nande",
+        "meaning": "por qual meio / por quê"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "As 4 partículas essenciais ao redor dos verbos",
+        "conteudo": "Cada uma dessas partículas conecta um elemento diferente à ação do verbo:",
+        "tabela": {
+          "colunas": [
+            "Partícula",
+            "Papel",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "を (lê-se 'o')",
+              "Objeto direto (quem sofre a ação) — e espaço percorrido por verbos de movimento",
+              "魚を食べる (comer peixe) / 街を歩く (andar pela cidade)"
+            ],
+            [
+              "に",
+              "Alvo: destino final, localização de ある/いる, tempo específico ou resultado de なる",
+              "日本に行った (foi ao Japão) / 部屋にいる (está no quarto)"
+            ],
+            [
+              "へ (lê-se 'e')",
+              "Direção ('em direção a'), só com verbos de movimento — foco no rumo, não na chegada",
+              "日本へ行った (rumou ao Japão) / 静かな方へ (em direção ao lado quieto)"
+            ],
+            [
+              "で",
+              "Contexto da ação: local ONDE ela acontece ou meio/instrumento usado",
+              "映画館で見た (viu no cinema) / バスで帰る (voltar de ônibus)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Combinando com 「は/も」 (e o que NÃO pode combinar)",
+        "conteudo": "Quando um local também vira o tópico da frase, você pode grudar 「は」 ou 「も」 depois de 「に」「へ」「で」 — mas NUNCA depois de 「を」:",
+        "destaques": [
+          "Pode combinar: 図書館には？ (E quanto à biblioteca?), 図書館にも行かなかった (Também não foi à biblioteca), イタリアレストランではどう？ (Que tal no restaurante italiano?).",
+          "NUNCA combine 「をは」: se o objeto direto vira tópico, 「は」 substitui 「を」 (日本語は習う ✅ / 日本語をは習う ❌).",
+          "Cuidado com 「何で」: lido 「なにで」 significa 'de quê / por qual meio?'; lido 「なんで」 significa 'por quê?' (palavra coloquial separada)."
+        ],
+        "exemplos": [
+          {
+            "jp": "息を止める。",
+            "romaji": "Iki wo tomeru.",
+            "traducao": "Prender a respiração. (Rolling Girl)"
+          },
+          {
+            "jp": "胸に秘めた言葉。",
+            "romaji": "Mune ni himeta kotoba.",
+            "traducao": "Palavras guardadas no peito. (Tell Your World)"
+          },
+          {
+            "jp": "世界でいちばんおひめさま。",
+            "romaji": "Sekai de ichiban ohimesama.",
+            "traducao": "A princesa número 1 no mundo. (World is Mine)"
+          },
+          {
+            "jp": "アメリカから来た。",
+            "romaji": "Amerika kara kita.",
+            "traducao": "Veio da América. (から = origem 'de', oposto de に)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Diferença rápida entre 「に」 e 「で」 para lugar: se o verbo for de existência (いる・ある) ou chegada (行く・来る), use 「に」; se for uma ação acontecendo naquele espaço (食べる・見る・遊ぶ), use 「で」.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete: 'Comi o almoço NO restaurante' (local onde a ação aconteceu):",
+        "before": "レストラン",
+        "after": "昼ご飯を食べた。",
+        "options": [
+          "に",
+          "で",
+          "へ",
+          "を"
+        ],
+        "correctAnswer": "で",
+        "explanation": "「で」 marca o local onde uma ação ativa (comer) acontece."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete: 'O gato está NO quarto' (local de existência com いる):",
+        "before": "猫は部屋",
+        "after": "いる。",
+        "options": [
+          "で",
+          "を",
+          "に",
+          "へ"
+        ],
+        "correctAnswer": "に",
+        "explanation": "Os verbos de existência 「いる」 e 「ある」 sempre marcam a localização com a partícula alvo 「に」."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase está INCORRETA ao transformar um elemento em tópico?",
+        "options": [
+          "図書館には行かなかった。",
+          "日本語は習う。",
+          "日本語をは習う。",
+          "レストランではどう？"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nunca se junta 「を」 com 「は」. Quando o objeto direto vira tópico, 「は」 substitui completamente 「を」."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete o verso de Charles: 'Em direção ao lado silencioso':",
+        "before": "静かな方",
+        "after": "",
+        "options": [
+          "を",
+          "で",
+          "へ",
+          "が"
+        ],
+        "correctAnswer": "へ",
+        "explanation": "「へ」 (lido 'e') indica rumo ou direção ('em direção a')."
+      }
+    ]
+  },
+  {
+    "id": "tk_08_transitivo_intransitivo",
+    "moduleId": "basica",
+    "taeKimRef": "3.9",
+    "order": 8,
+    "title": "Verbos Transitivos e Intransitivos",
+    "subtitle": "Quem faz a ação acontecer vs. quando ela acontece sozinha — e o impacto na partícula",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "v_korogaru",
+      "v_korogasu",
+      "v_kasanaru",
+      "v_kasaneru",
+      "v_mazaru",
+      "v_mazeru",
+      "v_kesu",
+      "p_wo",
+      "p_ga"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "転がす / 転がる",
+        "kana": "ころがす / ころがる",
+        "romaji": "korogasu / korogaru",
+        "meaning": "fazer rolar / rolar (Rolling Girl)"
+      },
+      {
+        "jp": "重ねる / 重なる",
+        "kana": "かさねる / かさなる",
+        "romaji": "kasaneru / kasanaru",
+        "meaning": "empilhar / sobrepor-se"
+      },
+      {
+        "jp": "混ぜる / 混ざる",
+        "kana": "まぜる / まざる",
+        "romaji": "mazeru / mazaru",
+        "meaning": "misturar algo / misturar-se"
+      },
+      {
+        "jp": "消す / 消える",
+        "kana": "けす / きえる",
+        "romaji": "kesu / kieru",
+        "meaning": "apagar algo / desaparecer"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Dois verbos para o preço de um kanji",
+        "conteudo": "Em português, muitas vezes usamos o mesmo verbo para duas ideias ('a bola rolou' vs. 'eu rolei a bola'). Em japonês, quase sempre existe um PAR de verbos com o mesmo kanji e terminações diferentes:",
+        "destaques": [
+          "Transitivo (agente ativo): alguém faz a ação acontecer em um objeto → usa 「を」.",
+          "Intransitivo (acontecimento espontâneo / estado): acontece por si só, sem focar num agente → usa 「が」 ou 「は」 (NUNCA 「を」)."
+        ],
+        "tabela": {
+          "colunas": [
+            "Transitivo (usa を)",
+            "Intransitivo (usa が / は)"
+          ],
+          "linhas": [
+            [
+              "落とす (derrubar algo)",
+              "落ちる (cair)"
+            ],
+            [
+              "開ける (abrir algo)",
+              "開く (abrir-se)"
+            ],
+            [
+              "消す (apagar algo)",
+              "消える (apagar-se / sumir)"
+            ],
+            [
+              "転がす (rolar algo)",
+              "転がる (rolar)"
+            ],
+            [
+              "重ねる (empilhar algo)",
+              "重なる (sobrepor-se)"
+            ],
+            [
+              "混ぜる (misturar algo)",
+              "混ざる (misturar-se)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Preste atenção na partícula!",
+        "conteudo": "Trocar a partícula com o verbo errado é um dos erros mais comuns de iniciantes. A única exceção em que um intransitivo aceita 「を」 é com local de saída/movimento (ex.: 部屋を出た = saí do quarto).",
+        "exemplos": [
+          {
+            "jp": "私が電気をつけた。 / 電気がついた。",
+            "romaji": "Watashi ga denki wo tsuketa. / Denki ga tsuita.",
+            "traducao": "Eu acendi a luz. / A luz acendeu."
+          },
+          {
+            "jp": "電気を消す。 / 電気が消える。",
+            "romaji": "Denki wo kesu. / Denki ga kieru.",
+            "traducao": "Apagar a luz. / A luz se apaga."
+          },
+          {
+            "jp": "私をどうか転がして。",
+            "romaji": "Watashi wo douka korogashite.",
+            "traducao": "Por favor, faça-me rolar. (transitivo 転がす + を — Rolling Girl)"
+          },
+          {
+            "jp": "私は今日も転がります。",
+            "romaji": "Watashi wa kyou mo korogarimasu.",
+            "traducao": "Eu rolo hoje também. (intransitivo 転がる — Rolling Girl)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Padrão que ajuda muito (mas não é 100%): terminação em 「-す」 quase sempre é transitiva (転がす, 落とす, 消す, 出す), e terminação em 「-ある」 quase sempre é intransitiva (重なる, 混ざる, 閉まる).",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Em 'A luz se apagou sozinha' (verbo intransitivo 「消える」), qual partícula vai na lacuna?",
+        "before": "電気",
+        "after": "消えた。",
+        "options": [
+          "を",
+          "が",
+          "へ",
+          "で"
+        ],
+        "correctAnswer": "が",
+        "explanation": "「消える」 é intransitivo (não tem objeto direto), por isso usa 「が」 (ou 「は」), nunca 「を」."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Em Rolling Girl, por que o verso 「私をどうか転がして」 usa 「転がす」 em vez de 「転がる」?",
+        "options": [
+          "Porque 「転がす」 é o passado de 「転がる」",
+          "Porque 「転がす」 é transitivo ('fazer rolar alguém/algo') e aceita o objeto 「私を」",
+          "Porque 「転がる」 não existe na forma -te",
+          "Porque 「転がす」 é mais polido"
+        ],
+        "correctIndex": 1,
+        "explanation": "「転がる」 é intransitivo ('rolar por conta própria'); 「転がす」 é transitivo ('fazer algo/alguém rolar'), ligando-se a 「私を」."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase está gramaticalmente CORRETA?",
+        "options": [
+          "電気を消える。",
+          "窓を開いた。",
+          "誰が窓を開けた？",
+          "電気をついた。"
+        ],
+        "correctIndex": 2,
+        "explanation": "「開ける」 é transitivo ('abrir algo'), por isso combina corretamente com 「窓を」. As outras três misturam intransitivo com 「を」."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete com o verbo correto do par para dizer 'As vozes que se sobrepõem' (sem agente, Rolling Girl):",
+        "before": "",
+        "after": "声と声",
+        "options": [
+          "重なる",
+          "重ねる",
+          "転がす",
+          "消す"
+        ],
+        "correctAnswer": "重なる",
+        "explanation": "「重なる」 é intransitivo ('sobrepor-se'); 「重ねる」 é transitivo ('empilhar algo')."
+      }
+    ]
+  },
+  {
+    "id": "tk_09_oracoes_relativas",
+    "moduleId": "basica",
+    "taeKimRef": "3.10",
+    "order": 9,
+    "title": "Orações Relativas e Ordem das Frases",
+    "subtitle": "Usando frases verbais inteiras como adjetivos antes de um substantivo — o segredo para ler letras",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "v_todoku",
+      "v_yume",
+      "v_sawagu",
+      "v_atama",
+      "v_himeru",
+      "v_kotoba",
+      "v_kasanaru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "映画",
+        "kana": "えいが",
+        "romaji": "eiga",
+        "meaning": "filme"
+      },
+      {
+        "jp": "先週",
+        "kana": "せんしゅう",
+        "romaji": "senshuu",
+        "meaning": "semana passada"
+      },
+      {
+        "jp": "晩ご飯",
+        "kana": "ばんごはん",
+        "romaji": "bangohan",
+        "meaning": "jantar"
+      },
+      {
+        "jp": "銀行",
+        "kana": "ぎんこう",
+        "romaji": "ginkou",
+        "meaning": "banco"
+      },
+      {
+        "jp": "公園",
+        "kana": "こうえん",
+        "romaji": "kouen",
+        "meaning": "parque"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Verbos modificando substantivos diretamente",
+        "conteudo": "Em português, dizemos 'o sonho QUE não alcança' (substantivo primeiro, explicação depois com 'que'). Em japonês não existe palavra 'que': a frase verbal inteira vem ANTES do substantivo, funcionando exatamente como um adjetivo!",
+        "destaques": [
+          "届かない + 夢 = 届かない夢 (sonho que não alcança — Rolling Girl).",
+          "騒ぐ + 頭 = 騒ぐ頭 (cabeça que faz barulho — Rolling Girl).",
+          "胸に秘めた + 言葉 = 胸に秘めた言葉 (palavras que escondi no peito — Tell Your World).",
+          "Qualquer conjugação informal funciona antes de substantivo (presente, negativo, passado, passado negativo) — EXCETO a cópula 「だ」! (学生じゃない人 ✅ / 学生だった人 ✅ / 学生だ人 ❌)."
+        ]
+      },
+      {
+        "subtitulo": "A verdadeira ordem da frase japonesa",
+        "conteudo": "Esqueça o mito de que o japonês é 'ao contrário' ou preso a uma ordem rígida Sujeito-Objeto-Verbo. A única regra rígida é: o verbo principal (ou estado de ser) fecha a frase. Como as partículas marcam a função de cada bloco, o que vem antes do verbo pode mudar de ordem sem quebrar a gramática:",
+        "destaques": [
+          "私は公園でお弁当を食べた。(Eu comi marmita no parque.)",
+          "公園で私はお弁当を食べた。(No parque, eu comi marmita.)",
+          "お弁当を私は公園で食べた。(A marmita, eu comi no parque.)",
+          "食べた。(Comi.) — Todas são 100% corretas!"
+        ],
+        "exemplos": [
+          {
+            "jp": "先週映画を見た人は誰？",
+            "romaji": "Senshuu eiga wo mita hito wa dare?",
+            "traducao": "Quem é a pessoa que viu o filme semana passada?"
+          },
+          {
+            "jp": "晩ご飯を食べなかった人は銀行に行った。",
+            "romaji": "Bangohan wo tabenakatta hito wa ginkou ni itta.",
+            "traducao": "A pessoa que não jantou foi ao banco."
+          },
+          {
+            "jp": "ふと口ずさんだフレーズ。",
+            "romaji": "Futo kuchizusanda fureezu.",
+            "traducao": "A frase que cantarolei de repente. (Tell Your World)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Sempre que vir um verbo no meio da frase colado direto num substantivo (sem partícula no meio), leia o bloco todo como 'o [substantivo] QUE [verbo]'. Isso destrava 80% das letras de música!",
+    "exercises": [
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'Palavras que escondi no peito' (Tell Your World):",
+        "pieces": [
+          "言葉",
+          "胸",
+          "秘めた",
+          "に"
+        ],
+        "correctOrder": [
+          "胸",
+          "に",
+          "秘めた",
+          "言葉"
+        ],
+        "explanation": "A oração relativa inteira 「胸に秘めた」(escondi no peito) vem diretamente ANTES do substantivo 「言葉」(palavras)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Como dizer 'a pessoa que NÃO é estudante' usando oração relativa?",
+        "options": [
+          "人じゃない学生",
+          "学生だ人",
+          "学生じゃない人",
+          "学生がない人"
+        ],
+        "correctIndex": 2,
+        "explanation": "「学生じゃない」 modifica diretamente 「人」 vindo antes dele. Já 「学生だ人」 seria errado porque 「だ」 não modifica substantivos."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "O que significa 「先週映画を見た人」?",
+        "options": [
+          "O filme que a pessoa viu semana passada",
+          "A pessoa que viu um filme semana passada",
+          "A semana em que o filme foi visto",
+          "A pessoa não viu o filme semana passada"
+        ],
+        "correctIndex": 1,
+        "explanation": "O núcleo principal é sempre o substantivo no final do bloco: 「人」(pessoa), descrito por 「先週映画を見た」(que viu um filme semana passada)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a única regra obrigatória sobre a ordem básica de uma frase completa em japonês?",
+        "options": [
+          "O sujeito deve sempre vir antes do local",
+          "O objeto direto sempre vem antes do tópico",
+          "O verbo principal (ou estado de ser) deve ficar no final da frase",
+          "Toda frase precisa ter sujeito explícito com は"
+        ],
+        "correctIndex": 2,
+        "explanation": "Como as partículas identificam a função de cada termo, os blocos antes do verbo são flexíveis — só o verbo principal precisa fechar a frase."
+      }
+    ]
+  },
+  {
+    "id": "tk_10_particulas_substantivos",
+    "moduleId": "basica",
+    "taeKimRef": "3.11",
+    "order": 10,
+    "title": "Partículas de Substantivos: と, や, とか e の (e んだ)",
+    "subtitle": "Listas fechadas e abertas, conexão 'de', nominalização e o tom explicativo 〜の / 〜んだ",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "p_to",
+      "p_ya",
+      "p_toka",
+      "p_no",
+      "g_nda",
+      "v_koto",
+      "v_kono",
+      "v_sono"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "本",
+        "kana": "ほん",
+        "romaji": "hon",
+        "meaning": "livro"
+      },
+      {
+        "jp": "雑誌",
+        "kana": "ざっし",
+        "romaji": "zasshi",
+        "meaning": "revista"
+      },
+      {
+        "jp": "忙しい",
+        "kana": "いそがしい",
+        "romaji": "isogashii",
+        "meaning": "ocupado(a)"
+      },
+      {
+        "jp": "授業",
+        "kana": "じゅぎょう",
+        "romaji": "jugyou",
+        "meaning": "aula"
+      },
+      {
+        "jp": "こと",
+        "kana": "こと",
+        "romaji": "koto",
+        "meaning": "coisa; fato; evento"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Listando substantivos: 「と」 vs. 「や / とか」",
+        "conteudo": "Para juntar substantivos, a escolha da partícula indica se a lista é fechada ou apenas exemplos:",
+        "destaques": [
+          "「と」 (lista completa / companhia): ナイフとフォーク (faca e garfo — só esses dois) ou 友達と話した (conversei COM um amigo).",
+          "「や」 (lista aberta / exemplos): 靴やシャツを買う (comprar coisas como sapatos, camisas, etc.).",
+          "「とか」 (versão casual de 「や」): XとかYとか (coisas como X e Y — aparece em Villain!)."
+        ]
+      },
+      {
+        "subtitulo": "Os 3 superpoderes da partícula 「の」",
+        "conteudo": "「の」 é uma das partículas mais versáteis do japonês:",
+        "destaques": [
+          "1. Conexão / posse ('de'): ボブの本 (o livro do Bob), 頭の中 (o interior da cabeça). A ordem modifica de trás para frente: アメリカの大学の学生 (estudante de uma universidade dos EUA).",
+          "2. Substituir substantivos / nominalizar verbos: そのシャツは誰の？ (De quem é essa camisa?) / 毎日勉強するのは大変 (Estudar todo dia é difícil — aqui 「の」 transforma o verbo em substantivo, parecido com 「こと」).",
+          "3. Tom explicativo no fim da frase (「〜の」 / 「〜のだ」 / falado 「〜んだ」): dá ideia de 'é que... / a questão é que...' ou busca uma explicação numa pergunta (どこに行くの？ = Onde você está indo afinal?)."
+        ],
+        "tabela": {
+          "colunas": [
+            "Tipo antes de んだ / の",
+            "Regra",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Verbo ou adjetivo-i",
+              "Liga direto",
+              "行くんだ / 忙しいんだ / 忘れていくんだ (Charles)"
+            ],
+            [
+              "Substantivo ou adjetivo-na (positivo)",
+              "Precisa de 「な」 antes!",
+              "学生なんだ / 静かなんだ (nunca 学生んだ!)"
+            ],
+            [
+              "Negativo / passado",
+              "Liga direto",
+              "学生じゃないんだ / 飲んだんだ"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "声と声を混ぜあわせて。",
+            "romaji": "Koe to koe wo mazeawasete.",
+            "traducao": "Misturando voz e voz. (Rolling Girl)"
+          },
+          {
+            "jp": "XとかYとか。",
+            "romaji": "X toka Y toka.",
+            "traducao": "Coisas como X ou Y. (Villain)"
+          },
+          {
+            "jp": "今は忙しいんだ。",
+            "romaji": "Ima wa isogashii nda.",
+            "traducao": "É que estou ocupado agora."
+          },
+          {
+            "jp": "忘れていくんだね。",
+            "romaji": "Wasurete iku nda ne.",
+            "traducao": "É que vamos esquecendo aos poucos, né. (Charles)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Lembre-se da regra do 「な」: antes de 「の / んだ」, substantivos e adjetivos-na no presente positivo SEMPRE ganham um 「な」 (ジムなのだ = é o Jim [explicando], diferente de ジムのだ = é DO Jim).",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para listar exemplos abertos de forma casual ('coisas como X ou Y', Villain):",
+        "before": "X",
+        "after": "Yとか",
+        "options": [
+          "と",
+          "とか",
+          "の",
+          "を"
+        ],
+        "correctAnswer": "とか",
+        "explanation": "「とか」 (assim como 「や」) cria uma lista vaga/aberta ('coisas como...'), sendo mais coloquial."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Você quer explicar: 'É que sou estudante' (substantivo + んだ explicativo):",
+        "before": "学生",
+        "after": "んだ。",
+        "options": [
+          "だ",
+          "な",
+          "の",
+          "を"
+        ],
+        "correctAnswer": "な",
+        "explanation": "Substantivos e adjetivos-na no presente positivo exigem 「な」 antes de 「の / んだ」 → 学生なんだ."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「ジムのだ」 e 「ジムなのだ」?",
+        "options": [
+          "São exatamente iguais",
+          "「ジムのだ」 = 'É do Jim' (posse); 「ジムなのだ」 = 'É o Jim' (tom explicativo)",
+          "「ジムのだ」 é passado e 「ジムなのだ」 é presente",
+          "「ジムなのだ」 significa 'Não é o Jim'"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sem 「な」, 「の」 substitui o substantivo possuído ('o do Jim'). Com 「な」, indica o estado de ser explicativo ('é que é o Jim')."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'O interior da cabeça' (Rolling Girl):",
+        "pieces": [
+          "中",
+          "の",
+          "頭"
+        ],
+        "correctOrder": [
+          "頭",
+          "の",
+          "中"
+        ],
+        "explanation": "Com 「の」, o modificador vem antes e o núcleo vem depois: 頭 (cabeça) + の + 中 (interior)."
+      }
+    ]
+  },
+  {
+    "id": "tk_11_adverbios_finais",
+    "moduleId": "basica",
+    "taeKimRef": "3.12",
+    "order": 11,
+    "title": "Advérbios e Partículas Finais (ね・よ・よね)",
+    "subtitle": "Transformando adjetivos em advérbios e dando emoção ao final da frase",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "p_ne",
+      "p_yo",
+      "p_ni",
+      "v_nai",
+      "v_shizuka",
+      "v_mukuchi",
+      "v_sou"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "早い",
+        "kana": "はやい",
+        "romaji": "hayai",
+        "meaning": "rápido; cedo (i-adj)"
+      },
+      {
+        "jp": "静か",
+        "kana": "しずか",
+        "romaji": "shizuka",
+        "meaning": "quieto (na-adj)"
+      },
+      {
+        "jp": "たくさん",
+        "kana": "たくさん",
+        "romaji": "takusan",
+        "meaning": "muito (advérbio próprio)"
+      },
+      {
+        "jp": "全然",
+        "kana": "ぜんぜん",
+        "romaji": "zenzen",
+        "meaning": "de jeito nenhum (com negativo)"
+      },
+      {
+        "jp": "天気",
+        "kana": "てんき",
+        "romaji": "tenki",
+        "meaning": "clima; tempo"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Como transformar adjetivos em advérbios",
+        "conteudo": "Em japonês é muito fácil transformar qualquer adjetivo em advérbio para modificar um verbo:",
+        "tabela": {
+          "colunas": [
+            "Tipo",
+            "Regra",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Adjetivo-i",
+              "Troque 「い」 por 「く」",
+              "早い → 早く食べた (comeu rápido) / ない → 意味もなく (sem sentido — Charles)"
+            ],
+            [
+              "Adjetivo-na",
+              "Anexe 「に」",
+              "静か → 静かにする (ficar quieto) / 無口 → 無口に (em silêncio — Rolling Girl)"
+            ],
+            [
+              "Advérbios puros",
+              "Já vêm prontos (sem conjugar)",
+              "たくさん (muito), 全然 (de jeito nenhum), ずっと (o tempo todo)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Partículas de fim de frase: 「ね」, 「よ」 e 「よね」",
+        "conteudo": "Essas partículas fecham a frase para ajustar o tom da conversa — nunca mudam a gramática básica, só a intenção emocional:",
+        "destaques": [
+          "「ね」: busca concordância ou cria empatia ('né? / não é?'). Ex.: いい天気だね (Tempo bom, né?).",
+          "「よ」: informa algo novo ao ouvinte ou reforça com convicção ('sabe / olha / pode acreditar'). Ex.: 明日雨が降るよ (Vai chover amanhã, viu!).",
+          "「よね」: junta os dois — traz uma informação/afirmação esperando que o outro concorde ('não é mesmo? / combinou?'). A ordem é SEMPRE 「よね」, nunca 「ねよ」."
+        ],
+        "exemplos": [
+          {
+            "jp": "意味もなく。",
+            "romaji": "Imi mo naku.",
+            "traducao": "Sem sentido algum. (forma adverbial de ない — Charles)"
+          },
+          {
+            "jp": "無口に意味を重ねながら。",
+            "romaji": "Mukuchi ni imi wo kasane nagara.",
+            "traducao": "Empilhando significado em silêncio. (Rolling Girl)"
+          },
+          {
+            "jp": "そういう扱い心得てよね。",
+            "romaji": "Souiu atsukai kokoroete yo ne.",
+            "traducao": "Trate-me assim, entendeu bem? (World is Mine)"
+          },
+          {
+            "jp": "まだですよ。",
+            "romaji": "Mada desu yo.",
+            "traducao": "Ainda não, viu! (Rolling Girl)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Parabéns! Com estas 11 lições você fechou toda a Gramática Básica do Tae Kim — agora já consegue desmontar a estrutura central de frases inteiras antes mesmo de entrar na forma polida e na forma -te.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Transforme o adjetivo-i 「早い」 (はやい — rápido) em advérbio ('rapidamente'):",
+        "baseWord": "早い",
+        "reading": "はやい",
+        "acceptedAnswers": [
+          "早く",
+          "はやく"
+        ],
+        "explanation": "Para transformar um adjetivo-i em advérbio, basta trocar o 「い」 final por 「く」: 早い → 早く."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Transforme o adjetivo-na 「静か」 (quieto) em advérbio ('fazer em silêncio'):",
+        "before": "静か",
+        "after": "する。",
+        "options": [
+          "く",
+          "な",
+          "に",
+          "を"
+        ],
+        "correctAnswer": "に",
+        "explanation": "Adjetivos-na viram advérbios anexando a partícula 「に」 → 静かにする."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual partícula final você usaria para avisar alguém de algo novo: 'Olha, amanhã vai chover!'?",
+        "options": [
+          "ね",
+          "よ",
+          "ねよ",
+          "が"
+        ],
+        "correctIndex": 1,
+        "explanation": "「よ」 é usada para informar ou enfatizar algo que o ouvinte talvez ainda não saiba."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Ao combinar 「よ」 e 「ね」 no fim da frase, qual ordem está correta?",
+        "options": [
+          "Tanto faz 「よね」 ou 「ねよ」",
+          "Sempre 「ねよ」",
+          "Sempre 「よね」",
+          "Elas não podem ser combinadas"
+        ],
+        "correctIndex": 2,
+        "explanation": "A combinação é fixa e sempre vem na ordem 「よね」 (nunca 「ねよ」)."
+      }
+    ]
+  }
+]

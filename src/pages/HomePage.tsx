@@ -8,7 +8,7 @@ import {
   getLowScoreSongs,
   getRecommendedSongs,
 } from '../utils/recommendations';
-import type { ClassifiedJlptLevel, UserState } from '../types';
+import type { ArtistSummary, ClassifiedJlptLevel, UserState } from '../types';
 
 interface HomePageProps {
   userState: UserState;
@@ -17,6 +17,50 @@ interface HomePageProps {
 }
 
 const LEVELS: ClassifiedJlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1'];
+
+interface AvatarRowSectionProps {
+  title: string;
+  items: ArtistSummary[];
+  onSelectName: (name: string) => void;
+}
+
+function AvatarRowSection({
+  title,
+  items,
+  onSelectName,
+}: AvatarRowSectionProps) {
+  if (items.length === 0) return null;
+
+  return (
+    <section>
+      <h2 className="mb-4 text-lg font-bold text-zinc-100">{title}</h2>
+      <div className="-mx-4 flex gap-5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-6 sm:px-0">
+        {items.map((item) => (
+          <button
+            key={item.nome}
+            type="button"
+            onClick={() => onSelectName(item.nome)}
+            className="group flex w-28 shrink-0 flex-col items-center text-center"
+          >
+            <div className="h-24 w-24 overflow-hidden rounded-full border-2 border-zinc-800 ring-1 ring-zinc-700 transition-transform group-hover:scale-105 group-hover:ring-rose-400">
+              <img
+                src={item.bannerUrl}
+                alt={item.nome}
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <span className="mt-2.5 line-clamp-2 text-xs font-semibold text-zinc-200">
+              {item.nome}
+            </span>
+            <span className="text-[11px] text-zinc-500">
+              {item.songCount} {item.songCount === 1 ? 'música' : 'músicas'}
+            </span>
+          </button>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 export function HomePage({
   userState,
@@ -36,7 +80,10 @@ export function HomePage({
     return catalog.songs.filter(
       (song) =>
         song.titulo.toLowerCase().includes(q) ||
-        song.artista.toLowerCase().includes(q)
+        song.artista.toLowerCase().includes(q) ||
+        (song.cantores ?? []).some((singer) =>
+          singer.toLowerCase().includes(q)
+        )
     );
   }, [searchQuery]);
 
@@ -65,7 +112,7 @@ export function HomePage({
           type="text"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          placeholder="Buscar por banda, cantor ou título da música..."
+          placeholder="Buscar por produtor, cantor ou título da música..."
           className="w-full rounded-2xl border border-zinc-800 bg-zinc-900 py-3 pr-10 pl-11 text-sm text-zinc-100 outline-none transition-colors placeholder:text-zinc-500 focus:border-rose-500/60 focus:ring-2 focus:ring-rose-500/20"
         />
         {isSearching && (
@@ -88,7 +135,7 @@ export function HomePage({
 
           {filteredSongs.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-zinc-800 bg-zinc-900/60 p-10 text-center text-sm text-zinc-400">
-              Nenhuma música ou artista encontrado com esse termo.
+              Nenhuma música, produtor ou cantor encontrado com esse termo.
             </div>
           ) : (
             <div className="flex flex-wrap gap-5">
@@ -191,38 +238,17 @@ export function HomePage({
             )}
           </section>
 
-          {catalog.artists.length > 0 && (
-            <section>
-              <h2 className="mb-4 text-lg font-bold text-zinc-100">
-                Cantores &amp; Bandas
-              </h2>
-              <div className="-mx-4 flex gap-5 overflow-x-auto px-4 pb-2 sm:mx-0 sm:gap-6 sm:px-0">
-                {catalog.artists.map((artist) => (
-                  <button
-                    key={artist.nome}
-                    type="button"
-                    onClick={() => setSearchQuery(artist.nome)}
-                    className="group flex w-28 shrink-0 flex-col items-center text-center"
-                  >
-                    <div className="h-24 w-24 overflow-hidden rounded-full border-2 border-zinc-800 ring-1 ring-zinc-700 transition-transform group-hover:scale-105 group-hover:ring-rose-400">
-                      <img
-                        src={artist.bannerUrl}
-                        alt={artist.nome}
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                    <span className="mt-2.5 line-clamp-2 text-xs font-semibold text-zinc-200">
-                      {artist.nome}
-                    </span>
-                    <span className="text-[11px] text-zinc-500">
-                      {artist.songCount}{' '}
-                      {artist.songCount === 1 ? 'música' : 'músicas'}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </section>
-          )}
+          <AvatarRowSection
+            title="Cantores"
+            items={catalog.singers}
+            onSelectName={setSearchQuery}
+          />
+
+          <AvatarRowSection
+            title="Produtores"
+            items={catalog.artists}
+            onSelectName={setSearchQuery}
+          />
 
           <div className="space-y-8">
             {LEVELS.map((level) => {

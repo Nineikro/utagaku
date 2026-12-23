@@ -3,6 +3,7 @@
     "id": "villain",
     "titulo": "ヴィラン ° Villain",
     "artista": "teniwoha",
+    "cantores": ["flower"],
     "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6xPj-pd_v69ZhKcHuuzjo_xhZIiETqUmKyK7l3Aom9A&s=10",
     "youtubeId": "p9FJXfGHtDA",
     "linhas": [
@@ -133,6 +134,72 @@
           {
             "superficie": "とか",
             "entryId": "p_toka"
+          }
+        ]
+      },
+      {
+        "id": "vl-5",
+        "traducao": "Stubborn people hoard many goods and evils",
+        "tokens": [
+          {
+            "superficie": "べき",
+            "entryId": "v_beki"
+          },
+          {
+            "superficie": "論者",
+            "entryId": "v_ronsha"
+          },
+          {
+            "superficie": "様",
+            "entryId": "v_sama"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "善悪",
+            "entryId": "v_zen'aku"
+          },
+          {
+            "superficie": "多頭飼い",
+            "entryId": "v_tatougai"
+          }
+        ]
+      },
+      {
+        "id": "vl-6",
+        "traducao": "They're spreading the word that I've \"infringed\" upon you.",
+        "tokens": [
+          {
+            "superficie": "僕",
+            "entryId": "v_boku"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          },
+          {
+            "superficie": "様",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "\"侵害\"するって",
+            "entryId": "v_shingai",
+            "kanaOverride": "\"しんがい\"するって",
+            "romajiOverride": "\"shingai\"suru tte",
+            "nota": "Suru-tte-form. The action was done in the past (infringed)."
+          },
+          {
+            "superficie": "言いふらしてる",
+            "entryId": "v_iifurasu",
+            "kanaOverride": "いいふらしてる",
+            "romajiOverride": "iifurashiteru",
+            "nota": "Te-iru-form. It indicates an action that is ongoing (spreading)."
           }
         ]
       }

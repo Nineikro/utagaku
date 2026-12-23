@@ -3,12 +3,13 @@
     "id": "tell-your-world",
     "titulo": "Tell Your World",
     "artista": "kz(livetune)",
+    "cantores": ["Hatsune Miku"],
     "bannerUrl": "https://i.scdn.co/image/ab67616d0000b2739ebc45791dad84d03a71c0e0",
     "youtubeId": "fmrA-gxJxgQ",
     "linhas": [
       {
         "id": "tyw-1",
-        "traducao": "Not to forget the intangible feelings",
+        "traducao": "So that I won't forget these shapeless feelings",
         "tokens": [
           {
             "superficie": "形",
@@ -41,7 +42,7 @@
       },
       {
         "id": "tyw-2",
-        "traducao": "I deleted the routine layout",
+        "traducao": "I erased the fixed layout",
         "tokens": [
           {
             "superficie": "決まり",
@@ -77,7 +78,7 @@
       },
       {
         "id": "tyw-3",
-        "traducao": "Grasp the phrase I happened to be humming",
+        "traducao": "I catch the phrase that I happened to be humming,",
         "tokens": [
           {
             "superficie": "ふと",
@@ -110,7 +111,7 @@
       },
       {
         "id": "tyw-4",
-        "traducao": "Spread secret words of the heart into the sky",
+        "traducao": "And placed the words hidden in my heart and released them into the sky",
         "tokens": [
           {
             "superficie": "胸",
@@ -126,6 +127,398 @@
             "kanaOverride": "ひめた",
             "romajiOverride": "himeta",
             "nota": "Ta-form. It indicates the past tense of the verb."
+          },
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          },
+          {
+            "superficie": "乗せ",
+            "entryId": "v_noseru",
+            "kanaOverride": "のせ",
+            "romajiOverride": "nose",
+            "nota": "Masu-stem of 乗せる used as a poetic connector (equivalent to 乗せて)."
+          },
+          {
+            "superficie": "空",
+            "entryId": "v_sora"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "解き放つ",
+            "entryId": "v_tokihanatsu"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          }
+        ]
+      },
+      {
+        "id": "tyw-5",
+        "traducao": "What I want to tell you",
+        "tokens": [
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "伝えたい",
+            "entryId": "v_tsutaeru",
+            "kanaOverride": "つたえたい",
+            "romajiOverride": "tsutaetai",
+            "nota": "Tai-form. used when you want something."
+          },
+          {
+            "superficie": "こと",
+            "entryId": "v_koto"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          }
+        ]
+      },
+      {
+        "id": "tyw-6",
+        "traducao": "What I want to convey to you",
+        "tokens": [
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "届けたい",
+            "entryId": "v_todokeru",
+            "kanaOverride": "とどけたい",
+            "romajiOverride": "todoketai",
+            "nota": "Tai-form. used when you want something."
+          },
+          {
+            "superficie": "こと",
+            "entryId": "v_koto"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          }
+        ]
+      },
+      {
+        "id": "tyw-7",
+        "traducao": "Many points become a line",
+        "tokens": [
+          {
+            "superficie": "たくさん",
+            "entryId": "v_takusan"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "点",
+            "entryId": "v_ten"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "線",
+            "entryId": "v_sen"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "なって",
+            "entryId": "v_naru",
+            "romajiOverride": "natte",
+            "nota": "Te-form. Used to continue in the next line. Continuous form"
+          }
+        ]
+      },
+      {
+        "id": "tyw-8",
+        "traducao": "That echoes far in the distance",
+        "tokens": [
+          {
+            "superficie": "遠く",
+            "entryId": "v_tooku"
+          },
+          {
+            "superficie": "彼方",
+            "entryId": "v_kanata"
+          },
+          {
+            "superficie": "へと",
+            "entryId": "g_eto"
+          },
+          {
+            "superficie": "響く",
+            "entryId": "v_hibiku"
+          }
+        ]
+      },
+      {
+        "id": "tyw-9",
+        "traducao": "The words I want to tell you",
+        "tokens": [
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "伝えたい",
+            "entryId": "v_tsutaeru",
+            "kanaOverride": "つたえたい",
+            "romajiOverride": "tsutaetai",
+            "nota": "Tai-form. used when you want something."
+          },
+          {
+            "superficie": "言葉",
+            "entryId": "v_kotoba"
+          }
+        ]
+      },
+      {
+        "id": "tyw-10",
+        "traducao": "The sounds I want to convey to you",
+        "tokens": [
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "届けたい",
+            "entryId": "v_todokeru",
+            "kanaOverride": "とどけたい",
+            "romajiOverride": "todoketai",
+            "nota": "Tai-form. used when you want something."
+          },
+          {
+            "superficie": "音",
+            "entryId": "v_oto"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          }
+        ]
+      },
+      {
+        "id": "tyw-11",
+        "traducao": "Many lines form a circle",
+        "tokens": [
+          {
+            "superficie": "いくつ",
+            "entryId": "v_ikutsu"
+          },
+          {
+            "superficie": "もの",
+            "entryId": "v_mono"
+          },
+          {
+            "superficie": "線",
+            "entryId": "v_sen"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "円",
+            "entryId": "v_en"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "なって",
+            "entryId": "v_naru",
+            "romajiOverride": "natte",
+            "nota": "Te-form. Used to continue in the next line. Continuous form"
+          }
+        ]
+      },
+      {
+        "id": "tyw-12",
+        "traducao": "And link everything everywhere",
+        "tokens": [
+          {
+            "superficie": "全て",
+            "entryId": "v_subete"
+          },
+          {
+            "superficie": "繋げてく",
+            "entryId": "v_tsunageru",
+            "kanaOverride": "つなげてく",
+            "romajiOverride": "tsunageteku",
+            "nota": "Te iku form. Used when an action is ongoing."
+          },
+          {
+            "superficie": "どこ",
+            "entryId": "v_doko"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "だって",
+            "entryId": "v_datte"
+          }
+        ]
+      },
+      {
+        "id": "tyw-13",
+        "traducao": "The pure white light feels like you",
+        "tokens": [
+          {
+            "superficie": "真っ白",
+            "entryId": "v_masshiro"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          },
+          {
+            "superficie": "澄んだ",
+            "entryId": "v_sumu",
+            "kanaOverride": "すんだ",
+            "romajiOverride": "sunda",
+            "nota": "Ta-form. It indicates the past tense of the verb (became clear)."
+          },
+          {
+            "superficie": "光",
+            "entryId": "v_hikari"
+          },
+          {
+            "superficie": "は",
+            "entryId": "p_wa"
+          },
+          {
+            "superficie": "君",
+            "entryId": "v_kimi"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "よう",
+            "entryId": "v_you"
+          }
+        ]
+      },
+      {
+        "id": "tyw-14",
+        "traducao": "The voice flows through my hand held against the light",
+        "tokens": [
+          {
+            "superficie": "かざした",
+            "entryId": "v_kazasu",
+            "kanaOverride": "かざした",
+            "romajiOverride": "kazashita",
+            "nota": "Ta-form. It indicates the past tense of the verb (held over)."
+          },
+          {
+            "superficie": "手",
+            "entryId": "v_te"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "隙間",
+            "entryId": "v_sukima"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "伝う",
+            "entryId": "v_tsutau"
+          },
+          {
+            "superficie": "声",
+            "entryId": "v_koe"
+          },
+          {
+            "superficie": "が",
+            "entryId": "p_ga"
+          }
+        ]
+      },
+      {
+        "id": "tyw-15",
+        "traducao": "On the rhythm my fingertips suddenly make",
+        "tokens": [
+          {
+            "superficie": "ふと",
+            "entryId": "v_futo"
+          },
+          {
+            "superficie": "動いた",
+            "entryId": "v_ugoku",
+            "kanaOverride": "うごいた",
+            "romajiOverride": "ugoita",
+            "nota": "Ta-form. It indicates the past tense of the verb (moved)."
+          },
+          {
+            "superficie": "指先",
+            "entryId": "v_yubisaki"
+          },
+          {
+            "superficie": "刻む",
+            "entryId": "v_kizamu"
+          },
+          {
+            "superficie": "リズム",
+            "entryId": null,
+            "romajiOverride": "rizumu"
+          },
+          {
+            "superficie": "に",
+            "entryId": "p_ni"
+          }
+        ]
+      },
+      {
+        "id": "tyw-16",
+        "traducao": "Spread all words of the heart into the sky",
+        "tokens": [
+          {
+            "superficie": "ありったけ",
+            "entryId": "v_arittake"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
           },
           {
             "superficie": "言葉",

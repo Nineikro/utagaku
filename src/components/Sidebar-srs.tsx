@@ -1,11 +1,10 @@
-
 import { useRef, useState } from 'react';
 import {
   BookMarked,
   BookOpen,
   Download,
   Gamepad2,
-  Heart,
+  GraduationCap,
   Home,
   Languages,
   ListMusic,
@@ -18,7 +17,7 @@ import type { ClassifiedJlptLevel } from '../types';
 
 export type AppTab =
   | 'home'
-  | 'favoritos'
+  | 'trilha'
   | 'playlists'
   | 'caderno'
   | 'dicionario'
@@ -29,7 +28,8 @@ interface SidebarProps {
   onSelectTab: (tab: AppTab) => void;
   userLevel: ClassifiedJlptLevel;
   onChangeLevel: (level: ClassifiedJlptLevel) => void;
-  favoritosCount: number;
+  completedLessonsCount: number;
+  totalLessonsCount: number;
   playlistsCount: number;
   cadernoCount: number;
   dueReviewsCount?: number;
@@ -46,7 +46,8 @@ export function Sidebar({
   onSelectTab,
   userLevel,
   onChangeLevel,
-  favoritosCount,
+  completedLessonsCount,
+  totalLessonsCount,
   playlistsCount,
   cadernoCount,
   dueReviewsCount = 0,
@@ -62,14 +63,17 @@ export function Sidebar({
     id: AppTab;
     label: string;
     icon: typeof Home;
-    badge?: number;
+    badge?: string | number;
   }> = [
     { id: 'home', label: 'Home', icon: Home },
     {
-      id: 'favoritos',
-      label: 'Favoritos',
-      icon: Heart,
-      badge: favoritosCount > 0 ? favoritosCount : undefined,
+      id: 'trilha',
+      label: 'Trilha',
+      icon: GraduationCap,
+      badge:
+        totalLessonsCount > 0
+          ? `${completedLessonsCount}/${totalLessonsCount}`
+          : undefined,
     },
     {
       id: 'playlists',
@@ -105,7 +109,7 @@ export function Sidebar({
     setIsMobileMenuOpen(false);
   }
 
-  const isMoreActive = activeTab === 'favoritos' || activeTab === 'playlists';
+  const isMoreActive = activeTab === 'playlists' || activeTab === 'dicionario';
 
   return (
     <>
@@ -302,6 +306,7 @@ export function Sidebar({
         {(
           [
             { id: 'home', label: 'Home', icon: Home },
+            { id: 'trilha', label: 'Trilha', icon: GraduationCap },
             {
               id: 'praticar',
               label: 'Praticar',
@@ -315,7 +320,6 @@ export function Sidebar({
               icon: BookMarked,
               badge: cadernoCount > 0 ? cadernoCount : undefined,
             },
-            { id: 'dicionario', label: 'Dicionário', icon: BookOpen },
           ] as Array<{
             id: AppTab;
             label: string;
@@ -399,26 +403,6 @@ export function Sidebar({
             <div className="space-y-2">
               <button
                 type="button"
-                onClick={() => selectTabAndClose('favoritos')}
-                className={`flex w-full items-center justify-between rounded-2xl border px-4 py-3 text-sm font-semibold transition-colors ${
-                  activeTab === 'favoritos'
-                    ? 'border-rose-500/40 bg-rose-500/15 text-rose-300'
-                    : 'border-zinc-800 bg-zinc-950/70 text-zinc-200'
-                }`}
-              >
-                <span className="flex items-center gap-3">
-                  <Heart className="h-4 w-4 text-rose-400" />
-                  Favoritos
-                </span>
-                {favoritosCount > 0 && (
-                  <span className="rounded-full bg-zinc-800 px-2 py-0.5 text-xs text-zinc-300">
-                    {favoritosCount}
-                  </span>
-                )}
-              </button>
-
-              <button
-                type="button"
                 onClick={() => selectTabAndClose('playlists')}
                 className={`flex w-full items-center justify-between rounded-2xl border px-4 py-3 text-sm font-semibold transition-colors ${
                   activeTab === 'playlists'
@@ -428,13 +412,28 @@ export function Sidebar({
               >
                 <span className="flex items-center gap-3">
                   <ListMusic className="h-4 w-4 text-rose-400" />
-                  Playlists
+                  Playlists &amp; Favoritas
                 </span>
                 {playlistsCount > 0 && (
                   <span className="rounded-full bg-zinc-800 px-2 py-0.5 text-xs text-zinc-300">
                     {playlistsCount}
                   </span>
                 )}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => selectTabAndClose('dicionario')}
+                className={`flex w-full items-center justify-between rounded-2xl border px-4 py-3 text-sm font-semibold transition-colors ${
+                  activeTab === 'dicionario'
+                    ? 'border-rose-500/40 bg-rose-500/15 text-rose-300'
+                    : 'border-zinc-800 bg-zinc-950/70 text-zinc-200'
+                }`}
+              >
+                <span className="flex items-center gap-3">
+                  <BookOpen className="h-4 w-4 text-rose-400" />
+                  Dicionário
+                </span>
               </button>
 
               <button

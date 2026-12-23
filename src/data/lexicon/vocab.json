@@ -2318,5 +2318,425 @@
     "classe": "verbo ichidan",
     "jlpt": "N2",
     "significado": "to grow; to spring up; to sprout"
+  },
+  "v_tsutaeru": {
+    "id": "v_tsutaeru",
+    "tipo": "vocab",
+    "lema": "伝える",
+    "kana": "つたえる",
+    "romaji": "tsutaeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to convey; to report; to transmit"
+  },
+  "v_todokeru": {
+    "id": "v_todokeru",
+    "tipo": "vocab",
+    "lema": "届ける",
+    "kana": "とどける",
+    "romaji": "todokeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N4",
+    "significado": "to deliver; to forward; to send"
+  },
+  "v_takusan": {
+    "id": "v_takusan",
+    "tipo": "vocab",
+    "lema": "たくさん",
+    "kana": "たくさん",
+    "romaji": "takusan",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "a lot; lots; plenty; many"
+  },
+  "v_ten": {
+    "id": "v_ten",
+    "tipo": "vocab",
+    "lema": "点",
+    "kana": "てん",
+    "romaji": "ten",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "point; speck; grade; score"
+  },
+  "v_sen": {
+    "id": "v_sen",
+    "tipo": "vocab",
+    "lema": "線",
+    "kana": "せん",
+    "romaji": "sen",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "line; stripe; ray; beam"
+  },
+  "v_kanata": {
+    "id": "v_kanata",
+    "tipo": "vocab",
+    "lema": "彼方",
+    "kana": "かなた",
+    "romaji": "kanata",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "beyond; across; the other side"
+  },
+  "v_hibiku": {
+    "id": "v_hibiku",
+    "tipo": "vocab",
+    "lema": "響く",
+    "kana": "ひびく",
+    "romaji": "hibiku",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to resound; to be heard far away"
+  },
+  "v_oto": {
+    "id": "v_oto",
+    "tipo": "vocab",
+    "lema": "音",
+    "kana": "おと",
+    "romaji": "oto",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "sound; noise"
+  },
+  "v_ikutsu": {
+    "id": "v_ikutsu",
+    "tipo": "vocab",
+    "lema": "いくつ",
+    "kana": "いくつ",
+    "romaji": "ikutsu",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "how many"
+  },
+  "v_mono": {
+    "id": "v_mono",
+    "tipo": "vocab",
+    "lema": "もの",
+    "kana": "もの",
+    "romaji": "mono",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "thing; object; article; stuff"
+  },
+  "v_en": {
+    "id": "v_en",
+    "tipo": "vocab",
+    "lema": "円",
+    "kana": "えん",
+    "romaji": "en",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "yen (currency of Japan); circle"
+  },
+  "v_subete": {
+    "id": "v_subete",
+    "tipo": "vocab",
+    "lema": "全て",
+    "kana": "すべて",
+    "romaji": "subete",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "everything; all; the whole"
+  },
+  "v_tsunageru": {
+    "id": "v_tsunageru",
+    "tipo": "vocab",
+    "lema": "繋げる",
+    "kana": "つなげる",
+    "romaji": "tsunageru",
+    "classe": "verbo ichidan",
+    "jlpt": "N2",
+    "significado": "to connect; to tie; to fasten"
+  },
+  "v_datte": {
+    "id": "v_datte",
+    "tipo": "vocab",
+    "lema": "だって",
+    "kana": "だって",
+    "romaji": "datte",
+    "classe": "conjunção",
+    "jlpt": "N3",
+    "significado": "after all; because; even"
+  },
+  "v_owari": {
+    "id": "v_owari",
+    "tipo": "vocab",
+    "lema": "終わり",
+    "kana": "おわり",
+    "romaji": "owari",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "end; ending; close; conclusion"
+  },
+  "v_yukisaki": {
+    "id": "v_yukisaki",
+    "tipo": "vocab",
+    "lema": "行き先",
+    "kana": "ゆきさき",
+    "romaji": "yukisaki",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "destination; whereabouts"
+  },
+  "v_korosu": {
+    "id": "v_korosu",
+    "tipo": "vocab",
+    "lema": "殺す",
+    "kana": "ころす",
+    "romaji": "korosu",
+    "classe": "verbo godan",
+    "jlpt": "N3",
+    "significado": "to kill; to slay; to murder"
+  },
+  "v_hazu": {
+    "id": "v_hazu",
+    "tipo": "vocab",
+    "lema": "はず",
+    "kana": "はず",
+    "romaji": "hazu",
+    "classe": "auxiliar",
+    "jlpt": "N4",
+    "significado": "should (be); bound (to be); expected (to be); must (be)"
+  },
+  "v_keshiki": {
+    "id": "v_keshiki",
+    "tipo": "vocab",
+    "lema": "景色",
+    "kana": "けしき",
+    "romaji": "keshiki",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "scenery; scene; landscape"
+  },
+  "v_sasu": {
+    "id": "v_sasu",
+    "tipo": "vocab",
+    "lema": "刺す",
+    "kana": "さす",
+    "romaji": "sasu",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to pierce; to stab; to prick"
+  },
+  "v_jibun": {
+    "id": "v_jibun",
+    "tipo": "vocab",
+    "lema": "自分",
+    "kana": "じぶん",
+    "romaji": "jibun",
+    "classe": "pronome",
+    "jlpt": "N5",
+    "significado": "myself; yourself; oneself; himself; herself; I; me"
+  },
+  "v_mori": {
+    "id": "v_mori",
+    "tipo": "vocab",
+    "lema": "森",
+    "kana": "もり",
+    "romaji": "mori",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "forest"
+  },
+  "v_soto": {
+    "id": "v_soto",
+    "tipo": "vocab",
+    "lema": "外",
+    "kana": "そと",
+    "romaji": "soto",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "outside; exterior"
+  },
+  "v_fumidasu": {
+    "id": "v_fumidasu",
+    "tipo": "vocab",
+    "lema": "踏み出す",
+    "kana": "ふみだす",
+    "romaji": "fumidasu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to step forward; to step forth; to advance"
+  },
+  "v_beki": {
+    "id": "v_beki",
+    "tipo": "vocab",
+    "lema": "べき",
+    "kana": "べき",
+    "romaji": "beki",
+    "classe": "auxiliar",
+    "jlpt": "N3",
+    "significado": "should; must; ought to"
+  },
+  "v_ronsha": {
+    "id": "v_ronsha",
+    "tipo": "vocab",
+    "lema": "論者",
+    "kana": "ろんしゃ",
+    "romaji": "ronsha",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "advocate; disputant; debater"
+  },
+  "v_sama": {
+    "id": "v_sama",
+    "tipo": "vocab",
+    "lema": "様",
+    "kana": "さま",
+    "romaji": "sama",
+    "classe": "sufixo",
+    "jlpt": "N1",
+    "significado": "Mr; Mrs; Miss; Ms"
+  },
+  "v_zen'aku": {
+    "id": "v_zen'aku",
+    "tipo": "vocab",
+    "lema": "善悪",
+    "kana": "ぜんあく",
+    "romaji": "zen aku",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "right and wrong; good and evil"
+  },
+  "v_tatougai": {
+    "id": "v_tatougai",
+    "tipo": "vocab",
+    "lema": "多頭飼い",
+    "kana": "たとうがい",
+    "romaji": "tatougai",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "owning multiple animals"
+  },
+  "v_shingai": {
+    "id": "v_shingai",
+    "tipo": "vocab",
+    "lema": "侵害",
+    "kana": "しんがい",
+    "romaji": "shingai",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "infringement; violation; invasion"
+  },
+  "v_iifurasu": {
+    "id": "v_iifurasu",
+    "tipo": "vocab",
+    "lema": "言いふらす",
+    "kana": "いいふらす",
+    "romaji": "iifurasu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to spread (e.g. a rumor); to circulate; to disseminate"
+  },
+  "v_masshiro": {
+    "id": "v_masshiro",
+    "tipo": "vocab",
+    "lema": "真っ白",
+    "kana": "まっしろ",
+    "romaji": "masshiro",
+    "classe": "adjetivo-na",
+    "jlpt": "N2",
+    "significado": "pure white"
+  },
+  "v_sumu": {
+    "id": "v_sumu",
+    "tipo": "vocab",
+    "lema": "澄む",
+    "kana": "すむ",
+    "romaji": "sumu",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to become clear (water, air, etc.); to become transparent"
+  },
+  "v_hikari": {
+    "id": "v_hikari",
+    "tipo": "vocab",
+    "lema": "光",
+    "kana": "ひかり",
+    "romaji": "hikari",
+    "classe": "substantivo",
+    "jlpt": "N4",
+    "significado": "light; illumination; ray; beam; gleam; glow"
+  },
+  "v_you": {
+    "id": "v_you",
+    "tipo": "vocab",
+    "lema": "よう",
+    "kana": "よう",
+    "romaji": "you",
+    "classe": "substantivo",
+    "jlpt": "N3",
+    "significado": "appearing ...; looking ...; like; similar to"
+  },
+  "v_kazasu": {
+    "id": "v_kazasu",
+    "tipo": "vocab",
+    "lema": "かざす",
+    "kana": "かざす",
+    "romaji": "kazasu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to hold up over one's head; to hold aloft; to hold (one's hands) out"
+  },
+  "v_sukima": {
+    "id": "v_sukima",
+    "tipo": "vocab",
+    "lema": "隙間",
+    "kana": "すきま",
+    "romaji": "sukima",
+    "classe": "substantivo",
+    "jlpt": "N2",
+    "significado": "gap; opening; aperture; crevice; crack"
+  },
+  "v_tsutau": {
+    "id": "v_tsutau",
+    "tipo": "vocab",
+    "lema": "伝う",
+    "kana": "つたう",
+    "romaji": "tsutau",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to move along; to go alongside; to walk along"
+  },
+  "v_ugoku": {
+    "id": "v_ugoku",
+    "tipo": "vocab",
+    "lema": "動く",
+    "kana": "うごく",
+    "romaji": "ugoku",
+    "classe": "verbo godan",
+    "jlpt": "N4",
+    "significado": "to move; to stir; to shift; to shake; to swing"
+  },
+  "v_yubisaki": {
+    "id": "v_yubisaki",
+    "tipo": "vocab",
+    "lema": "指先",
+    "kana": "ゆびさき",
+    "romaji": "yubisaki",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "fingertip; finger; toe tip; toe"
+  },
+  "v_kizamu": {
+    "id": "v_kizamu",
+    "tipo": "vocab",
+    "lema": "刻む",
+    "kana": "きざむ",
+    "romaji": "rizumu",
+    "classe": "verbo godan",
+    "jlpt": "N2",
+    "significado": "to mince; to carve; to engrave; to etch (into one's mind)"
+  },
+  "v_arittake": {
+    "id": "v_arittake",
+    "tipo": "vocab",
+    "lema": "ありったけ",
+    "kana": "ありったけ",
+    "romaji": "arittake",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "everything; the whole; as much as possible"
   }
 }

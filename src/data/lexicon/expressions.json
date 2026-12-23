@@ -18,5 +18,15 @@
     "classe": "expressão coloquial",
     "jlpt": "N?",
     "significado": "after a noun = 'even' (でも); at the start = 'but / because'; at the end = 'they say'"
+  },
+  "g_eto": {
+    "id": "g_eto",
+    "tipo": "expression",
+    "lema": "へと",
+    "kana": "へと",
+    "romaji": "eto",
+    "classe": "expressão coloquial",
+    "jlpt": "N?",
+    "significado": "to; towards; for"
   }
 }

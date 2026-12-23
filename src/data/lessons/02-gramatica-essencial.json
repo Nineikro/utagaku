@@ -1,0 +1,3127 @@
+[
+  {
+    "id": "tk_12_forma_polida_stem",
+    "moduleId": "essencial",
+    "taeKimRef": "4.1",
+    "order": 1,
+    "title": "Forma Polida e Raiz Verbal (〜ます・です)",
+    "subtitle": "Como extrair a raiz (masu-stem) dos verbos e transformar qualquer frase em linguagem polida",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "g_desu",
+      "g_da",
+      "v_korogaru",
+      "v_kanaderu",
+      "v_kasaneru",
+      "v_mazeru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "丁寧語",
+        "kana": "ていねいご",
+        "romaji": "teineigo",
+        "meaning": "linguagem polida"
+      },
+      {
+        "jp": "食べる",
+        "kana": "たべる",
+        "romaji": "taberu",
+        "meaning": "comer (Ichidan → 食べ)"
+      },
+      {
+        "jp": "泳ぐ",
+        "kana": "およぐ",
+        "romaji": "oyogu",
+        "meaning": "nadar (Godan → 泳ぎ)"
+      },
+      {
+        "jp": "休み",
+        "kana": "やすみ",
+        "romaji": "yasumi",
+        "meaning": "descanso; folga (raiz nominalizada)"
+      },
+      {
+        "jp": "かわいい",
+        "kana": "かわいい",
+        "romaji": "kawaii",
+        "meaning": "fofo; bonito (i-adj)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "A raiz do verbo (masu-stem) — a peça mais versátil da língua",
+        "conteudo": "Antes de colocar um verbo na forma polida, extraímos a raiz (stem). Ela não serve só para 「〜ます」: também aparece em verbos compostos (走り出す, 混ぜ合わせる), com 「〜ながら」 e para dizer 'ir fazer algo' (映画を見に行く).",
+        "destaques": [
+          "Ichidan (ru-verb): tire o 「る」 → 食べる → 食べ / 見る → 見 / 奏でる → 奏で.",
+          "Godan (u-verb): troque a vogal final de -u para -i → 泳ぐ(gu) → 泳ぎ(gi) / 転がる(ru) → 転がり(ri) / 遊ぶ(bu) → 遊び(bi).",
+          "Exceções: する → し / 来る(くる) → き(来).",
+          "Uso clássico com movimento: [raiz] + に + 行く/来る = ir/vir para fazer algo (明日、映画を見に行く = amanhã vou ver um filme)."
+        ]
+      },
+      {
+        "subtitulo": "Conjugando verbos com 「〜ます」",
+        "conteudo": "A forma polida sempre fecha a frase completa (nunca vai no meio de uma oração relativa). Basta colar o final de 「ます」 na raiz do verbo:",
+        "tabela": {
+          "colunas": [
+            "Tempo",
+            "Sufixo",
+            "Exemplo com 遊ぶ (raiz 遊び)"
+          ],
+          "linhas": [
+            [
+              "Não-passado positivo",
+              "〜ます",
+              "遊びます (brinco / vou brincar)"
+            ],
+            [
+              "Não-passado negativo",
+              "〜ません",
+              "遊びません (não brinco)"
+            ],
+            [
+              "Passado positivo",
+              "〜ました",
+              "遊びました (brinquei)"
+            ],
+            [
+              "Passado negativo",
+              "〜ませんでした",
+              "遊びませんでした (não brinquei)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "「です」 para o resto (e por que 「です」 NÃO é só '「だ」 polido')",
+        "conteudo": "Para frases terminadas em substantivo ou adjetivo, basta acrescentar 「です」 (removendo 「だ」 se houver). Atenção especial ao passado de substantivos/adjetivos-na vs. adjetivos-i:",
+        "tabela": {
+          "colunas": [
+            "Forma",
+            "Adjetivo-i (かわいい)",
+            "Substantivo / Adj-na (静か)"
+          ],
+          "linhas": [
+            [
+              "Positivo",
+              "かわいいです",
+              "静かです (sem だ!)"
+            ],
+            [
+              "Negativo",
+              "かわいくないです (ou ありません)",
+              "静かじゃないです (ou じゃありません)"
+            ],
+            [
+              "Passado",
+              "かわいかったです (nunca かわいいでした!)",
+              "静かでした"
+            ],
+            [
+              "Passado negativo",
+              "かわいくなかったです",
+              "静かじゃなかったです"
+            ]
+          ]
+        },
+        "destaques": [
+          "「です」 não é simplesmente a versão polida de 「だ」: você pode perguntar 「そうですか？」, mas nunca 「そうだか？」; e 「です」 só aparece no fim da frase (「そうだと思います」 ✅ / 「そうですと思います」 ❌)."
+        ],
+        "exemplos": [
+          {
+            "jp": "私は今日も転がります。",
+            "romaji": "Watashi wa kyou mo korogarimasu.",
+            "traducao": "Eu rolo hoje também. (Rolling Girl)"
+          },
+          {
+            "jp": "まだですよ。",
+            "romaji": "Mada desu yo.",
+            "traducao": "Ainda não, viu. (Rolling Girl)"
+          },
+          {
+            "jp": "明日、映画を見に行きます。",
+            "romaji": "Ashita, eiga wo mi ni ikimasu.",
+            "traducao": "Amanhã vou assistir a um filme."
+          },
+          {
+            "jp": "先週見た映画はとても面白かったです。",
+            "romaji": "Senshuu mita eiga wa totemo omoshirokatta desu.",
+            "traducao": "O filme que vi semana passada foi muito interessante."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Nunca diga 「〜いでした」 com adjetivos-i! Primeiro conjugue o adjetivo-i para o passado (かわいかった, 面白かった) e só depois cole 「です」.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「転がる」 (ころがる — rolar) para a forma polida positiva (-masu), como em Rolling Girl:",
+        "baseWord": "転がる",
+        "reading": "ころがる",
+        "acceptedAnswers": [
+          "転がります",
+          "ころがります"
+        ],
+        "explanation": "Raiz de 転がる (Godan): る → り (転がり) + ます = 転がります."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Ichidan 「食べる」 (たべる — comer) para o passado negativo polido ('não comi'):",
+        "baseWord": "食べる",
+        "reading": "たべる",
+        "acceptedAnswers": [
+          "食べませんでした",
+          "たべませんでした"
+        ],
+        "explanation": "Raiz de 食べる (Ichidan): 食べ + ませんでした = 食べませんでした."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase coloca o adjetivo-i 「かわいい」 corretamente no PASSADO polido?",
+        "options": [
+          "かわいいでした。",
+          "かわいかったです。",
+          "かわいいました。",
+          "かわいくでした。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjetivos-i conjugam primeiro para 「〜かった」 e depois recebem 「です」 → かわいかったです. 「〜でした」 é só para substantivos e adjetivos-na."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'Vou assistir a um filme' (raiz do verbo + partícula + 行く):",
+        "before": "映画を見",
+        "after": "行きます。",
+        "options": [
+          "を",
+          "に",
+          "で",
+          "は"
+        ],
+        "correctAnswer": "に",
+        "explanation": "Para indicar o propósito de ir/vir fazer uma ação, usamos [raiz do verbo] + に + 行く/来る."
+      }
+    ]
+  },
+  {
+    "id": "tk_13_pronomes_tratamento",
+    "moduleId": "essencial",
+    "taeKimRef": "4.2",
+    "order": 2,
+    "title": "Como se Referir a Si Mesmo e aos Outros",
+    "subtitle": "私・僕・俺, por que evitar あなた, sufixos de nome e termos de família",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "v_watashi",
+      "v_boku",
+      "v_kimi",
+      "v_anata",
+      "v_bokura"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "私 / 僕 / 俺",
+        "kana": "わたし / ぼく / おれ",
+        "romaji": "watashi / boku / ore",
+        "meaning": "eu (neutro / masc. suave / masc. bruto)"
+      },
+      {
+        "jp": "君 / あなた",
+        "kana": "きみ / あなた",
+        "romaji": "kimi / anata",
+        "meaning": "você (íntimo-direto / distante-formal)"
+      },
+      {
+        "jp": "彼 / 彼女",
+        "kana": "かれ / かのじょ",
+        "romaji": "kare / kanojo",
+        "meaning": "ele (namorado) / ela (namorada)"
+      },
+      {
+        "jp": "母 / お母さん",
+        "kana": "はは / おかあさん",
+        "romaji": "haha / okaasan",
+        "meaning": "minha mãe (fora) / mãe (polido)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Vários jeitos de dizer 'eu' (e o mito do 'você')",
+        "conteudo": "Em japonês, o pronome carrega gênero, intimidade e nível de formalidade. Já para 'você', a regra de ouro na vida real é usar o NOME da pessoa (com さん, くん, ちゃん ou título como 先生) ou omitir o pronome — ficar repetindo 「あなた」 soa acusatório ou distante.",
+        "tabela": {
+          "colunas": [
+            "Pronome",
+            "Nuance e uso principal"
+          ],
+          "linhas": [
+            [
+              "私 (わたくし / わたし)",
+              "わたくし = super formal; わたし = neutro/polido para qualquer pessoa"
+            ],
+            [
+              "僕 (ぼく)",
+              "Masculino suave/educado — muito comum em músicas (até cantado por vozes femininas)"
+            ],
+            [
+              "俺 (おれ) / あたし",
+              "俺 = masculino bem casual/áspero; あたし = feminino casual"
+            ],
+            [
+              "あなた / 君 (きみ)",
+              "Na fala real, evite; mas em MÚSICAS aparecem o tempo todo com carga poética/romântica"
+            ],
+            [
+              "お前 (おまえ) / あんた",
+              "Bem ásperos ou íntimos demais; 手前(てめえ) e 貴様(きさま) são ofensivos (nível anime/mangá)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Terceira pessoa e família (dentro vs. fora de casa)",
+        "conteudo": "「彼」 e 「彼女」 significam tanto 'ele/ela' quanto 'namorado/namorada' — só o contexto decide. Já para família, ao falar da SUA família para alguém de fora você usa a forma humilde/simples, e para a família dos OUTROS usa a forma respeitosa:",
+        "tabela": {
+          "colunas": [
+            "Parentesco",
+            "Sua família (p/ terceiros)",
+            "Família de outra pessoa"
+          ],
+          "linhas": [
+            [
+              "Mãe / Pai",
+              "母 (はは) / 父 (ちち)",
+              "お母さん / お父さん"
+            ],
+            [
+              "Irmã / Irmão mais velho",
+              "姉 (あね) / 兄 (あに)",
+              "お姉さん / お兄さん"
+            ],
+            [
+              "Irmã / Irmão mais novo",
+              "妹 (いもうと) / 弟 (おとうと)",
+              "妹さん / 弟さん"
+            ],
+            [
+              "Esposa / Marido",
+              "妻 (つま) / 夫 (おっと)",
+              "奥さん / ご主人"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "さよならはあなたから言った。",
+            "romaji": "Sayonara wa anata kara itta.",
+            "traducao": "Foi você quem disse adeus. (Charles)"
+          },
+          {
+            "jp": "ただの僕さ。",
+            "romaji": "Tada no boku sa.",
+            "traducao": "Sou apenas eu. (Villain)"
+          },
+          {
+            "jp": "キミに心から思って欲しいの。",
+            "romaji": "Kimi ni kokoro kara omotte hoshii no.",
+            "traducao": "Quero que você pense do fundo do coração. (World is Mine)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Em letras de música Vocaloid, 「僕」「君」 e 「あなた」 são super comuns por questão de ritmo e poesia — só lembre de não traduzir esse hábito direto para uma conversa real no Japão.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Numa conversa normal no Japão, qual é o jeito mais natural de se dirigir à pessoa com quem você está falando?",
+        "options": [
+          "Usar 「あなた」 em todas as frases",
+          "Usar 「貴様」 para mostrar respeito",
+          "Usar o nome/título da pessoa (ex.: 田中さん, 先生) ou omitir o pronome",
+          "Usar 「彼女」 ou 「彼」"
+        ],
+        "correctIndex": 2,
+        "explanation": "Em japonês, usar o nome + sufixo (ou omitir, já que o ouvinte é óbvio) é o padrão natural; 「あなた」 repetido soa distante ou rude."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Você está falando sobre a SUA própria mãe para um colega de trabalho. Qual termo deve usar?",
+        "options": [
+          "お母さん",
+          "母 (はは)",
+          "奥さん",
+          "お姉さん"
+        ],
+        "correctIndex": 1,
+        "explanation": "Para falar da própria família a pessoas de fora, usa-se a forma simples/humilde: 「母」(mãe), 「父」(pai)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual pronome para 'eu' é a leitura mais formal de 「私」 (ex.: discursos ou ambiente corporativo rígido)?",
+        "options": [
+          "あたし",
+          "ぼく",
+          "わたくし",
+          "おれ"
+        ],
+        "correctIndex": 2,
+        "explanation": "「私」 lido como 「わたくし」 é a forma mais formal (unissex); 「わたし」 é a forma neutra/polida padrão."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Você quer perguntar à Tanaka-san sobre a mãe DELA ('Onde está sua mãe?'):",
+        "before": "",
+        "after": "はどこですか。",
+        "options": [
+          "母",
+          "お母さん",
+          "父",
+          "妻"
+        ],
+        "correctAnswer": "お母さん",
+        "explanation": "Ao falar da família de outra pessoa, sempre usamos a forma respeitosa: 「お母さん」."
+      }
+    ]
+  },
+  {
+    "id": "tk_14_perguntas_ka",
+    "moduleId": "essencial",
+    "taeKimRef": "4.3",
+    "order": 3,
+    "title": "Perguntas com か e Pronomes Indefinidos",
+    "subtitle": "か no polido vs. casual, perguntas embutidas (〜かどうか) e combinações 誰か・誰も・誰でも",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "p_ka",
+      "p_mo",
+      "v_dare",
+      "v_nani",
+      "v_nanika",
+      "v_itsuka",
+      "v_itsumo"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "誰か / 誰も / 誰でも",
+        "kana": "だれか / だれも / だれでも",
+        "romaji": "dareka / daremo / daredemo",
+        "meaning": "alguém / ninguém / qualquer um"
+      },
+      {
+        "jp": "何か / 何も / 何でも",
+        "kana": "なにか / なにも / なんでも",
+        "romaji": "nanika / nanimo / nandemo",
+        "meaning": "algo / nada / qualquer coisa"
+      },
+      {
+        "jp": "いつか / いつも / いつでも",
+        "kana": "いつか / いつも / いつでも",
+        "romaji": "itsuka / itsumo / itsudemo",
+        "meaning": "algum dia / sempre / a qualquer hora"
+      },
+      {
+        "jp": "どうか",
+        "kana": "どうか",
+        "romaji": "dou ka",
+        "meaning": "se... ou não (com か)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "「か」 na forma polida vs. na forma casual",
+        "conteudo": "Na forma polida, basta colocar 「か」 no fim da frase (sem precisar de 「？」 e NUNCA usando 「だ」 antes). Já na fala casual, 「か」 costuma soar retórico, sarcástico ou áspero — em perguntas reais casuais, prefira apenas subir a entonação ou usar 「の？」.",
+        "destaques": [
+          "Polido: お母さんはどこですか。(Onde está sua mãe?) / 食べに行きませんか。(Convite educado: 'Não quer ir comer?').",
+          "Casual real: 食べる？ / あるの？ (evite 「あるか？」 para perguntas comuns — 「あるかよ！」 soa como 'até parece que eu tenho!').",
+          "Pergunta embutida dentro de outra frase: use 「か」 no fim da sub-oração (昨日何を食べたか忘れた = Esqueci o que comi ontem). Para perguntas de sim/não, use 「〜かどうか」 ('se... ou não'): 学校に行ったかどうか知らない (Não sei se foi à escola ou não)."
+        ]
+      },
+      {
+        "subtitulo": "Palavras interrogativas + か / も / でも",
+        "conteudo": "Combinar palavras interrogativas (誰, 何, いつ, どこ, どれ) com essas três partículas gera todo o sistema de 'alguém / ninguém / qualquer um':",
+        "tabela": {
+          "colunas": [
+            "Base",
+            "+ か (algum)",
+            "+ も (negativo = nenhum)",
+            "+ でも (qualquer)"
+          ],
+          "linhas": [
+            [
+              "誰 (quem)",
+              "誰か (alguém)",
+              "誰も + neg (ninguém)",
+              "誰でも (qualquer um)"
+            ],
+            [
+              "何 (o quê)",
+              "何か (algo)",
+              "何も + neg (nada)",
+              "何でも (なんでも! — qualquer coisa)"
+            ],
+            [
+              "いつ (quando)",
+              "いつか (algum dia)",
+              "いつも (sempre — pos/neg)",
+              "いつでも (qualquer hora)"
+            ],
+            [
+              "どこ (onde)",
+              "どこか (algum lugar)",
+              "どこも / どこにも (lugar nenhum)",
+              "どこでも (qualquer lugar)"
+            ],
+            [
+              "どれ (qual)",
+              "どれか (algum deles)",
+              "どれも (todos / nenhum)",
+              "どれでも (qualquer um deles)"
+            ]
+          ]
+        },
+        "destaques": [
+          "Atenção à leitura: 「何でも」 se lê 「なんでも」 (nunca なにでも).",
+          "Com partículas de lugar como 「に」, a ordem é sempre 「どこにも行かなかった」 (o 「に」 vem ANTES do 「も」)."
+        ],
+        "exemplos": [
+          {
+            "jp": "もうすぐ何か見えるだろう。",
+            "romaji": "Mou sugu nanika mieru darou.",
+            "traducao": "Logo deve dar para ver alguma coisa. (Rolling Girl)"
+          },
+          {
+            "jp": "此処には誰もいない。",
+            "romaji": "Koko ni wa dare mo inai.",
+            "traducao": "Não há ninguém aqui. (Charles)"
+          },
+          {
+            "jp": "何もないな。",
+            "romaji": "Nani mo nai na.",
+            "traducao": "Não há nada mesmo. (Charles)"
+          },
+          {
+            "jp": "この質問の答えは誰でも分かる。",
+            "romaji": "Kono shitsumon no kotae wa daredemo wakaru.",
+            "traducao": "Qualquer um sabe a resposta desta pergunta."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde a pegadinha da ordem: 「どこにも」(a lugar nenhum) coloca o 「に」 no meio — porque esse 「も」 é a mesma partícula de tópico que já vimos no Módulo 1.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete o verso de Charles: 'Não há ninguém aqui':",
+        "before": "此処には誰",
+        "after": "いない。",
+        "options": [
+          "か",
+          "も",
+          "でも",
+          "が"
+        ],
+        "correctAnswer": "も",
+        "explanation": "Palavra interrogativa + 「も」 + verbo negativo expressa totalidade negativa: 誰もいない = não há ninguém."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Como se lê e o que significa 「何でも」?",
+        "options": [
+          "なにでも — 'nada'",
+          "なんでも — 'qualquer coisa'",
+          "なにか — 'alguma coisa'",
+          "なにも — 'tudo'"
+        ],
+        "correctIndex": 1,
+        "explanation": "「何でも」 é lido 「なんでも」 (nunca なにでも) e significa 'qualquer coisa'."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase significa 'Não sei SE o professor foi à escola ou não'?",
+        "options": [
+          "先生が学校に行ったから知らない。",
+          "先生が学校に行ったかどうか知らない。",
+          "先生が学校に行ったかだ知らない。",
+          "先生が学校に行ったでも知らない。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Para embutir uma pergunta de sim/não dentro de outra frase, usamos 「〜かどうか」 ('se... ou não')."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'Esqueci o que comi ontem':",
+        "pieces": [
+          "忘れた",
+          "何を食べた",
+          "昨日",
+          "か"
+        ],
+        "correctOrder": [
+          "昨日",
+          "何を食べた",
+          "か",
+          "忘れた"
+        ],
+        "explanation": "A mini-pergunta 「昨日何を食べたか」 (o que comi ontem) fecha com 「か」 antes do verbo principal 「忘れた」."
+      }
+    ]
+  },
+  {
+    "id": "tk_15_frases_compostas_te",
+    "moduleId": "essencial",
+    "taeKimRef": "4.4",
+    "order": 4,
+    "title": "Frases Compostas e a Forma -te (て・から・ので・のに・けど・し・たり)",
+    "subtitle": "Conectando ações, estados, causas, contrastes e listas de ações na mesma frase",
+    "estimatedMinutes": 8,
+    "relatedEntryIds": [
+      "g_node",
+      "g_dakara",
+      "g_noni",
+      "p_kara",
+      "p_ga",
+      "p_shi",
+      "v_kakaeru",
+      "v_nurasu"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "から / ので",
+        "kana": "から / ので",
+        "romaji": "kara / node",
+        "meaning": "porque; por isso (direto / mais suave)"
+      },
+      {
+        "jp": "のに",
+        "kana": "のに",
+        "romaji": "noni",
+        "meaning": "embora; apesar de (com frustração)"
+      },
+      {
+        "jp": "が / けど",
+        "kana": "が / けど",
+        "romaji": "ga / kedo",
+        "meaning": "mas; porém (também conecta contexto)"
+      },
+      {
+        "jp": "し",
+        "kana": "し",
+        "romaji": "shi",
+        "meaning": "e além disso... (lista motivos)"
+      },
+      {
+        "jp": "〜たりする",
+        "kana": "たりする",
+        "romaji": "tari suru",
+        "meaning": "fazer coisas como X e Y"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Encadeando estados e ações com a forma -te",
+        "conteudo": "Para ligar vários adjetivos, substantivos ou ações em sequência ('fui, comi e dormi'), todos os itens anteriores vão para a forma conectiva — e só o ÚLTIMO define o tempo da frase inteira:",
+        "tabela": {
+          "colunas": [
+            "Classe",
+            "Regra da forma -te",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Substantivo / Adj-na",
+              "Anexe 「で」",
+              "きれいで、静かで (limpo, silencioso e...)"
+            ],
+            [
+              "Adjetivo-i / Negativo (〜ない)",
+              "Troque 「い」 por 「くて」",
+              "狭くて / じゃなくて / 食べなくて / いい → よくて"
+            ],
+            [
+              "Verbo (positivo)",
+              "Pegue o PASSADO e troque た→て / だ→で",
+              "食べた→食べて / 飲んだ→飲んで / 行った→行って"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Causa, contraste e listas de ações",
+        "conteudo": "Além da forma -te, o Capítulo 4.4 apresenta os conectores mais usados do japonês para juntar duas orações:",
+        "tabela": {
+          "colunas": [
+            "Conector",
+            "Sentido",
+            "Regra com substantivo/adj-na"
+          ],
+          "linhas": [
+            [
+              "から",
+              "Porque (razão direta)",
+              "Exige 「だ」: 学生だから (senão vira 'de')"
+            ],
+            [
+              "ので (falado: んで)",
+              "Porque / já que (mais suave/polido)",
+              "Exige 「な」: 学生なので / 静かなので"
+            ],
+            [
+              "のに",
+              "Apesar de / embora (frustração)",
+              "Exige 「な」: 学生なのに (apesar de ser estudante...)"
+            ],
+            [
+              "が / けど",
+              "Mas / porém (ou simples gancho)",
+              "Exige 「だ」: 暇だけど (estou livre, mas...)"
+            ],
+            [
+              "し",
+              "Lista vários motivos ('e ainda...')",
+              "Exige 「だ」: 先生だし、年上だし"
+            ],
+            [
+              "〜たり〜たりする",
+              "Fazer coisas como X e Y (lista aberta)",
+              "Passado + り: 見たり、読んだりする (tempo fica no する)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "花束を抱えて歩いた。",
+            "romaji": "Hanataba wo kakaete aruita.",
+            "traducao": "Caminhei segurando um buquê. (Charles)"
+          },
+          {
+            "jp": "まだまだ先は見えないので。",
+            "romaji": "Mada mada saki wa mienai node.",
+            "traducao": "Pois ainda não dá para ver o que está à frente. (Rolling Girl)"
+          },
+          {
+            "jp": "互いのせいで今があるのに。",
+            "romaji": "Tagai no sei de ima ga aru noni.",
+            "traducao": "Apesar de o presente existir por culpa de nós dois. (Charles)"
+          },
+          {
+            "jp": "映画を見たり、本を読んだりした。",
+            "romaji": "Eiga wo mitari, hon wo yondari shita.",
+            "traducao": "Fiz coisas como ver filmes e ler livros."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "A regra de ouro dos conectores com substantivo/adjetivo-na: os que começam com 「の」 (ので, のに) exigem 「な」; os outros (から, が, けど, し) exigem 「だ」.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「飲む」 (のむ — beber) para a forma -te:",
+        "baseWord": "飲む",
+        "reading": "のむ",
+        "acceptedAnswers": [
+          "飲んで",
+          "のんで"
+        ],
+        "explanation": "Passado de 飲む é 飲んだ; trocando 「だ」 por 「で」 obtemos 「飲んで」."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete: 'Apesar de ser estudante, ela não estuda' (substantivo + のに):",
+        "before": "学生",
+        "after": "のに、勉強しない。",
+        "options": [
+          "だ",
+          "な",
+          "の",
+          "で"
+        ],
+        "correctAnswer": "な",
+        "explanation": "Assim como 「ので」, o conector 「のに」 exige 「な」 depois de substantivos e adjetivos-na → 学生なのに."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o adjetivo-i 「狭い」 (せまい — estreito) para a forma conectiva (-kute):",
+        "baseWord": "狭い",
+        "reading": "せまい",
+        "acceptedAnswers": [
+          "狭くて",
+          "せまくて"
+        ],
+        "explanation": "Para encadear adjetivos-i, tiramos o 「い」 final e adicionamos 「くて」 → 狭くて."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Na frase 「映画を見たり、本を読んだりした。」, o que determina que tudo está no passado?",
+        "options": [
+          "O 「たり」 em cada verbo sempre indica passado",
+          "Apenas o 「した」 final — porque 「〜たりする」 pode estar no presente, passado ou negativo",
+          "A partícula 「を」",
+          "O verbo 「見る」 vir primeiro"
+        ],
+        "correctIndex": 1,
+        "explanation": "Embora 「〜たり」 seja formado a partir da base do passado + り, o tempo e a polaridade da frase inteira são controlados pelo 「する」 no final (する / した / しない / しなかった)."
+      }
+    ]
+  },
+  {
+    "id": "tk_16_usos_forma_te",
+    "moduleId": "essencial",
+    "taeKimRef": "4.5",
+    "order": 5,
+    "title": "Outros Usos da Forma -te (ている・てある・ておく・ていく/くる)",
+    "subtitle": "Ações contínuas, estados resultantes, preparação para o futuro e direção no tempo",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "g_teiru",
+      "g_teiku",
+      "g_deiru",
+      "v_shiru",
+      "v_wakaru",
+      "v_miru",
+      "v_wasureru",
+      "v_fueru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "〜ている / 〜てる",
+        "kana": "ている / てる",
+        "romaji": "te iru / te ru",
+        "meaning": "estar fazendo; estado contínuo"
+      },
+      {
+        "jp": "〜てある",
+        "kana": "てある",
+        "romaji": "te aru",
+        "meaning": "estar feito (estado resultante intencional)"
+      },
+      {
+        "jp": "〜ておく / 〜とく",
+        "kana": "ておく / とく",
+        "romaji": "te oku / toku",
+        "meaning": "fazer de antemão (preparação)"
+      },
+      {
+        "jp": "〜ていく / 〜てくる",
+        "kana": "ていく / てくる",
+        "romaji": "te iku / te kuru",
+        "meaning": "ir fazendo (futuro) / vir fazendo (até agora)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "「〜ている」: ação em andamento vs. estado resultante",
+        "conteudo": "Colando 「いる」 na forma -te (que passa a conjugar como um verbo Ichidan normal), você descreve continuidade. Na fala e nas músicas, o 「い」 quase sempre cai: 「食べている → 食べてる」, 「言っていない → 言ってない」.",
+        "destaques": [
+          "Ação em andamento: 昼ご飯を食べている (está almoçando), 描いてた (estava desenhando — Charles).",
+          "Estado resultante (pegadinha clássica!): verbos de mudança ou movimento não viram gerúndio — 「結婚している」 = está casado; 「家に帰っている」 = já voltou e está em casa; 「来ている」 = já chegou e está aqui.",
+          "「知る」 vs. 「分かる」: em japonês 'saber' é um estado contínuo → 「知っている」 (eu sei). Já 「分かっている」 significa 'já entendi / já saquei' (cuidado: pode soar impaciente como 'tá, tá, já entendi')."
+        ]
+      },
+      {
+        "subtitulo": "「〜てある」, 「〜ておく」 e 「〜ていく / 〜てくる」",
+        "conteudo": "Trocando o auxiliar depois da forma -te, o sentido muda completamente:",
+        "tabela": {
+          "colunas": [
+            "Estrutura",
+            "Sentido",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "〜てある",
+              "Algo já foi deixado pronto/feito (estado resultante)",
+              "準備はもうしてあるよ (Os preparativos já estão feitos)"
+            ],
+            [
+              "〜ておく (falado: 〜とく)",
+              "Fazer algo pensando no futuro (deixar preparado)",
+              "晩ご飯を作っておく / 作っとく (Deixar o jantar pronto)"
+            ],
+            [
+              "〜ていく",
+              "Ir embora fazendo / tendência avançando para o futuro",
+              "忘れていく (ir esquecendo aos poucos — Charles)"
+            ],
+            [
+              "〜てくる",
+              "Vir fazendo / processo que veio do passado até agora",
+              "勉強してきた (vim estudando até hoje)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "この街は僕等の夢を見てる。",
+            "romaji": "Kono machi wa bokura no yume wo miteru.",
+            "traducao": "Esta cidade está sonhando nossos sonhos. (Charles)"
+          },
+          {
+            "jp": "今日だって互いの事を忘れていくんだね。",
+            "romaji": "Kyou datte tagai no koto wo wasurete iku nda ne.",
+            "traducao": "Mesmo hoje estamos indo esquecer um do outro. (Charles)"
+          },
+          {
+            "jp": "べつにわがままなんて言ってないんだから。",
+            "romaji": "Betsu ni wagamama nante ittenai ndakara.",
+            "traducao": "Não estou sendo egoísta nem nada. (World is Mine)"
+          },
+          {
+            "jp": "増えていた後悔。",
+            "romaji": "Fuete ita koukai.",
+            "traducao": "Arrependimentos que vinham crescendo. (Charles)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde o truque do tempo em 「〜ていく」 vs. 「〜てくる」: 「いく」 aponta do presente para o futuro (vai continuar crescendo/esquecendo); 「くる」 aponta do passado até o agora (veio acontecendo até hoje).",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "O que significa 「もう家に帰っている」?",
+        "options": [
+          "Está no caminho voltando para casa agora",
+          "Já voltou para casa e está lá agora",
+          "Vai voltar para casa amanhã",
+          "Não voltou para casa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Com verbos de movimento como 「帰る」「行く」「来る」, 「〜ている」 indica o estado resultante após o movimento ter sido concluído."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'Vou deixar o jantar feito de antemão (para mais tarde)':",
+        "before": "晩ご飯を作って",
+        "after": "。",
+        "options": [
+          "おく",
+          "いる",
+          "くる",
+          "ある"
+        ],
+        "correctAnswer": "おく",
+        "explanation": "「〜ておく」 (coloquial 「〜とく」) indica realizar uma ação em preparação para o futuro."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Conjugue 「読む」 (よむ — ler) para 'estou lendo' na forma completa (〜ている):",
+        "baseWord": "読む",
+        "reading": "よむ",
+        "acceptedAnswers": [
+          "読んでいる",
+          "よんでいる"
+        ],
+        "explanation": "Forma -te de 読む é 読んで; somando いる temos 読んでいる."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "No verso de Charles 「互いの事を忘れていく」, qual é o papel do 「いく」 depois de 「忘れて」?",
+        "options": [
+          "Indica que eles vão caminhar até algum lugar",
+          "Indica uma mudança gradual avançando daqui para o futuro ('ir esquecendo aos poucos')",
+          "Indica algo preparado de antemão",
+          "Indica uma ação já terminada no passado"
+        ],
+        "correctIndex": 1,
+        "explanation": "「〜ていく」 no tempo expressa um processo contínuo que segue adiante em direção ao futuro."
+      }
+    ]
+  },
+  {
+    "id": "tk_17_forma_potencial",
+    "moduleId": "essencial",
+    "taeKimRef": "4.6",
+    "order": 6,
+    "title": "Forma Potencial ('Conseguir / Poder Fazer')",
+    "subtitle": "Conjugando capacidade em verbos, a troca de を por が e os casos 見える・聞こえる・あり得る",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "v_nayamu",
+      "v_kawaru",
+      "v_mieru",
+      "v_miru",
+      "v_suru",
+      "v_aru",
+      "p_ga"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "出来る",
+        "kana": "できる",
+        "romaji": "dekiru",
+        "meaning": "conseguir fazer (potencial de する)"
+      },
+      {
+        "jp": "見える / 聞こえる",
+        "kana": "みえる / きこえる",
+        "romaji": "mieru / kikoeru",
+        "meaning": "ser visível / ser audível"
+      },
+      {
+        "jp": "変わる",
+        "kana": "かわる",
+        "romaji": "kawaru",
+        "meaning": "mudar (Godan → 変われる)"
+      },
+      {
+        "jp": "悩む",
+        "kana": "なやむ",
+        "romaji": "nayamu",
+        "meaning": "se preocupar (Godan → 悩める)"
+      },
+      {
+        "jp": "あり得る",
+        "kana": "ありえる / ありうる",
+        "romaji": "arieru / ariuru",
+        "meaning": "ser possível existir"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Como formar o potencial (todo verbo potencial vira Ichidan!)",
+        "conteudo": "Em japonês, 'conseguir fazer' não usa um verbo auxiliar separado — você conjuga o próprio verbo. E o resultado SEMPRE passa a conjugar como um verbo Ichidan (ex.: 話せる → 話せない / 話せた):",
+        "tabela": {
+          "colunas": [
+            "Grupo",
+            "Regra",
+            "Exemplos"
+          ],
+          "linhas": [
+            [
+              "Ichidan (ru-verb)",
+              "Troque 「る」 por 「られる」 (coloquial: 「れる」)",
+              "食べる → 食べられる / 見る → 見られる"
+            ],
+            [
+              "Godan (u-verb)",
+              "Troque a vogal final de -u para -e e adicione 「る」",
+              "話す → 話せる / 書く → 書ける / 変わる → 変われる / 悩む → 悩める"
+            ],
+            [
+              "Exceções",
+              "Irregulares",
+              "する → できる (出来る) / 来る → こられる (来られる)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Partículas e exceções importantes (を → が, 見える, あり得る)",
+        "conteudo": "Como a forma potencial descreve um ESTADO de capacidade (e não uma ação acontecendo), o objeto direto não leva 「を」:",
+        "destaques": [
+          "Troque 「を」 por 「が」 (ou 「は」): 富士山が登れた (Consegui escalar o Monte Fuji ✅ / 富士山を登れた ❌).",
+          "「見える」 (visível) e 「聞こえる」 (audível) são verbos próprios para percepção natural ('dá pra ver/ouvir'). Já 「見られる / 見ることができる」 significa 'ter a oportunidade de ver' (ex.: assistir a um filme de graça).",
+          "「ある」 não tem potencial regular — usa-se 「あり得る」 (lido ありうる ou ありえる no positivo, e só ありえない / ありえた nas outras formas) para dizer 'é possível / impossível'."
+        ],
+        "exemplos": [
+          {
+            "jp": "こんな風に悩めるのかな。",
+            "romaji": "Konna fuu ni nayameru no kana.",
+            "traducao": "Será que posso me preocupar assim? (Charles)"
+          },
+          {
+            "jp": "僕等は変われない。",
+            "romaji": "Bokura wa kawarenai.",
+            "traducao": "Nós não conseguimos mudar. (Charles)"
+          },
+          {
+            "jp": "先は見えないので。",
+            "romaji": "Saki wa mienai node.",
+            "traducao": "Pois não é possível ver o que está adiante. (Rolling Girl)"
+          },
+          {
+            "jp": "漢字は書けますか？",
+            "romaji": "Kanji wa kakemasu ka?",
+            "traducao": "Você consegue escrever kanji?"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Na fala e nas músicas, você vai ver muito a versão curta 「〜れる」 em Ichidan (食べれる em vez de 食べられる) — ela é coloquial, mas saber a oficial 「〜られる」 evita confusão com a voz passiva mais à frente.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「変わる」 (かわる — mudar) para o potencial NEGATIVO ('não conseguir mudar', Charles):",
+        "baseWord": "変わる",
+        "reading": "かわる",
+        "acceptedAnswers": [
+          "変われない",
+          "かわれない"
+        ],
+        "explanation": "Potencial de 変わる (Godan): る → れ + る = 変われる (que vira Ichidan) → negativo: 変われない."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「書く」 (かく — escrever) para a forma potencial ('conseguir escrever'):",
+        "baseWord": "書く",
+        "reading": "かく",
+        "acceptedAnswers": [
+          "書ける",
+          "かける"
+        ],
+        "explanation": "Nos verbos Godan, trocamos a vogal final de -u para -e e adicionamos 「る」: 書く(ku) → 書ける(ke+ru)."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Escolha a partícula correta para a forma potencial ('Consegui escalar o Monte Fuji'):",
+        "before": "富士山",
+        "after": "登れた。",
+        "options": [
+          "を",
+          "が",
+          "で",
+          "へ"
+        ],
+        "correctAnswer": "が",
+        "explanation": "Verbos na forma potencial descrevem um estado de capacidade e não usam 「を」; o padrão é 「が」 (ou 「は」)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a forma potencial correta do verbo irregular 「する」?",
+        "options": [
+          "すられる",
+          "せられる",
+          "できる",
+          "しれる"
+        ],
+        "correctIndex": 2,
+        "explanation": "O potencial de 「する」 é um verbo completamente diferente: 「できる」(出来る)."
+      }
+    ]
+  },
+  {
+    "id": "tk_18_suru_naru_ni",
+    "moduleId": "essencial",
+    "taeKimRef": "4.7",
+    "order": 7,
+    "title": "Usando する e なる com に (〜ようになる・〜ことにする)",
+    "subtitle": "Expressando mudanças de estado, decisões pessoais e hábitos que passam a acontecer",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "v_naru",
+      "v_suru",
+      "p_ni",
+      "v_koto",
+      "g_youni"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "なる",
+        "kana": "なる",
+        "romaji": "naru",
+        "meaning": "tornar-se; virar (Godan)"
+      },
+      {
+        "jp": "上手",
+        "kana": "じょうず",
+        "romaji": "jouzu",
+        "meaning": "habilidoso; bom em (na-adj)"
+      },
+      {
+        "jp": "強い",
+        "kana": "つよい",
+        "romaji": "tsuyoi",
+        "meaning": "forte (i-adj)"
+      },
+      {
+        "jp": "ことになる / ことにする",
+        "kana": "ことになる / ことにする",
+        "romaji": "koto ni naru / koto ni suru",
+        "meaning": "ficou decidido que / decidi que"
+      },
+      {
+        "jp": "ようになる / ようにする",
+        "kana": "ようになる / ようにする",
+        "romaji": "you ni naru / you ni suru",
+        "meaning": "passou a / esforçar-se para"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "「なる」 e 「する」 com substantivos e adjetivos",
+        "conteudo": "「なる」 (tornar-se) sempre indica o alvo da mudança. Já 「する」 com 「に」 muda de sentido: com substantivos significa 'decidir / escolher X' (super usado para pedir comida em restaurante!).",
+        "tabela": {
+          "colunas": [
+            "Classe",
+            "Com なる ('tornar-se')",
+            "Com する ('fazer ficar / decidir')"
+          ],
+          "linhas": [
+            [
+              "Substantivo",
+              "医者になる (tornar-se médico)",
+              "これにする (vou escolher/ficar com este)"
+            ],
+            [
+              "Adjetivo-na",
+              "上手になった (ficou habilidoso)",
+              "部屋をきれいにした (deixou o quarto limpo)"
+            ],
+            [
+              "Adjetivo-i (usa く!)",
+              "強くなる (ficar forte — sem に!)",
+              "大きくする (fazer ficar grande — sem に!)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Com verbos: o quarteto 「こと」 vs. 「よう」",
+        "conteudo": "Como um verbo não modifica 「なる/する」 diretamente, encaixamos um substantivo genérico no meio — 「こと」 (fato/evento) ou 「よう」 (maneira/estado) — formando quatro estruturas essenciais:",
+        "tabela": {
+          "colunas": [
+            "Estrutura",
+            "Sentido real",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "[verbo] + ことになる",
+              "Ficou decidido que... (decisão externa/aconteceu)",
+              "海外に行くことになった (Ficou decidido que vou pro exterior)"
+            ],
+            [
+              "[verbo] + ことにする",
+              "Eu decidi que vou... (decisão pessoal)",
+              "海外に行くことにした (Decidi ir pro exterior)"
+            ],
+            [
+              "[verbo] + ようになる",
+              "Passou a acontecer / passou a conseguir (com potencial)",
+              "ピアノが弾けるようになった (Passei a conseguir tocar piano)"
+            ],
+            [
+              "[verbo] + ようにする",
+              "Esforçar-se para / procurar fazer",
+              "毎日肉を食べるようにする (Vou procurar comer carne todo dia)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "ハンバーガーとサラダにします。",
+            "romaji": "Hanbaagaa to sarada ni shimasu.",
+            "traducao": "Vou querer (ficar com) o hambúrguer e a salada."
+          },
+          {
+            "jp": "勉強したから、頭がよくなった。",
+            "romaji": "Benkyou shita kara, atama ga yoku natta.",
+            "traducao": "Como estudei, fiquei mais esperto (a cabeça ficou melhor)."
+          },
+          {
+            "jp": "日本に来て、寿司が食べられるようになった。",
+            "romaji": "Nihon ni kite, sushi ga taberareru you ni natta.",
+            "traducao": "Depois de vir ao Japão, passei a conseguir comer sushi."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Lembre da dobradinha clássica: verbo no POTENCIAL + 「ようになる」 = 'passar a conseguir fazer' (e potencial negativo + 「なくなる」 = 'deixar de conseguir', ex.: 見えなくなった).",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Em um restaurante, você decide: 'Vou ficar com este aqui!':",
+        "before": "やっぱりこれ",
+        "after": "する。",
+        "options": [
+          "を",
+          "に",
+          "で",
+          "く"
+        ],
+        "correctAnswer": "に",
+        "explanation": "[Substantivo] + にする expressa escolha ou decisão ('vou ficar com X')."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Complete com a forma correta de 「強い」 (つよい — forte) antes de 「なる」 ('ficar forte'):",
+        "baseWord": "強い",
+        "reading": "つよい",
+        "acceptedAnswers": [
+          "強くなる",
+          "つよくなる"
+        ],
+        "explanation": "Adjetivos-i trocam 「い」 por 「く」 antes de 「なる」 (nunca usam 「に」): 強い → 強くなる."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「海外に行くことにした」 e 「海外に行くことになった」?",
+        "options": [
+          "「ことにした」 = eu decidi pessoalmente; 「ことになった」 = ficou decidido (por circunstâncias/terceiros)",
+          "「ことにした」 é passado e 「ことになった」 é futuro",
+          "「ことになった」 significa 'desisti de ir'",
+          "Não há diferença de sentido"
+        ],
+        "correctIndex": 0,
+        "explanation": "「する」 foca na decisão ativa de quem fala ('eu decidi'); 「なる」 foca no resultado ('acabou ficando decidido')."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'Passei a conseguir tocar piano' (mudança de capacidade):",
+        "before": "ピアノが弾ける",
+        "after": "になった。",
+        "options": [
+          "こと",
+          "よう",
+          "ため",
+          "もの"
+        ],
+        "correctAnswer": "よう",
+        "explanation": "Verbo no potencial + 「ようになる」 expressa adquirir (ou perder) uma capacidade ou hábito ao longo do tempo."
+      }
+    ]
+  },
+  {
+    "id": "tk_19_condicionais",
+    "moduleId": "essencial",
+    "taeKimRef": "4.8",
+    "order": 8,
+    "title": "Os 4 Condicionais: と, なら, ば e たら (e もし)",
+    "subtitle": "Como escolher o 'se' certo em japonês — consequência natural, contexto, hipótese e resultado",
+    "estimatedMinutes": 8,
+    "relatedEntryIds": [
+      "g_nara",
+      "p_to",
+      "v_owaru",
+      "v_wakaru",
+      "v_ichinuke"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "と",
+        "kana": "と",
+        "romaji": "to",
+        "meaning": "se/quando (consequência automática/certa)"
+      },
+      {
+        "jp": "なら(ば)",
+        "kana": "なら",
+        "romaji": "nara",
+        "meaning": "se for o caso de... (contextual)"
+      },
+      {
+        "jp": "〜ば",
+        "kana": "ば",
+        "romaji": "ba",
+        "meaning": "se... (condicional geral, foco na condição)"
+      },
+      {
+        "jp": "〜たら",
+        "kana": "たら",
+        "romaji": "tara",
+        "meaning": "se/quando... (versátil, foco no que vem depois)"
+      },
+      {
+        "jp": "もし",
+        "kana": "もし",
+        "romaji": "moshi",
+        "meaning": "se por acaso (reforça incerteza)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Comparativo direto dos 4 tipos de 'se'",
+        "conteudo": "Em japonês existem quatro condicionais com nuances próprias — e todos são fáceis de conjugar:",
+        "tabela": {
+          "colunas": [
+            "Condicional",
+            "Como formar",
+            "Quando usar"
+          ],
+          "linhas": [
+            [
+              "と",
+              "[verbo/i-adj] + と / [subst./na-adj] + だと",
+              "Consequência natural ou inevitável ('sempre que X, acontece Y')"
+            ],
+            [
+              "なら(ば)",
+              "[qualquer forma] + なら (SEM だ!)",
+              "Baseado no contexto/fala do outro ('se é sobre X / já que X...')"
+            ],
+            [
+              "〜ば",
+              "Verbo: -u → -e + ば / i-adj ou ない: い → ければ / Subst.: であれば",
+              "Condicional geral com foco na condição ('contanto que X...')"
+            ],
+            [
+              "〜たら(ば)",
+              "PASSADO + ら (行った→行ったら / 暇だった→暇だったら)",
+              "Mais versátil de todos! Foca no resultado após X; único que aceita resultado no passado ('quando fiz X, descobri Y')"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Detalhes importantes e o papel de 「もし」",
+        "conteudo": "Dois pontos que evitam erros clássicos nos condicionais:",
+        "destaques": [
+          "「もし」 sozinho NÃO faz condicional: ele apenas abre a frase para adicionar um tom de incerteza ('se por acaso...') e precisa sempre de と/なら/ば/たら lá na frente (ex.: もしよかったら = se por acaso estiver tudo bem).",
+          "Com 「なら」, NUNCA coloque 「だ」 antes (図書館なら ✅ / 図書館だなら ❌). Em contrapartida, com 「と」, substantivos exigem 「だ」 (先生だと ✅).",
+          "Uso surpresa do 「〜たら」 no passado: 家に帰ったら、誰もいなかった (Quando cheguei em casa, não havia ninguém — não é 'se', e sim um resultado inesperado)."
+        ],
+        "exemplos": [
+          {
+            "jp": "間違い探しに終われば、また回るの！",
+            "romaji": "Machigai sagashi ni owareba, mata mawaru no!",
+            "traducao": "Se/quando terminar a busca por erros, gira de novo! (Rolling Girl)"
+          },
+          {
+            "jp": "昨日の事も消してしまうなら。",
+            "romaji": "Kinou no koto mo keshite shimau nara.",
+            "traducao": "Se você vai apagar até as coisas de ontem... (Charles)"
+          },
+          {
+            "jp": "わかったら、なんとかして！",
+            "romaji": "Wakattara, nantoka shite!",
+            "traducao": "Se entendeu, dê um jeito! (World is Mine)"
+          },
+          {
+            "jp": "一抜けたら通報される。",
+            "romaji": "Ichinuketara tsuuhou sareru.",
+            "traducao": "Se escapar primeiro, você é denunciado. (Villain)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Na dúvida numa conversa real, 「〜たら」 é o coringa mais natural do japonês moderno — e conjugar é moleza porque basta pegar a forma do passado que você já aprendeu e colar um 「ら」.",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「終わる」 (おわる — terminar) para o condicional 「〜ば」 (Rolling Girl):",
+        "baseWord": "終わる",
+        "reading": "おわる",
+        "acceptedAnswers": [
+          "終われば",
+          "おわれば"
+        ],
+        "explanation": "No condicional 「〜ば」, trocamos a vogal final de -u para -e e anexamos 「ば」: 終わる → 終われば."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「わかる」 (entender) para o condicional 「〜たら」 (World is Mine):",
+        "baseWord": "わかる",
+        "reading": "わかる",
+        "acceptedAnswers": [
+          "わかったら",
+          "分かったら"
+        ],
+        "explanation": "Passado de わかる é わかった; somando 「ら」 obtemos わかったら."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase está CORRETA usando o condicional contextual 「なら」 ('Se é a biblioteca, fica ali')?",
+        "options": [
+          "図書館だなら、あそこです。",
+          "図書館なら、あそこです。",
+          "図書館ならばだ、あそこです。",
+          "図書館くなら、あそこです。"
+        ],
+        "correctIndex": 1,
+        "explanation": "「なら」 nunca recebe 「だ」 antes de substantivos ou adjetivos-na → 図書館なら."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete a consequência natural ('Se apagar a luz, fica escuro'):",
+        "before": "電気を消す",
+        "after": "暗くなる。",
+        "options": [
+          "と",
+          "なら",
+          "ば",
+          "も"
+        ],
+        "correctAnswer": "と",
+        "explanation": "Para causa e consequência automática/natural ('sempre que X, acontece Y'), o condicional ideal é 「と」."
+      }
+    ]
+  },
+  {
+    "id": "tk_20_obrigacao_permissao",
+    "moduleId": "essencial",
+    "taeKimRef": "4.9",
+    "order": 9,
+    "title": "Obrigação, Proibição e Permissão (〜なければ・〜ちゃだめ・〜てもいい)",
+    "subtitle": "Como dizer 'ter que', 'não poder', os atalhos falados (なきゃ・なくちゃ) e 'pode / não precisa'",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "v_yoi",
+      "p_wa",
+      "p_mo",
+      "v_naru",
+      "v_nigoru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "だめ / いけない / ならない",
+        "kana": "だめ / いけない / ならない",
+        "romaji": "dame / ikenai / naranai",
+        "meaning": "não serve; não pode (casual / geral / regra)"
+      },
+      {
+        "jp": "〜なければいけない",
+        "kana": "なければいけない",
+        "romaji": "nakereba ikenai",
+        "meaning": "ter que fazer (lit. se não fizer, não dá)"
+      },
+      {
+        "jp": "〜なきゃ / 〜なくちゃ",
+        "kana": "なきゃ / なくちゃ",
+        "romaji": "nakya / nakucha",
+        "meaning": "atalhos falados para 'tenho que...'"
+      },
+      {
+        "jp": "〜てもいい",
+        "kana": "てもいい",
+        "romaji": "te mo ii",
+        "meaning": "tudo bem se... / pode fazer"
+      },
+      {
+        "jp": "〜なくてもいい",
+        "kana": "なくてもいい",
+        "romaji": "nakute mo ii",
+        "meaning": "não precisa fazer"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Proibição ('não pode') vs. Obrigação ('tem que')",
+        "conteudo": "Em japonês, proibição é literalmente 'se fizer X, não presta' (`〜ては + だめ/いけない/ならない`), e obrigação é uma dupla negação: 'se NÃO fizer X, não presta'.",
+        "tabela": {
+          "colunas": [
+            "Ideia",
+            "Fórmula",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Não pode fazer",
+              "Forma -te + は + だめ/いけない/ならない",
+              "入ってはいけない (Não pode entrar)"
+            ],
+            [
+              "Tem que fazer (1)",
+              "Forma -te negativa + は + だめ/いけない/ならない",
+              "行かなくてはならない (Tem que ir)"
+            ],
+            [
+              "Tem que fazer (2)",
+              "Negativo + と + だめ/いけない/ならない",
+              "行かないとだめ (Mais comum na fala!)"
+            ],
+            [
+              "Tem que fazer (3)",
+              "Negativo -ば (〜なければ) + だめ/いけない/ならない",
+              "行かなければいけない (Mais comum na escrita)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Atalhos casuais e Permissão (〜てもいい / 〜なくてもいい)",
+        "conteudo": "Como essas formas completas são enormes, na fala cotidiana e nas músicas todo mundo encurta — e para permissão ou 'não precisar', basta usar 「〜てもいい」 ('mesmo se X, tudo bem'):",
+        "destaques": [
+          "Atalhos de 'tenho que': なくては → 「なくちゃ」 / なければ → 「なきゃ」 — e você pode até CORTAR o 「だめ/いけない」 do fim! (勉強しなきゃ = Tenho que estudar / 行かないと = Preciso ir).",
+          "Atalhos de 'não pode': ては → 「ちゃ」 / では → 「じゃ」 (mas aqui o 「だめ」 fica!): ここに入っちゃだめ (Não pode entrar aqui) / 死んじゃだめ (Não pode morrer!).",
+          "Permissão ('pode fazer'): [forma -te] + もいい (全部食べてもいいよ = Pode comer tudo; casualmente cai o も: 帰っていい？).",
+          "Sem obrigação ('não precisa'): [negativo -くて] + もいい (全部食べなくてもいいよ = Não precisa comer tudo)."
+        ],
+        "exemplos": [
+          {
+            "jp": "宿題をしないといけない。",
+            "romaji": "Shukudai wo shinai to ikenai.",
+            "traducao": "Tenho que fazer a lição de casa."
+          },
+          {
+            "jp": "ご飯を食べなきゃ。",
+            "romaji": "Gohan wo tabenakya.",
+            "traducao": "Preciso comer."
+          },
+          {
+            "jp": "もう帰っていい？",
+            "romaji": "Mou kaette ii?",
+            "traducao": "Já posso ir para casa?"
+          },
+          {
+            "jp": "どうなったって良い。",
+            "romaji": "Dou nattatte ii.",
+            "traducao": "Tanto faz como acabar (coloquial de なってもいい — Rolling Girl)."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Atenção para não confundir: 「食べてはいけない」 = você NÃO PODE comer (proibição); 「食べなくてもいい」 = você NÃO PRECISA comer (opcional).",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'Você NÃO PODE comer isso!' (proibição casual):",
+        "before": "それを食べて",
+        "after": "だめ！",
+        "options": [
+          "も",
+          "は",
+          "が",
+          "を"
+        ],
+        "correctAnswer": "は",
+        "explanation": "Proibição usa 「forma -te + は + だめ/いけない/ならない」 (nunca 「も」)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase significa 'Você NÃO PRECISA comer tudo'?",
+        "options": [
+          "全部食べてはいけない。",
+          "全部食べなくてもいいよ。",
+          "全部食べなくちゃ。",
+          "全部食べてもいいよ。"
+        ],
+        "correctIndex": 1,
+        "explanation": "「〜なくてもいい」 significa literalmente 'mesmo se não fizer, tudo bem' → 'não precisa fazer'."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a contração correta de 「死んではだめ！」 ('Não pode morrer!')?",
+        "options": [
+          "死んちゃだめ！",
+          "死んじゃだめ！",
+          "死ななきゃ！",
+          "死んでもいい！"
+        ],
+        "correctIndex": 1,
+        "explanation": "Quando a forma -te termina em 「で」 (verbos em む・ぶ・ぬ), 「では」 contrai para 「じゃ」 → 死んじゃだめ."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'Tenho que ir para a escola todos os dias' (usando 〜ないと):",
+        "pieces": [
+          "行かないと",
+          "毎日",
+          "だめです",
+          "学校に"
+        ],
+        "correctOrder": [
+          "毎日",
+          "学校に",
+          "行かないと",
+          "だめです"
+        ],
+        "explanation": "Estrutura de obrigação com と: [tempo] + [destino] + [verbo negativo + と] + だめです."
+      }
+    ]
+  },
+  {
+    "id": "tk_21_desejo_volitivo",
+    "moduleId": "essencial",
+    "taeKimRef": "4.10",
+    "order": 10,
+    "title": "Desejo e Volitivo (〜たい・欲しい・〜よう/〜おう・〜ましょう)",
+    "subtitle": "Expressar vontade própria, querer que algo seja feito, 'vamos!' e dar sugestões",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "v_hoshii",
+      "v_omou",
+      "v_okosu",
+      "v_damaru",
+      "g_deiru",
+      "g_teiru"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "〜たい",
+        "kana": "たい",
+        "romaji": "tai",
+        "meaning": "querer fazer (vira adjetivo-i!)"
+      },
+      {
+        "jp": "欲しい",
+        "kana": "ほしい",
+        "romaji": "hoshii",
+        "meaning": "querer (algo) / querer que façam (〜てほしい)"
+      },
+      {
+        "jp": "〜よう / 〜おう",
+        "kana": "よう / おう",
+        "romaji": "you / ou",
+        "meaning": "volitivo casual ('vamos / vou fazer!')"
+      },
+      {
+        "jp": "〜ましょう",
+        "kana": "ましょう",
+        "romaji": "mashou",
+        "meaning": "volitivo polido ('vamos!')"
+      },
+      {
+        "jp": "〜たらどう",
+        "kana": "たらどう",
+        "romaji": "tara dou",
+        "meaning": "que tal fazer...? (sugestão)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Querer fazer (「〜たい」) vs. Querer algo / que façam (「欲しい」)",
+        "conteudo": "Para dizer o que VOCÊ quer fazer, basta colar 「たい」 na raiz (masu-stem) do verbo — o resultado vira um adjetivo-i (行きたい → 行きたくない / 行きたかった / 行きたくなかった), mas continua aceitando partículas verbais como を e に.",
+        "destaques": [
+          "「〜たい」 só é usado para a 1ª pessoa (ou em perguntas para a 2ª), porque você não lê a mente dos outros.",
+          "Para objetos, use o adjetivo-i 「欲しい」: 大きい縫いぐるみが欲しい！(Quero uma pelúcia grande!).",
+          "Para querer que OUTRA PESSOA faça algo: [forma -te] + ほしい → 思って欲しい (Quero que você pense — World is Mine)."
+        ]
+      },
+      {
+        "subtitulo": "Forma Volitiva ('vamos!' / 'vou fazer!') e Sugestões",
+        "conteudo": "A forma volitiva expressa disposição ou convite ('vamos fazer X!' / 'que tal fazermos X?'). Não tem passado porque é sempre voltada para a ação à frente:",
+        "tabela": {
+          "colunas": [
+            "Grupo",
+            "Volitivo casual",
+            "Volitivo polido (raiz + ましょう)"
+          ],
+          "linhas": [
+            [
+              "Ichidan (ru-verb)",
+              "Troque 「る」 por 「よう」: 食べる → 食べよう",
+              "食べましょう"
+            ],
+            [
+              "Godan (u-verb)",
+              "Vogal -u → -o + 「う」: 行く → 行こう / 話す → 話そう",
+              "行きましょう / 話しましょう"
+            ],
+            [
+              "Exceções",
+              "する → しよう / 来る → こよう",
+              "しましょう / きましょう"
+            ]
+          ]
+        },
+        "destaques": [
+          "Sugestões com condicional + どう: 銀行に行ったらどうですか。(Que tal ir ao banco?)."
+        ],
+        "exemplos": [
+          {
+            "jp": "キミに心から思って欲しいの。",
+            "romaji": "Kimi ni kokoro kara omotte hoshii no.",
+            "traducao": "Quero que você pense do fundo do coração. (World is Mine)"
+          },
+          {
+            "jp": "黙っていよう。",
+            "romaji": "Damatte iyou.",
+            "traducao": "Vou ficar em silêncio. (volitivo de 〜ている — Charles)"
+          },
+          {
+            "jp": "空っぽでいよう。",
+            "romaji": "Karappo de iyou.",
+            "traducao": "Vou permanecer vazio. (volitivo de 〜でいる — Charles)"
+          },
+          {
+            "jp": "テーマパークに行こう！",
+            "romaji": "Teemapaaku ni ikou!",
+            "traducao": "Vamos ao parque temático!"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Repare como 「たい」 se encaixa com 「なる」 da lição anterior: 「食べたくなくなった」 = 'deixei de querer comer' (ficou no estado de não querer comer).",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「行く」 (いく — ir) para 'não quero ir' (〜たい negativo):",
+        "baseWord": "行く",
+        "reading": "いく",
+        "acceptedAnswers": [
+          "行きたくない",
+          "いきたくない"
+        ],
+        "explanation": "Raiz de 行く é 行き + たい = 行きたい (vira adjetivo-i) → negativo: 行きたくない."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「行く」 (いく — ir) para o volitivo casual ('vamos ir!'):",
+        "baseWord": "行く",
+        "reading": "いく",
+        "acceptedAnswers": [
+          "行こう",
+          "いこう"
+        ],
+        "explanation": "Nos Godan, trocamos a vogal final de -u para -o e adicionamos 「う」: 行く(ku) → 行こう(ko+u)."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Ichidan 「食べる」 (たべる — comer) para o volitivo casual ('vamos comer!'):",
+        "baseWord": "食べる",
+        "reading": "たべる",
+        "acceptedAnswers": [
+          "食べよう",
+          "たべよう"
+        ],
+        "explanation": "Nos Ichidan, removemos 「る」 e anexamos 「よう」: 食べる → 食べよう."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dar uma sugestão: 'Que tal ir ao banco?':",
+        "before": "銀行に行ったら",
+        "after": "ですか。",
+        "options": [
+          "どう",
+          "なに",
+          "だれ",
+          "いつ"
+        ],
+        "correctAnswer": "どう",
+        "explanation": "A expressão fixa 「〜たらどう」 (ou 「〜ばどう」) literalmente pergunta 'se fizer X, como fica?' = 'que tal fazer X?'."
+      }
+    ]
+  },
+  {
+    "id": "tk_22_citacoes_to_tte",
+    "moduleId": "essencial",
+    "taeKimRef": "4.11",
+    "order": 11,
+    "title": "Citações e Pensamentos (と e って)",
+    "subtitle": "Como citar falas literais, relatar o que você pensa/ouviu e usar o casual って",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "p_to",
+      "p_tte",
+      "v_iu",
+      "v_omou",
+      "v_tsubuyaku",
+      "v_kawaii"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "言う",
+        "kana": "いう",
+        "romaji": "iu",
+        "meaning": "dizer; chamar-se (Godan)"
+      },
+      {
+        "jp": "思う",
+        "kana": "おもう",
+        "romaji": "omou",
+        "meaning": "achar; pensar (Godan)"
+      },
+      {
+        "jp": "聞く",
+        "kana": "きく",
+        "romaji": "kiku",
+        "meaning": "ouvir; perguntar (Godan)"
+      },
+      {
+        "jp": "呟く",
+        "kana": "つぶやく",
+        "romaji": "tsubuyaku",
+        "meaning": "murmurar (Godan — Rolling Girl)"
+      },
+      {
+        "jp": "って",
+        "kana": "って",
+        "romaji": "tte",
+        "meaning": "versão casual de と (e também de は)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Citação direta vs. Citação interpretada (com 「と」)",
+        "conteudo": "Para aplicar um verbo como 'dizer', 'ouvir', 'murmurar' ou 'pensar' a uma frase inteira, encapsulamos essa frase com a partícula de citação 「と」:",
+        "destaques": [
+          "Citação direta (fala literal entre 「」): 「寒い」と言った (Disse 'está frio'). Aceita qualquer forma dentro das aspas, inclusive polida.",
+          "Citação interpretada (pensamentos ou relato indireto, sem aspas): カレーを食べようと思った (Pensei em comer curry) / 私はアリスと言います (Eu me chamo Alice — lit. 'dizem Alice').",
+          "Regra crucial na citação interpretada: substantivos e adjetivos-na no presente positivo EXIGEM 「だ」 antes de 「と」! Compare: 「何と言いましたか」(O que ele disse?) vs. 「これは何だと言いましたか」(Ele disse que isso É o quê?)."
+        ]
+      },
+      {
+        "subtitulo": "O coringa casual 「って」",
+        "conteudo": "Na fala e nas músicas, 「って」 substitui 「と」 e permite até cortar o verbo final (言う/聞いた), deixando o contexto completar:",
+        "destaques": [
+          "Relato / boatos ('dizem que / ouvi dizer'): 智子は来年海外に行くんだって (Ouvi dizer que a Tomoko vai pro exterior ano que vem).",
+          "Reiterando o que já disse: もうお金がないって (Já falei que não tenho mais dinheiro!).",
+          "No lugar de 「は」 para puxar um assunto casualmente: アリスって、すごくいい人でしょ？ (Falando na Alice, ela é super legal, né?)."
+        ],
+        "exemplos": [
+          {
+            "jp": "「問題ない。」と呟いて。",
+            "romaji": "\"Mondai nai.\" to tsubuyaite.",
+            "traducao": "Murmurando 'sem problemas'. (Rolling Girl)"
+          },
+          {
+            "jp": "かわいいって。",
+            "romaji": "Kawaii tte.",
+            "traducao": "Que eu sou fofa. (World is Mine)"
+          },
+          {
+            "jp": "彼は高校生だと聞いた。",
+            "romaji": "Kare wa koukousei da to kiita.",
+            "traducao": "Ouvi dizer que ele é estudante do ensino médio."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Sempre que quiser dizer 'eu acho que [frase]' em japonês, a estrutura é simplesmente `[frase na forma simples] + と思う` — só não esqueça do 「だ」 depois de substantivos e adjetivos-na!",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete o verso de Rolling Girl ('Murmurando: sem problemas'):",
+        "before": "「問題ない。」",
+        "after": "呟いて",
+        "options": [
+          "を",
+          "と",
+          "に",
+          "が"
+        ],
+        "correctAnswer": "と",
+        "explanation": "A partícula de citação 「と」 liga a fala (direta ou indireta) a verbos como 言う, 呟く, 思う e 聞く."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete a citação interpretada: 'Ouvi dizer que ele é estudante do ensino médio':",
+        "before": "彼は高校生",
+        "after": "と聞いた。",
+        "options": [
+          "だ",
+          "な",
+          "を",
+          "の"
+        ],
+        "correctAnswer": "だ",
+        "explanation": "Na citação interpretada (sem aspas), substantivos e adjetivos-na precisam do 「だ」 explícito antes de 「と」."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Na fala casual, o que 「って」 pode fazer na frase 「明日って、雨が降るんだって。」?",
+        "options": [
+          "Os dois 「って」 indicam passado",
+          "O primeiro atua como tópico casual (tipo は) e o segundo como citação/boato ('ouvi dizer que vai chover')",
+          "Ambos significam 'porque'",
+          "Ambos marcam objeto direto"
+        ],
+        "correctIndex": 1,
+        "explanation": "「って」 é super versátil na fala casual: serve tanto para puxar tópico (明日って = falando de amanhã) quanto para relatar algo ouvido/dito (〜んだって)."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'Eu me chamo Alice' (lit. quanto a mim, dizem Alice):",
+        "pieces": [
+          "言います",
+          "私は",
+          "と",
+          "アリス"
+        ],
+        "correctOrder": [
+          "私は",
+          "アリス",
+          "と",
+          "言います"
+        ],
+        "explanation": "A apresentação clássica usa 「[nome] + と言う/と言います」."
+      }
+    ]
+  },
+  {
+    "id": "tk_23_definir_toiu",
+    "moduleId": "essencial",
+    "taeKimRef": "4.12",
+    "order": 12,
+    "title": "Definindo e Descrevendo com という (e そういう・だって)",
+    "subtitle": "Dar nomes, encapsular ideias inteiras, reformular com というか e contrações faladas",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "v_souiu",
+      "v_iu",
+      "p_to",
+      "p_tte",
+      "e_datte",
+      "v_koto",
+      "v_imi"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "という",
+        "kana": "という",
+        "romaji": "to iu",
+        "meaning": "chamado de; o fato de que"
+      },
+      {
+        "jp": "こういう / そういう / どういう",
+        "kana": "こういう / そういう / どういう",
+        "romaji": "kouiu / souiu / douiu",
+        "meaning": "deste tipo / desse tipo / de que tipo"
+      },
+      {
+        "jp": "というか",
+        "kana": "というか",
+        "romaji": "to iu ka",
+        "meaning": "ou melhor; quer dizer..."
+      },
+      {
+        "jp": "ということ",
+        "kana": "ということ",
+        "romaji": "to iu koto",
+        "meaning": "significa que...; a questão de que"
+      },
+      {
+        "jp": "だって",
+        "kana": "だって",
+        "romaji": "datte",
+        "meaning": "mas / é que... (no início da frase)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Usando 「という」 para nomear, definir e descrever",
+        "conteudo": "Juntando 「と」 + 「いう」, ganhamos uma ferramenta que vai muito além de 'dizer': ela serve para nomear coisas desconhecidas e transformar frases inteiras em algo que você pode definir ou discutir.",
+        "destaques": [
+          "Nomear / perguntar o nome: これは何という魚ですか (Como se chama este peixe?) / ルミネというデパート (a loja chamada Lumine).",
+          "Definir e encapsular ideias: 主人公が犯人だったというのが一番面白かった (O fato de o protagonista ser o culpado foi o mais interessante).",
+          "Com demonstrativos de modo: こういう (deste tipo), そういう (desse tipo — World is Mine), ああいう (daquele tipo), どういう (de que tipo / o que quer dizer?)."
+        ]
+      },
+      {
+        "subtitulo": "Reformular com 「というか」, resumir com 「ということ」 e gírias",
+        "conteudo": "Como 「という」 aparece o tempo todo na fala, ele gerou várias expressões e abreviações:",
+        "tabela": {
+          "colunas": [
+            "Forma",
+            "Uso / Nuance",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "というか (gíria: てゆうか)",
+              "'Ou melhor / quer dizer' — corrige ou reformula o que disse",
+              "彼女というか、友達というか..."
+            ],
+            [
+              "ということ (gíria: てこと)",
+              "'Isso quer dizer que...' — tira uma conclusão",
+              "そういうこと (É exatamente isso)"
+            ],
+            [
+              "って / て (por という)",
+              "Encurta 「という」 na fala rápida",
+              "来年留学するって智子のこと？"
+            ],
+            [
+              "だって (início de frase)",
+              "'Mas... / é que...' (abreviação de とはいっても, tom de desculpa)",
+              "だって、時間がないから (Mas é que não tenho tempo!)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "そういう扱い心得てよね。",
+            "romaji": "Souiu atsukai kokoroete yo ne.",
+            "traducao": "Trate-me desse jeito, entendeu? (World is Mine)"
+          },
+          {
+            "jp": "大学に行かないって、どういう意味なの？",
+            "romaji": "Daigaku ni ikanai tte, douiu imi na no?",
+            "traducao": "O que você quer dizer com 'não vou à faculdade'?"
+          },
+          {
+            "jp": "てゆうか、もう帰らないとだめですけど。",
+            "romaji": "Te yuuka, mou kaeranai to dame desu kedo.",
+            "traducao": "Na verdade, eu já tenho que ir para casa."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Na fala natural é super comum ouvir 「ゆう」 no lugar de 「いう」 (そういう → そうゆう, ていうか → てゆうか) — só para economizar movimento da boca.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para perguntar 'O que você quer dizer com isso?' ('qual tipo de significado'):",
+        "before": "",
+        "after": "意味なの？",
+        "options": [
+          "どういう",
+          "そういう",
+          "こういう",
+          "ああいう"
+        ],
+        "correctAnswer": "どういう",
+        "explanation": "「どう + いう」 = 'de que tipo / qual' → 「どういう意味？」 é a forma padrão de perguntar 'o que isso significa?'."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "O que significa 「ルミネというデパート」?",
+        "options": [
+          "Uma loja que fica em Lumine",
+          "Uma loja de departamentos chamada 'Lumine'",
+          "A loja disse 'Lumine'",
+          "Uma loja maior que Lumine"
+        ],
+        "correctIndex": 1,
+        "explanation": "「[nome] + という + [substantivo]」 define ou identifica algo pelo nome ('chamado de...')."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Para que serve a expressão 「というか」 (ou a gíria 「てゆうか」) numa conversa?",
+        "options": [
+          "Para indicar que a frase está no passado",
+          "Para reformular, corrigir ou mudar de ideia ('ou melhor / quer dizer...')",
+          "Para dar uma ordem ríspida",
+          "Para listar objetos físicos"
+        ],
+        "correctIndex": 1,
+        "explanation": "「というか」 adiciona um tom questionador ao 「という」 para reformular ou redefinir o que acabou de ser dito."
+      },
+      {
+        "type": "sentence-build",
+        "prompt": "Monte: 'Como se chama este peixe?'",
+        "pieces": [
+          "魚ですか",
+          "何という",
+          "これは"
+        ],
+        "correctOrder": [
+          "これは",
+          "何という",
+          "魚ですか"
+        ],
+        "explanation": "「何という + [substantivo]」 pergunta o nome de algo: これは何という魚ですか."
+      }
+    ]
+  },
+  {
+    "id": "tk_24_tentar_experimentar",
+    "moduleId": "essencial",
+    "taeKimRef": "4.13",
+    "order": 13,
+    "title": "Experimentar (〜てみる) vs. Tentar Fazer (Volitivo + とする)",
+    "subtitle": "A diferença que o japonês faz entre 'testar para ver como é' e 'esforçar-se para realizar'",
+    "estimatedMinutes": 5,
+    "relatedEntryIds": [
+      "v_miru",
+      "v_suru",
+      "v_omou",
+      "p_to",
+      "v_taberu"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "〜てみる",
+        "kana": "てみる",
+        "romaji": "te miru",
+        "meaning": "experimentar / testar para ver no que dá"
+      },
+      {
+        "jp": "〜ようとする",
+        "kana": "ようとする",
+        "romaji": "you to suru",
+        "meaning": "tentar / esforçar-se para fazer"
+      },
+      {
+        "jp": "初めて",
+        "kana": "はじめて",
+        "romaji": "hajimete",
+        "meaning": "pela primeira vez"
+      },
+      {
+        "jp": "結局",
+        "kana": "けっきょく",
+        "romaji": "kekkyoku",
+        "meaning": "no fim das contas; acabou que"
+      },
+      {
+        "jp": "決める",
+        "kana": "きめる",
+        "romaji": "kimeru",
+        "meaning": "decidir (Ichidan)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Testar para ver como é: 「〜てみる」",
+        "conteudo": "Quando você quer dizer 'experimentar / provar / dar uma olhada para ver o resultado', basta juntar a forma -te do verbo + 「みる」 (escrito em hiragana quando é auxiliar). O conjunto conjuga igual a 「見る」 (Ichidan).",
+        "destaques": [
+          "Pense literalmente em: 'fazer a ação e VER no que dá' (切ってみる = testar cortar; 食べてみた = experimentei comer).",
+          "Combina super bem com 「〜たい」: 食べてみたい！(Quero experimentar comer!)."
+        ]
+      },
+      {
+        "subtitulo": "Tentar / fazer esforço: 「[Volitivo] + とする」",
+        "conteudo": "Quando você quer dizer 'tentar realizar algo' (muitas vezes com esforço ou sem conseguir no final), conjugue o verbo para o VOLITIVO e cole 「とする」:",
+        "tabela": {
+          "colunas": [
+            "Estrutura",
+            "Nuance",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Forma -te + みる",
+              "Experimentar / testar",
+              "お酒を飲んでみた (Experimentei beber álcool)"
+            ],
+            [
+              "Volitivo + とする",
+              "Tentar / esforçar-se para fazer",
+              "早く寝ようとした (Tentei dormir cedo)"
+            ],
+            [
+              "Volitivo + と思う / と決める",
+              "Pensar em / decidir fazer",
+              "毎日ジムに行こうと決めた (Decidi tentar ir à academia todo dia)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "お好み焼きを初めて食べてみた！",
+            "romaji": "Okonomiyaki wo hajimete tabete mita!",
+            "traducao": "Experimentei comer okonomiyaki pela primeira vez!"
+          },
+          {
+            "jp": "新しいデパートに行ってみる。",
+            "romaji": "Atarashii depaato ni itte miru.",
+            "traducao": "Vou dar uma passada para conhecer a nova loja."
+          },
+          {
+            "jp": "早く寝ようとしたけど、結局徹夜した。",
+            "romaji": "Hayaku neyou to shita kedo, kekkyoku tetsuya shita.",
+            "traducao": "Tentei dormir cedo, mas acabei virando a noite."
+          },
+          {
+            "jp": "お酒を飲もうとしたが、奥さんが止めた。",
+            "romaji": "Osake wo nomou to shita ga, okusan ga tometa.",
+            "traducao": "Ele tentou beber álcool, mas a esposa impediu."
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Teste rápido para nunca trocar os dois: se você pode traduzir por 'experimentar / ver como é', é 「〜てみる」; se faz sentido dizer 'tentei (mas quase não deu / deu trabalho)', é `[volitivo] + とする`.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase significa 'Tentei dormir cedo (mas não consegui)'?",
+        "options": [
+          "早く寝てみた。",
+          "早く寝ようとした。",
+          "早く寝たみる。",
+          "早く寝ようみた。"
+        ],
+        "correctIndex": 1,
+        "explanation": "Para expressar tentativa/esforço de realizar uma ação, usamos o volitivo (寝よう) + とする → 寝ようとした."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe 「食べる」 (たべる — comer) para 'experimentei comer' (forma -te + みた):",
+        "baseWord": "食べる",
+        "reading": "たべる",
+        "acceptedAnswers": [
+          "食べてみた",
+          "たべてみた"
+        ],
+        "explanation": "Forma -te de 食べる (食べて) + passado de みる (みた) = 食べてみた."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete: 'Ele tentou beber álcool, mas a esposa impediu':",
+        "before": "お酒を飲もう",
+        "after": "したが、奥さんが止めた。",
+        "options": [
+          "と",
+          "て",
+          "に",
+          "を"
+        ],
+        "correctAnswer": "と",
+        "explanation": "A estrutura de tentativa é sempre [volitivo] + と + する → 飲もうとした."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "O que expressa 「広島のお好み焼きを食べてみたい！」?",
+        "options": [
+          "Tentei comer e não consegui",
+          "Quero experimentar comer okonomiyaki de Hiroshima!",
+          "Comi okonomiyaki ontem",
+          "Não posso comer okonomiyaki"
+        ],
+        "correctIndex": 1,
+        "explanation": "「食べてみる」 (experimentar comer) + 「〜たい」 (querer) = 食べてみたい ('quero experimentar comer')."
+      }
+    ]
+  },
+  {
+    "id": "tk_25_dar_receber",
+    "moduleId": "essencial",
+    "taeKimRef": "4.14",
+    "order": 14,
+    "title": "Dar e Receber Favores (あげる・くれる・もらう)",
+    "subtitle": "A direção da seta do ponto de vista de quem fala — e como pedir favores naturalmente",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "v_oshieru",
+      "p_ni",
+      "p_kara",
+      "v_watashi",
+      "v_taberu"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "あげる",
+        "kana": "あげる",
+        "romaji": "ageru",
+        "meaning": "dar (de mim para fora / perspectiva de quem dá)"
+      },
+      {
+        "jp": "くれる",
+        "kana": "くれる",
+        "romaji": "kureru",
+        "meaning": "dar (para mim / perspectiva de quem recebe)"
+      },
+      {
+        "jp": "もらう",
+        "kana": "もらう",
+        "romaji": "morau",
+        "meaning": "receber (de alguém)"
+      },
+      {
+        "jp": "やる",
+        "kana": "やる",
+        "romaji": "yaru",
+        "meaning": "dar (para animais, plantas ou bem casual)"
+      },
+      {
+        "jp": "貸す",
+        "kana": "かす",
+        "romaji": "kasu",
+        "meaning": "emprestar (Godan)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "A regra da direção: quem dá e quem recebe?",
+        "conteudo": "Em japonês existem dois verbos para 'dar' porque a escolha depende da direção da ação em relação a VOCÊ (o falante):",
+        "tabela": {
+          "colunas": [
+            "Verbo",
+            "Direção",
+            "Com forma -te (fazer um favor)"
+          ],
+          "linhas": [
+            [
+              "あげる (Ichidan)",
+              "EU → outros (ou A → B pelo ponto de vista de A)",
+              "買ってあげる (compro para você / faço esse favor)"
+            ],
+            [
+              "くれる (Ichidan)",
+              "Outros → MIM (ou A → B pelo ponto de vista de B)",
+              "買ってくれる (compra para mim / me faz esse favor)"
+            ],
+            [
+              "もらう (Godan)",
+              "EU recebo ← de outros (usa に ou から)",
+              "買ってもらった (recebi o favor de comprarem para mim)"
+            ]
+          ]
+        },
+        "destaques": [
+          "NUNCA use 「あげる」 quando alguém dá algo para VOCÊ (友達が私にあげた ❌ → 友達が私にくれた ✅).",
+          "NUNCA use 「くれる」 quando VOCÊ dá algo para outra pessoa (私があげた ✅).",
+          "Com pets/plantas, costuma-se usar 「やる」 no lugar de 「あげる」: 犬に餌をやった？ (Deu comida ao cachorro?)."
+        ]
+      },
+      {
+        "subtitulo": "Pedindo favores (positivo e negativo)",
+        "conteudo": "Como um pedido é um favor feito para VOCÊ, sempre usamos 「くれる」 ou o potencial de 「もらう」 (「もらえる」 = 'posso receber o favor de...'):",
+        "destaques": [
+          "Positivo: 千円を貸してくれる？ / 千円を貸してもらえる？ (Pode me emprestar 1.000 ienes?).",
+          "Usar no negativo deixa o pedido ainda mais suave e educado: ちょっと静かにしてくれない？ (Você não ficaria um pouco mais quieto?) / 漢字で書いてもらえませんか (Poderia escrever em kanji para mim?).",
+          "Pedir para NÃO fazer algo: use `[negativo 〜ない] + で + くれる/もらえる` → 全部食べないでくれる？ (Pode não comer tudo?)."
+        ],
+        "exemplos": [
+          {
+            "jp": "友達が私にプレゼントをくれた。",
+            "romaji": "Tomodachi ga watashi ni purezento wo kureta.",
+            "traducao": "Meu amigo me deu um presente."
+          },
+          {
+            "jp": "これは友達に買ってもらった。",
+            "romaji": "Kore wa tomodachi ni katte moratta.",
+            "traducao": "Um amigo comprou isso para mim (recebi esse favor)."
+          },
+          {
+            "jp": "代わりに行ってあげる。",
+            "romaji": "Kawari ni itte ageru.",
+            "traducao": "Eu vou no seu lugar."
+          },
+          {
+            "jp": "高い物を買わないでくれる？",
+            "romaji": "Takai mono wo kawanai de kureru?",
+            "traducao": "Pode não comprar coisas caras?"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Lembre-se do visual do Tae Kim: 「あげる」 sobe/sai de você para o mundo; 「くれる」 desce/vem do mundo até você. Com essa imagem você nunca mais erra os dois.",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete: 'Meu amigo ME deu um presente' (direção: outro → eu):",
+        "before": "友達が私にプレゼントを",
+        "after": "。",
+        "options": [
+          "あげた",
+          "くれた",
+          "もらった",
+          "やった"
+        ],
+        "correctAnswer": "くれた",
+        "explanation": "Quando outra pessoa dá algo PARA o falante, o verbo obrigatório é 「くれる」 → くれた."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual frase está ERRADA em japonês?",
+        "options": [
+          "私が友達にプレゼントをあげた。",
+          "友達からプレゼントをもらった。",
+          "友達がプレゼントを私にあげた。",
+          "ちょっと静かにしてくれない？"
+        ],
+        "correctIndex": 2,
+        "explanation": "「あげる」 nunca pode ser usado quando o destinatário é o próprio falante (私); o correto é 「私にくれた」."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete o pedido negativo: 'Pode NÃO comer tudo?'",
+        "before": "全部食べない",
+        "after": "くれますか。",
+        "options": [
+          "て",
+          "で",
+          "く",
+          "に"
+        ],
+        "correctAnswer": "で",
+        "explanation": "Para pedir que alguém NÃO faça algo, colamos 「で」 no negativo do verbo: 食べないで + くれますか."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "O que significa 「これは友達に買ってもらった」?",
+        "options": [
+          "Eu comprei isso para meu amigo",
+          "Meu amigo comprou isso para mim (eu recebi o favor dele)",
+          "Eu dei isso ao meu amigo",
+          "Meu amigo não comprou isso"
+        ],
+        "correctIndex": 1,
+        "explanation": "「〜てもらった」 expressa receber o favor de alguém fazer uma ação por você."
+      }
+    ]
+  },
+  {
+    "id": "tk_26_pedidos_imperativo",
+    "moduleId": "essencial",
+    "taeKimRef": "4.15",
+    "order": 15,
+    "title": "Pedidos e Imperativo (〜ください・〜なさい・Comando)",
+    "subtitle": "Do pedido educado ao 'por favor' casual das músicas até o imperativo forte de animes",
+    "estimatedMinutes": 7,
+    "relatedEntryIds": [
+      "v_korogasu",
+      "v_warau",
+      "v_oshieru",
+      "v_kokoroeru",
+      "v_kurushimu",
+      "v_suru",
+      "p_na"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "〜ください",
+        "kana": "ください",
+        "romaji": "kudasai",
+        "meaning": "por favor (forma especial de 下さる)"
+      },
+      {
+        "jp": "〜ちょうだい",
+        "kana": "ちょうだい",
+        "romaji": "choudai",
+        "meaning": "por favor (casual/suave)"
+      },
+      {
+        "jp": "〜なさい",
+        "kana": "なさい",
+        "romaji": "nasai",
+        "meaning": "faça! (firme mas polido: pais/professores)"
+      },
+      {
+        "jp": "〜ろ / -e",
+        "kana": "ろ",
+        "romaji": "ro / -e",
+        "meaning": "forma imperativa (ordem direta)"
+      },
+      {
+        "jp": "〜な",
+        "kana": "な",
+        "romaji": "na",
+        "meaning": "não faça! (comando negativo após dicionário)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Escala de pedidos: do polido ao casual",
+        "conteudo": "A forma mais comum de pedir algo é com 「ください」 (usado com forma -te para ações, ou 「〜ないでください」 para pedir que NÃO faça). Nas músicas e na fala informal, o 「ください」 simplesmente cai, deixando só a forma -te!",
+        "tabela": {
+          "colunas": [
+            "Nível / Tom",
+            "Fórmula",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "Polido padrão",
+              "Forma -te + ください / 〜ないでください",
+              "漢字で書いてください / こないでください"
+            ],
+            [
+              "Casual (muito usado em músicas!)",
+              "Só forma -te / 〜ないで",
+              "笑って (Sorria) / 教えて (Me conte) / 行かないで (Não vá)"
+            ],
+            [
+              "Casual afetuoso/infantil",
+              "Forma -te + ちょうだい",
+              "ここに名前を書いてちょうだい"
+            ],
+            [
+              "Firme (pais/professores)",
+              "Raiz (stem) + なさい (curto: 〜な)",
+              "よく聞きなさい！(Ouça bem!) / たくさん食べな"
+            ],
+            [
+              "Masculino direto",
+              "Forma -te + くれ",
+              "日本語で話してくれ (Fale em japonês)"
+            ]
+          ]
+        }
+      },
+      {
+        "subtitulo": "Forma Imperativa e Comando Negativo",
+        "conteudo": "O imperativo puro é muito bruto para a vida real, mas aparece direto em animes, mangás e músicas intensas:",
+        "tabela": {
+          "colunas": [
+            "Grupo",
+            "Comando positivo",
+            "Comando negativo (dicionário + な)"
+          ],
+          "linhas": [
+            [
+              "Ichidan (ru-verb)",
+              "Troque 「る」 por 「ろ」: 食べる → 食べろ",
+              "食べるな！(Não coma!)"
+            ],
+            [
+              "Godan (u-verb)",
+              "Vogal -u → -e: 行く → 行け / 話す → 話せ",
+              "行くな！(Não vá!)"
+            ],
+            [
+              "Exceções",
+              "する → しろ / 来る → こい / くれる → くれ",
+              "するな！ / 来るな！(くるな)"
+            ]
+          ]
+        },
+        "destaques": [
+          "Não confunda! 「しな」(raiz + な, versão curta de しなさい) = 'faça!'; já 「するな」(dicionário + な) = 'NÃO faça!'."
+        ],
+        "exemplos": [
+          {
+            "jp": "もういいよ、笑って。",
+            "romaji": "Mou ii yo, waratte.",
+            "traducao": "Já chega, sorria. (Charles)"
+          },
+          {
+            "jp": "痛みだって教えて。",
+            "romaji": "Itami datte oshiete.",
+            "traducao": "Me conte até sobre a dor. (Charles)"
+          },
+          {
+            "jp": "あっち行け！",
+            "romaji": "Atchi ike!",
+            "traducao": "Vá embora daqui!"
+          },
+          {
+            "jp": "変なことを言うな！",
+            "romaji": "Hen na koto wo iu na!",
+            "traducao": "Não diga coisas estranhas!"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Guarde o contraste de 1 caractere: `食べな` (raiz + な) = 'coma!' (carinhoso/firme); `食べるな` (forma de dicionário + な) = 'NÃO coma!' (ordem negativa).",
+    "exercises": [
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Godan 「行く」 (いく — ir) para a forma imperativa direta ('Vá!'):",
+        "baseWord": "行く",
+        "reading": "いく",
+        "acceptedAnswers": [
+          "行け",
+          "いけ"
+        ],
+        "explanation": "Nos verbos Godan, o imperativo troca a vogal final de -u para -e: 行く(ku) → 行け(ke)."
+      },
+      {
+        "type": "conjugation",
+        "prompt": "Passe o verbo Ichidan 「食べる」 (たべる — comer) para a forma imperativa direta ('Coma!'):",
+        "baseWord": "食べる",
+        "reading": "たべる",
+        "acceptedAnswers": [
+          "食べろ",
+          "たべろ"
+        ],
+        "explanation": "Nos verbos Ichidan, o imperativo troca 「る」 por 「ろ」: 食べる → 食べろ."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「しな」 e 「するな」?",
+        "options": [
+          "Ambos significam 'não faça'",
+          "「しな」 = 'faça!' (curto de しなさい); 「するな」 = 'NÃO faça!' (comando negativo)",
+          "「しな」 é passado e 「するな」 é presente",
+          "「するな」 é mais polido que 「しな」"
+        ],
+        "correctIndex": 1,
+        "explanation": "「〜なさい」 (e seu curto 「〜な」) liga na RAIZ (し + な = faça); o comando negativo liga na forma de DICIONÁRIO (する + な = não faça)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Quais são os 3 imperativos irregulares destacados pelo Tae Kim?",
+        "options": [
+          "する→しろ, 来る→こい, くれる→くれ",
+          "する→すろ, 来る→くろ, ある→あれ",
+          "見る→みろ, 食べる→たべろ, 行く→いけ",
+          "いる→いろ, ある→あろ, する→せろ"
+        ],
+        "correctIndex": 0,
+        "explanation": "Além de 「する → しろ」 e 「来る → こい」, 「くれる」 também é exceção no imperativo e vira 「くれ」."
+      }
+    ]
+  },
+  {
+    "id": "tk_27_numeros_contadores",
+    "moduleId": "essencial",
+    "taeKimRef": "4.16",
+    "order": 16,
+    "title": "Números, Datas, Horas e Contadores",
+    "subtitle": "Unidades de 4 dígitos (万・億), dias do mês, horas e os contadores mais usados no dia a dia",
+    "estimatedMinutes": 8,
+    "relatedEntryIds": [
+      "v_ichi",
+      "v_ni",
+      "v_san",
+      "v_ikkai",
+      "v_mitsu",
+      "v_futari",
+      "v_ichiban"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "百 / 千 / 万",
+        "kana": "ひゃく / せん / まん",
+        "romaji": "hyaku / sen / man",
+        "meaning": "100 / 1.000 / 10.000"
+      },
+      {
+        "jp": "一人 / 二人",
+        "kana": "ひとり / ふたり",
+        "romaji": "hitori / futari",
+        "meaning": "1 pessoa / 2 pessoas (irregulares!)"
+      },
+      {
+        "jp": "一つ / 二つ / 三つ",
+        "kana": "ひとつ / ふたつ / みっつ",
+        "romaji": "hitotsu / futatsu / mittsu",
+        "meaning": "1 / 2 / 3 (contador genérico até 10)"
+      },
+      {
+        "jp": "一回",
+        "kana": "いっかい",
+        "romaji": "ikkai",
+        "meaning": "uma vez (Rolling Girl)"
+      },
+      {
+        "jp": "〜目",
+        "kana": "め",
+        "romaji": "me",
+        "meaning": "sufixo ordinal (一番目 = o primeiro)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "Sistema numérico (blocos de 4 dígitos) e mudanças de som",
+        "conteudo": "De 1 a 99, basta combinar 1–10 (ex.: 54 = 五十四 ごじゅうよん; acima de 10, prefira よん e なな no lugar de し e しち). A grande diferença do japonês é que números grandes pulam de 4 em 4 zeros: 万 (10.000), 億 (100 milhões), 兆 (1 trilhão).",
+        "destaques": [
+          "Mudanças de som para ficar de olho: 300 (さんびゃく), 600 (ろっぴゃく), 800 (はっぴゃく), 3000 (さんぜん), 8000 (はっせん).",
+          "Datas: ano + 年(ねん), mês + 月(がつ — atenção a 4月 しがつ, 7月 しちがつ, 9月 くがつ), e os dias 1 a 10 + 14, 20, 24 têm leituras especiais (1º = ついたち, 2º = ふつか, 3º = みっか, 20º = はつか).",
+          "Horas e minutos: 時(じ — 4時 よじ, 7時 しちじ, 9時 くじ) e 分(ふん/ぷん — 1分 いっぷん, 3分 さんぷん, 6分 ろっぷん, 10分 じゅっぷん). Duração usa 間(かん): 二時間 (2 horas), 一週間 (いっしゅうかん)."
+        ]
+      },
+      {
+        "subtitulo": "Os contadores essenciais e números ordinais (〜目)",
+        "conteudo": "Em japonês não basta dizer o número — você escolhe o contador conforme o tipo do objeto. Quando não souber um contador raro, o genérico 「〜つ」 (até 10) salva na hora:",
+        "tabela": {
+          "colunas": [
+            "Contador",
+            "Serve para...",
+            "1 / 2 / 3"
+          ],
+          "linhas": [
+            [
+              "人 (にん)",
+              "Pessoas (1 e 2 são irregulares!)",
+              "ひとり / ふたり / さんにん"
+            ],
+            [
+              "本 (ほん)",
+              "Objetos longos/cilíndricos (garrafas, lápis)",
+              "いっぽん / にほん / さんぼん"
+            ],
+            [
+              "枚 (まい)",
+              "Objetos finos/planos (papel, camisas)",
+              "いちまい / にまい / さんまい"
+            ],
+            [
+              "冊 (さつ)",
+              "Livros e cadernos",
+              "いっさつ / にさつ / さんさつ"
+            ],
+            [
+              "匹 (ひき)",
+              "Animais pequenos (gatos, cachorros)",
+              "いっぴき / にひき / さんびき"
+            ],
+            [
+              "個 (こ) / 回 (かい)",
+              "Objetos pequenos / número de vezes",
+              "いっこ / いっかい"
+            ],
+            [
+              "つ (genérico)",
+              "Qualquer coisa (só vai de 1 a 10)",
+              "ひとつ / ふたつ / みっつ ... とお (10)"
+            ]
+          ]
+        },
+        "destaques": [
+          "Números ordinais: basta colar 「目」(め) no contador → 一番目 (primeiro), 一回目 (primeira vez), 二人目 (segunda pessoa)."
+        ],
+        "exemplos": [
+          {
+            "jp": "もう一回、もう一回。",
+            "romaji": "Mou ikkai, mou ikkai.",
+            "traducao": "Mais uma vez, mais uma vez. (Rolling Girl)"
+          },
+          {
+            "jp": "三つの言葉で返事すること。",
+            "romaji": "Mitsu no kotoba de henji suru koto.",
+            "traducao": "Responder com três palavras. (World is Mine)"
+          },
+          {
+            "jp": "二人の果て。",
+            "romaji": "Futari no hate.",
+            "traducao": "O fim de nós dois. (Charles)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Não tente decorar todas as tabelas de contadores de uma vez! Assimile primeiro 人 (ひとり/ふたり), つ (ひとつ〜とお), 回 (いっかい) e horas/datas — o resto você absorve lendo e ouvindo.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a leitura correta de 「一人」 (1 pessoa) e 「二人」 (2 pessoas)?",
+        "options": [
+          "いちにん e ににん",
+          "ひとり e ふたり",
+          "ひとつ e ふたつ",
+          "いっぴき e にひき"
+        ],
+        "correctIndex": 1,
+        "explanation": "1 e 2 pessoas têm leituras irregulares: 「ひとり」 e 「ふたり」 (só a partir de 3 pessoas segue regular: さんにん, よにん...)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual contador você usaria para contar folhas de papel ou camisetas (objetos finos e planos)?",
+        "options": [
+          "本 (ほん)",
+          "枚 (まい)",
+          "匹 (ひき)",
+          "冊 (さつ)"
+        ],
+        "correctIndex": 1,
+        "explanation": "「枚」(まい) é o contador para objetos finos e planos como papel, camisas, ingressos e pratos."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「一日」 lido como 「ついたち」 e lido como 「いちにち」?",
+        "options": [
+          "「ついたち」 = dia 1º do mês; 「いちにち」 = duração de 1 dia",
+          "「ついたち」 = 1 hora; 「いちにち」 = 1 mês",
+          "São sinônimos exatos",
+          "「ついたち」 é 1 ano; 「いちにち」 é 1 semana"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mesmo kanji 「一日」, leituras diferentes: 「ついたち」 marca a data (1º do mês) e 「いちにち」 marca o período (um dia inteiro)."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete para dizer 'a segunda vez' (número ordinal):",
+        "before": "二回",
+        "after": "",
+        "options": [
+          "目",
+          "番",
+          "個",
+          "間"
+        ],
+        "correctAnswer": "目",
+        "explanation": "Anexar 「目」(め) a um contador transforma a quantidade em ordem: 二回目 (にかいめ) = segunda vez."
+      }
+    ]
+  },
+  {
+    "id": "tk_28_padroes_casuais_girias",
+    "moduleId": "essencial",
+    "taeKimRef": "4.17",
+    "order": 17,
+    "title": "Padrões Casuais e Gírias (じゃん・なんか・ってば・〜やがる)",
+    "subtitle": "O princípio da fala relaxada que explica 90% das contrações em animes e músicas",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "e_ndattesa",
+      "g_nante",
+      "v_hidoi",
+      "v_nai",
+      "v_hora",
+      "v_nanika"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "じゃん",
+        "kana": "じゃん",
+        "romaji": "jan",
+        "meaning": "não é? / viu só! (confirmação positiva)"
+      },
+      {
+        "jp": "なんか",
+        "kana": "なんか",
+        "romaji": "nanka",
+        "meaning": "algo (de なにか) ou muleta 'tipo...'"
+      },
+      {
+        "jp": "ってば / ったら",
+        "kana": "ってば / ったら",
+        "romaji": "tteba / ttara",
+        "meaning": "já falei! (impaciência/exasperação)"
+      },
+      {
+        "jp": "つ / つう",
+        "kana": "つ / つう",
+        "romaji": "tsu / tsuu",
+        "meaning": "gíria áspera para という"
+      },
+      {
+        "jp": "〜やがる",
+        "kana": "やがる",
+        "romaji": "yagaru",
+        "meaning": "sufixo verbal de desprezo/raiva (ficção)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "A regra número 1 das gírias japonesas: menos esforço da boca",
+        "conteudo": "Quase toda contração coloquial existe para encurtar a frase ou juntar sons parecidos: 「つまらない → つまんない」, 「私の家 → 私んち」, 「するんだよ → すんだよ」, 「酷い → 酷え (ひでえ)」, 「ない → ねえ」.",
+        "destaques": [
+          "Ordem solta na conversa: em falas espontâneas, o verbo ou pergunta pode escapar primeiro e o resto vir depois como 'adendo': 「何それ？」(Que isso?), 「もう食べた？昨日買ったアイス。」(Já comeu? O sorvete de ontem).",
+          "「じゃん」 (vem de 「じゃない？」): SEMPRE confirma algo POSITIVO ('viu só, tá aqui sim! / não é verdade?') e gruda direto em substantivo, adjetivo ou verbo: 「いるじゃん！」(Olha, ele está aqui sim!)."
+        ]
+      },
+      {
+        "subtitulo": "Outras formas casuais super frequentes",
+        "conteudo": "Reconhecer estas 4 estruturas evita travar em diálogos informais, animes e letras:",
+        "tabela": {
+          "colunas": [
+            "Expressão",
+            "Origem / Tom",
+            "Exemplo"
+          ],
+          "linhas": [
+            [
+              "なんか",
+              "De 何か; além de 'algo', vira muleta igual ao 'tipo...' em português",
+              "今日はなんか忙しいみたい (Hoje parece tipo ocupado)"
+            ],
+            [
+              "ってば / ったら",
+              "De といえば / といったら — tom de impaciência ('já falei!')",
+              "もう行くってば！(Já disse que tô indo!)"
+            ],
+            [
+              "つ / つう / っつう",
+              "Versão áspera de という (tom irritado ou durão)",
+              "つうか、なんでここにいんのよ！(Aliás, por que tá aqui?!)"
+            ],
+            [
+              "[raiz] + やがる",
+              "Sufixo de ódio/desprezo (conjuga como Godan — animes/jogos)",
+              "負けやがって！(Foi perder logo pra um cara desses!)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "ここつまんないから、私んち行こう。",
+            "romaji": "Koko tsumannai kara, watashi nchi ikou.",
+            "traducao": "Aqui tá chato, vamos lá pra casa."
+          },
+          {
+            "jp": "ほら、いるじゃん！",
+            "romaji": "Hora, iru jan!",
+            "traducao": "Olha só, ele está aqui sim!"
+          },
+          {
+            "jp": "超酷え見た目。",
+            "romaji": "Chou hidee mitame.",
+            "traducao": "Uma aparência super horrível. (酷い → 酷え — Tetoris)"
+          },
+          {
+            "jp": "興味ねえ。",
+            "romaji": "Kyoumi nee.",
+            "traducao": "Tô nem aí / sem interesse. (ない → ねえ — Tetoris)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "A pegadinha mais comum é achar que 「じゃん」 nega a frase por vir de 「じゃない」 — na verdade é o oposto: 「いいじゃん」 = 'tá ótimo sim!' / 「いるじゃん」 = 'tá aqui sim!'.",
+    "exercises": [
+      {
+        "type": "multiple-choice",
+        "prompt": "Em 「あっ！やっぱ、いるじゃん！」, o que o falante está dizendo?",
+        "options": [
+          "Ah! Realmente, ele NÃO está aqui!",
+          "Ah! Viu só, ele ESTÁ aqui sim!",
+          "Ah! Onde ele está?",
+          "Ah! Ele foi embora"
+        ],
+        "correctIndex": 1,
+        "explanation": "Apesar de derivar de 「じゃない」, 「じゃん」 é sempre usado para confirmar algo POSITIVO ('viu só, eu tinha razão!')."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「なにか」 e 「なんか」?",
+        "options": [
+          "Só 「なんか」 pode ser usado como muleta/preenchimento ('tipo...') sem significar 'alguma coisa'",
+          "「なにか」 é gíria e 「なんか」 é super formal",
+          "「なんか」 significa 'nada'",
+          "Não existe nenhuma diferença"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ambos podem significar 'algo', mas apenas 「なんか」 funciona como preenchimento conversacional ('tipo...')."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual nuance o sufixo 「〜やがる」 (ex.: 「来やがれ！」) adiciona a um verbo?",
+        "options": [
+          "Polidez extrema (keigo)",
+          "Desejo gentil",
+          "Raiva, desprezo ou hostilidade (comum em animes e jogos)",
+          "Probabilidade incerta"
+        ],
+        "correctIndex": 2,
+        "explanation": "「〜やがる」 ligado à raiz do verbo expressa forte desprezo ou raiva pela ação de alguém."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete a frase de exasperação: 'Já disse que estou indo!'",
+        "before": "もう行く",
+        "after": "！",
+        "options": [
+          "ってば",
+          "じゃん",
+          "なんか",
+          "やがる"
+        ],
+        "correctAnswer": "ってば",
+        "explanation": "「ってば」 (contração de といえば) expressa impaciência por ter que repetir algo ('já falei!')."
+      }
+    ]
+  },
+  {
+    "id": "tk_29_particulas_finais_extras",
+    "moduleId": "essencial",
+    "taeKimRef": "4.18",
+    "order": 18,
+    "title": "Mais Partículas Finais (な・さ・かな・かい・だい・わ・ぞ・ぜ)",
+    "subtitle": "Fechando o Capítulo 4 com todas as nuances emocionais e estilísticas no fim da frase",
+    "estimatedMinutes": 6,
+    "relatedEntryIds": [
+      "p_na",
+      "p_sa",
+      "p_kana",
+      "p_kai",
+      "p_yo",
+      "p_ne",
+      "v_kiriganai",
+      "v_nayamu"
+    ],
+    "vocabPreview": [
+      {
+        "jp": "な",
+        "kana": "な",
+        "romaji": "na",
+        "meaning": "reflexão / desabafo / versão mais firme de ね"
+      },
+      {
+        "jp": "さ",
+        "kana": "さ",
+        "romaji": "sa",
+        "meaning": "versão bem casual de よ ('sabe / tipo')"
+      },
+      {
+        "jp": "かな",
+        "kana": "かな",
+        "romaji": "kana",
+        "meaning": "será que...? (pergunta para si mesmo)"
+      },
+      {
+        "jp": "かい / だい",
+        "kana": "かい / だい",
+        "romaji": "kai / dai",
+        "meaning": "perguntas masculinas/carinhosas (sim-não / aberta)"
+      },
+      {
+        "jp": "わ / かしら / ぞ / ぜ",
+        "kana": "わ / かしら / ぞ / ぜ",
+        "romaji": "wa / kashira / zo / ze",
+        "meaning": "partículas de tom feminino (わ/かしら) ou masculino (ぞ/ぜ)"
+      }
+    ],
+    "secoes": [
+      {
+        "subtitulo": "「な」, 「さ」 e 「かな」 — presença constante em letras de música",
+        "conteudo": "Depois de 「よ」 e 「ね」, estas três são as partículas finais que você mais vai encontrar no dia a dia e nas músicas Vocaloid:",
+        "destaques": [
+          "「な」: funciona como um 「ね」 mais reflexivo, solto ou menos suave (desabafo consigo mesmo). Muito usado com 「よ」 → 「〜よな」 ('né / não é?').",
+          "「さ」: funciona como um 「よ」 bem descontraído — às vezes usado no meio das frases como apoio conversacional ('aí, sabe...').",
+          "「かな」 (か + な): 'será que...? / fico me perguntando se...' — pergunta reflexiva que você faz para si mesmo (今日は雨が降るかな？ = Será que vai chover hoje?)."
+        ]
+      },
+      {
+        "subtitulo": "「かい / だい」 e partículas marcadas por estilo/gênero",
+        "conteudo": "Essas partículas não mudam o significado literal da frase, mas pintam fortemente a personalidade de quem fala (muito exploradas em personagens de anime e letras):",
+        "tabela": {
+          "colunas": [
+            "Partícula",
+            "Equivalente neutro",
+            "Nuance / Uso"
+          ],
+          "linhas": [
+            [
+              "かい",
+              "か (sim/não)",
+              "Pergunta casual (masculina ou terna/antiga — ex.: もう良いかい？)"
+            ],
+            [
+              "だい",
+              "か (aberta: quem/onde)",
+              "Pergunta aberta casual masculina (どこに行くんだい？)"
+            ],
+            [
+              "わ / かしら",
+              "よ / かな",
+              "Tom classicamente feminino (時間がないわ / 入れるかしら？)"
+            ],
+            [
+              "ぞ / ぜ",
+              "よ",
+              "Tom masculino enfático/empolgado (行くぞ！ / 終わりだぜ)"
+            ]
+          ]
+        },
+        "exemplos": [
+          {
+            "jp": "いがみ合ってきりがないな。",
+            "romaji": "Igamiatte kiri ga nai na.",
+            "traducao": "Brigar assim não tem fim mesmo... (Charles)"
+          },
+          {
+            "jp": "ただの僕さ。",
+            "romaji": "Tada no boku sa.",
+            "traducao": "Sou apenas eu, sabe. (Villain)"
+          },
+          {
+            "jp": "こんな風に悩めるのかな。",
+            "romaji": "Konna fuu ni nayameru no kana.",
+            "traducao": "Será que posso me preocupar assim? (Charles)"
+          },
+          {
+            "jp": "「もう良いかい？」",
+            "romaji": "\"Mou ii kai?\"",
+            "traducao": "'Já está pronto?' (Rolling Girl)"
+          }
+        ]
+      }
+    ],
+    "dicaFinal": "Parabéns! Com estas 18 lições você completou toda a Gramática Essencial (Capítulo 4) do Tae Kim — agora você já domina a forma polida, toda a família da forma -te, potencial, condicionais, volitivo, citações e pedidos!",
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "Complete o verso de Charles: 'Será que posso me preocupar desse jeito?' (pergunta reflexiva):",
+        "before": "こんな風に悩めるの",
+        "after": "",
+        "options": [
+          "かな",
+          "ぞ",
+          "ぜ",
+          "わ"
+        ],
+        "correctAnswer": "かな",
+        "explanation": "「かな」 (か + な) expressa dúvida ou reflexão consigo mesmo ('será que...?')."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Qual é a diferença entre 「かい」 e 「だい」 em perguntas?",
+        "options": [
+          "「かい」 é para perguntas de sim/não; 「だい」 é para perguntas abertas (onde, que horas, quem)",
+          "「かい」 é feminino e 「だい」 é polido",
+          "「かい」 é passado e 「だい」 é futuro",
+          "「だい」 é negação de 「かい」"
+        ],
+        "correctIndex": 0,
+        "explanation": "「かい」 fecha perguntas de sim/não (一緒に行くかい？), enquanto 「だい」 fecha perguntas abertas (どこに行くんだい？)."
+      },
+      {
+        "type": "multiple-choice",
+        "prompt": "Quais partículas finais correspondem aproximadamente a 「よ」 com tom enfático masculino ('Vamos lá!' / 'Já acabou!')?",
+        "options": [
+          "わ e かしら",
+          "ぞ e ぜ",
+          "かな e かい",
+          "ね e の"
+        ],
+        "correctIndex": 1,
+        "explanation": "「ぞ」 e 「ぜ」 dão a mesma ênfase de 「よ」, mas com tom masculino/enérgico (ex.: 行くぞ！, 終わりだぜ)."
+      },
+      {
+        "type": "fill-blank",
+        "prompt": "Complete a pergunta de esconde-esconde de Rolling Girl ('Já está pronto?'):",
+        "before": "もう良い",
+        "after": "？",
+        "options": [
+          "かい",
+          "だい",
+          "ぞ",
+          "かしら"
+        ],
+        "correctAnswer": "かい",
+        "explanation": "Por ser uma pergunta de sim/não ('já está bom/pronto?'), usa-se 「かい」 → もう良いかい？."
+      }
+    ]
+  }
+]

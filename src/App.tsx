@@ -354,7 +354,7 @@ export default function App() {
 
   async function handleExportBackup() {
     const json = exportUserStateJson(userState);
-    const fileName = `utagaku-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    const fileName = `vocafy-backup-${new Date().toISOString().slice(0, 10)}.json`;
 
     if (Capacitor.isNativePlatform()) {
       try {
@@ -366,8 +366,8 @@ export default function App() {
         });
 
         await Share.share({
-          title: 'Backup UtaGaku',
-          text: 'Backup do seu progresso no UtaGaku',
+          title: 'Backup Vocafy',
+          text: 'Backup do seu progresso no Vocafy',
           url: result.uri,
           dialogTitle: 'Salvar ou compartilhar backup JSON',
         });
@@ -393,7 +393,7 @@ export default function App() {
       window.alert('Backup importado com sucesso!');
     } catch {
       window.alert(
-        'Não foi possível importar o arquivo. Verifique se é um JSON válido do UtaGaku.'
+        'Não foi possível importar o arquivo. Verifique se é um JSON válido do Vocafy.'
       );
     }
   }

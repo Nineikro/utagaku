@@ -2738,5 +2738,115 @@
     "classe": "substantivo",
     "jlpt": "N?",
     "significado": "everything; the whole; as much as possible"
+  },
+  "v_naze": {
+    "id": "v_naze",
+    "tipo": "vocab",
+    "lema": "何故",
+    "kana": "なぜ",
+    "romaji": "naze",
+    "classe": "advérbio",
+    "jlpt": "N5",
+    "significado": "why; how; for what reason"
+  },
+  "v_arukidasu": {
+    "id": "v_arukidasu",
+    "tipo": "vocab",
+    "lema": "歩き出す",
+    "kana": "あるきだす",
+    "romaji": "arukidasu",
+    "classe": "verbo godan",
+    "jlpt": "N?",
+    "significado": "to start walking; to begin to walk; to begin (something new)"
+  },
+  "v_tsukuriageru": {
+    "id": "v_tsukuriageru",
+    "tipo": "vocab",
+    "lema": "作り上げる",
+    "kana": "つくりあげる",
+    "romaji": "tsukuriageru",
+    "classe": "verbo ichidan",
+    "jlpt": "N?",
+    "significado": "to build up; to complete; to construct; to create; to put together"
+  },
+  "v_soushite": {
+    "id": "v_soushite",
+    "tipo": "vocab",
+    "lema": "そうして",
+    "kana": "そうして",
+    "romaji": "soushite",
+    "classe": "conjunção",
+    "jlpt": "N5",
+    "significado": "and; like that"
+  },
+  "v_hajimaru": {
+    "id": "v_hajimaru",
+    "tipo": "vocab",
+    "lema": "始まる",
+    "kana": "はじまる",
+    "romaji": "hajimaru",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to begin; to start; to commence"
+  },
+  "v_kuchiru": {
+    "id": "v_kuchiru",
+    "tipo": "vocab",
+    "lema": "朽ちる",
+    "kana": "くちる",
+    "romaji": "kuchiru",
+    "classe": "verbo ichidan",
+    "jlpt": "N1",
+    "significado": "to rot; to decay"
+  },
+  "v_kusari": {
+    "id": "v_kusari",
+    "tipo": "vocab",
+    "lema": "腐り",
+    "kana": "くさり",
+    "romaji": "kusari",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "rottenness; decay; corruption"
+  },
+  "v_yuku": {
+    "id": "v_yuku",
+    "tipo": "vocab",
+    "lema": "行く",
+    "kana": "いく",
+    "romaji": "iku",
+    "classe": "verbo godan",
+    "jlpt": "N5",
+    "significado": "to go; to move (towards); to head (towards)"
+  },
+  "v_hito": {
+    "id": "v_hito",
+    "tipo": "vocab",
+    "lema": "人",
+    "kana": "ひと",
+    "romaji": "hito",
+    "classe": "substantivo",
+    "jlpt": "N5",
+    "significado": "person; someone; somebody"
+  },
+  "v_shikabane": {
+    "id": "v_shikabane",
+    "tipo": "vocab",
+    "lema": "屍",
+    "kana": "しかばね",
+    "romaji": "shikabane",
+    "classe": "substantivo",
+    "jlpt": "N?",
+    "significado": "corpse"
+  },
+  "v_koeru": {
+    "id": "v_koeru",
+    "tipo": "vocab",
+    "lema": "越える",
+    "kana": "こえる",
+    "romaji": "koeru",
+    "classe": "verbo ichidan",
+    "jlpt": "N3",
+    "significado": "to cross over; to cross; to pass through; to exceed"
   }
 }

@@ -1,4 +1,4 @@
-name: Deploy UtaGaku to GitHub Pages
+name: Deploy Vocafy to GitHub Pages
 
 on:
   push:

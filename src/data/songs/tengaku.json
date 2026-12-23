@@ -281,6 +281,132 @@
             "entryId": "p_ni"
           }
         ]
+      },
+      {
+        "id": "tg-8",
+        "traducao": "Why haven't I started walking?",
+        "tokens": [
+          {
+            "superficie": "何故",
+            "entryId": "v_naze"
+          },
+          {
+            "superficie": "歩き出さない",
+            "entryId": "v_arukidasu",
+            "kanaOverride": "あるきださない",
+            "romajiOverride": "arukidasanai",
+            "nota": "Nai-form. It indicates that the verb is negative"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "tg-9",
+        "traducao": "Why haven't I made anything?",
+        "tokens": [
+          {
+            "superficie": "何故",
+            "entryId": "v_naze"
+          },
+          {
+            "superficie": "創り上げない",
+            "entryId": "v_tsukuriageru",
+            "kanaOverride": "つくりあげない",
+            "romajiOverride": "tsukuriagenai",
+            "nota": "Nai-form. It indicates that the verb is negative"
+          },
+          {
+            "superficie": "の",
+            "entryId": "p_no"
+          },
+          {
+            "superficie": "？",
+            "entryId": null
+          }
+        ]
+      },
+      {
+        "id": "tg-10",
+        "traducao": "And so nothing has started",
+        "tokens": [
+          {
+            "superficie": "そうして",
+            "entryId": "v_soushite"
+          },
+          {
+            "superficie": "何",
+            "entryId": "v_nani"
+          },
+          {
+            "superficie": "も",
+            "entryId": "p_mo"
+          },
+          {
+            "superficie": "始まらない",
+            "entryId": "v_hajimaru",
+            "kanaOverride": "はじまらない",
+            "romajiOverride": "hajimarenai",
+            "nota": "Nai-form. It indicates that the verb is negative"
+          },
+          {
+            "superficie": "まま",
+            "entryId": "v_mama"
+          }
+        ]
+      },
+      {
+        "id": "tg-11",
+        "traducao": "I move past the rotting, decaying people and corpses",
+        "tokens": [
+          {
+            "superficie": "朽ちて",
+            "entryId": "v_kuchiru",
+            "kanaOverride": "くちて",
+            "romajiOverride": "kuchite",
+            "nota": "Te-form. Connects the verb with 腐り."
+          },
+          {
+            "superficie": "腐り",
+            "entryId": "v_kusari"
+          },
+          {
+            "superficie": "行く",
+            "entryId": "v_iku",
+            "kanaOverride": "ゆく",
+            "romajiOverride": "yuku",
+            "nota": "Different way of spelling. Gives a melancholic feeling."
+          },
+          {
+            "superficie": "人",
+            "entryId": "v_hito"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "屍",
+            "entryId": "v_shikabane"
+          },
+          {
+            "superficie": "を",
+            "entryId": "p_wo"
+          },
+          {
+            "superficie": "超えて",
+            "entryId": "v_koeru",
+            "kanaOverride": "こえて",
+            "romajiOverride": "koete",
+            "nota": "Te-form. Connects the verb with the next verse."
+          }
+        ]
       }
     ]
   }

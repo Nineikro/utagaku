@@ -195,7 +195,7 @@
         "conteudo": "Até 2009, o exame JLPT tinha 4 níveis (4, 3, 2, 1) e publicava listas oficiais de vocabulário e kanjis. Em 2010, o exame foi reformulado para 5 níveis (N5 até N1, criando o N3 no meio) e a Japan Foundation parou de divulgar listas oficiais fechadas.",
         "destaques": [
           "Os níveis N5, N4, N3, N2 e N1 que vemos no Jisho e em apps vêm das listas antigas de antes de 2010, complementadas por estimativas da comunidade com base em provas recentes.",
-          "Por isso, palavras novas, gírias, expressões literárias ou variantes coloquiais muitas vezes aparecem sem nível — aqui no UtaGaku elas ficam marcadas como N?."
+          "Por isso, palavras novas, gírias, expressões literárias ou variantes coloquiais muitas vezes aparecem sem nível — aqui no Vocafy elas ficam marcadas como N?."
         ]
       },
       {
@@ -208,7 +208,7 @@
         ]
       },
       {
-        "subtitulo": "O que cada nível representa na prática (e no UtaGaku)",
+        "subtitulo": "O que cada nível representa na prática (e no Vocafy)",
         "conteudo": "Em vez de encarar o JLPT como regra rígida, use as cores como um termômetro de familiaridade:",
         "destaques": [
           "N5 (Azul): base absoluta — pronomes, tempo, ações cotidianas (~800 palavras, ~100 kanjis).",
@@ -219,7 +219,7 @@
         ]
       }
     ],
-    "dicaFinal": "No UtaGaku, o nível da música usa a média ponderada dos termos classificados (e sobe 1 nível se mais de 20% forem N2+N1). Já partículas e expressões sem nível (N?) ficam de fora da conta para não distorcer a nota."
+    "dicaFinal": "No Vocafy, o nível da música usa a média ponderada dos termos classificados (e sobe 1 nível se mais de 20% forem N2+N1). Já partículas e expressões sem nível (N?) ficam de fora da conta para não distorcer a nota."
   },
   {
     "id": "art_transitivo_intransitivo",
@@ -1027,7 +1027,7 @@
         "conteudo": "Palavras como この/その/あの/どの e こんな/そんな/あんな/どんな aparecem no Jisho como 'Pre-noun adjectival (rentaishi)'. Isso quer dizer apenas uma coisa: elas funcionam como adjetivos, mas SÓ podem existir coladas antes de um substantivo.",
         "destaques": [
           "Diferente de um adjetivo-na normal (静か), que pode fechar uma frase (夜は静かだ), um rentaishi nunca fica sozinho nem se conjuga: você diz この街 (esta cidade) e こんな風 (um jeito assim), mas nunca 街はこのだ.",
-          "Por isso, aqui no UtaGaku chamamos essa classe de 'determinante' para ficar mais direto no popup."
+          "Por isso, aqui no Vocafy chamamos essa classe de 'determinante' para ficar mais direto no popup."
         ]
       },
       {

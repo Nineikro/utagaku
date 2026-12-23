@@ -38,6 +38,9 @@ jobs:
           fi
           npx cap sync android
 
+      - name: Gerar ícones e splash screen do Android
+        run: npx capacitor-assets generate --android --iconBackgroundColor '#09090b' --iconBackgroundColorDark '#09090b' --splashBackgroundColor '#09090b' --splashBackgroundColorDark '#09090b'
+
       - name: Compilar APK (Debug)
         working-directory: android
         run: |
@@ -47,6 +50,6 @@ jobs:
       - name: Publicar APK como Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: utagaku-android-apk
+          name: vocafy-android-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14

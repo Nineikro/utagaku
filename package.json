@@ -1,5 +1,5 @@
 {
-  "name": "jp-music-app",
+  "name": "vocafy",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -19,6 +19,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^7.6.11",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^7.6.11",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.5",

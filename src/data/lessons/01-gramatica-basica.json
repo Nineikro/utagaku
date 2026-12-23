@@ -605,7 +605,7 @@
         ]
       }
     ],
-    "dicaFinal": "No UtaGaku, cada verbo no dicionário já mostra 'verbo ichidan' ou 'verbo godan' na classe — sempre dê uma olhada nisso quando encontrar um verbo terminado em -iru/-eru.",
+    "dicaFinal": "No Vocafy, cada verbo no dicionário já mostra 'verbo ichidan' ou 'verbo godan' na classe — sempre dê uma olhada nisso quando encontrar um verbo terminado em -iru/-eru.",
     "exercises": [
       {
         "type": "multiple-choice",

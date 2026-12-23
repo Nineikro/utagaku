@@ -9,10 +9,10 @@ import {
   Languages,
   ListMusic,
   Menu,
-  Music2,
   Upload,
   X,
 } from 'lucide-react';
+import { VocafyLogo } from './VocafyLogo';
 import type { ClassifiedJlptLevel } from '../types';
 
 export type AppTab =
@@ -129,11 +129,11 @@ export function Sidebar({
           className="mb-6 flex items-center gap-2.5 px-2 text-left"
         >
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-rose-500 text-white shadow-sm shadow-rose-500/20">
-            <Music2 className="h-5 w-5" />
+            <VocafyLogo className="h-6 w-6" />
           </div>
           <div>
             <span className="block text-base font-bold tracking-tight text-zinc-100">
-              UtaGaku
+              Vocafy
             </span>
             <span className="block text-xs text-zinc-400">
               Japonês com música
@@ -266,10 +266,10 @@ export function Sidebar({
           className="flex items-center gap-2 text-left"
         >
           <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-rose-500 text-white shadow-sm shadow-rose-500/20">
-            <Music2 className="h-4 w-4" />
+            <VocafyLogo className="h-5 w-5" />
           </div>
           <span className="text-sm font-extrabold tracking-tight text-zinc-100">
-            UtaGaku
+            Vocafy
           </span>
         </button>
 
